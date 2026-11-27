@@ -26,7 +26,7 @@
   ],
   "bio": [
     "I study how to make recommender systems and AI agents more trustworthy. My research connects adversarial security, data quality, and multi-agent learning, with a growing focus on agents that improve through interaction, feedback, and reusable skills.",
-    "I conduct my doctoral research at the School of Big Data & Software Engineering, Chongqing University, supervised by Prof. Min Gao. In 2024, I visited The University of Queensland and worked with Prof. Hongzhi Yin."
+    "I conduct my doctoral research at the School of Big Data & Software Engineering, Chongqing University, supervised by Prof. Min Gao. In 2024 and 2026, I visited The University of Queensland and worked with Prof. Hongzhi Yin."
   ],
   "research": [
     {
@@ -66,6 +66,18 @@
   ],
   "news": [
     {
+      "date": "2026",
+      "datetime": "2026",
+      "text": "Our paper “Secure Recommender Systems: A Co-evolutionary Survey of Vulnerabilities, Attacks, and Defenses” has been accepted by ACM Transactions on Information Systems (TOIS).",
+      "paper": "secure-survey"
+    },
+    {
+      "date": "2026",
+      "datetime": "2026",
+      "text": "Our paper “RuleAgent: Discovering Rules for Recommendation Denoising with Autonomous Language Agents” has been accepted by ACM Transactions on Information Systems (TOIS).",
+      "paper": "ruleagent"
+    },
+    {
       "date": "Aug 2026",
       "datetime": "2026-08",
       "text": "AgentCom: personalized communication skills and failure-driven skill evolution for recommender agents.",
@@ -87,6 +99,12 @@
       "datetime": "2026-01",
       "text": "Two papers accepted at WWW 2026, including PAMAS for multi-agent misinformation detection.",
       "paper": "pamas"
+    },
+    {
+      "date": "Nov 2025",
+      "datetime": "2025-11",
+      "text": "Our paper “When Graph Contrastive Learning Backfires: Spectral Vulnerability and Defense in Recommendation” has been accepted by ACM Transactions on Information Systems (TOIS).",
+      "paper": "backfires"
     }
   ],
   "education": [
@@ -96,7 +114,7 @@
       "detail": "Chongqing University · Advisor: Prof. Min Gao"
     },
     {
-      "date": "2024",
+      "date": "2024 & 2026",
       "title": "Visiting student",
       "detail": "The University of Queensland · Host: Prof. Hongzhi Yin"
     },
