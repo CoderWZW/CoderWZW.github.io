@@ -37,6 +37,12 @@ No build command is required for deployment: GitHub Pages serves the committed f
 
 The earlier theme files remain in the repository to preserve existing asset URLs and history; the new page uses `academic.css` and `academic.js`.
 
+## Layout and browsing
+
+The desktop layout keeps the profile in a sticky sidebar and puts the biography, recent news, and publications at the start of the main column. The top navigation remains visible on phones, with horizontal scrolling when needed.
+
+The first three news items are shown initially; the remaining items are available under **Earlier updates**. Publication rows show the title, authors, venue, and links. Their **Summary** and **BibTeX** disclosures work without JavaScript. The complete publication list, research directions, projects, and academic experience remain in the HTML.
+
 ## Publication records
 
 Each record has a unique `id`, a title, an ordered `authors` array, a year, a venue, a `kind`, and topic tags. Supported kinds are `conference`, `journal`, `tutorial`, and `preprint`. Preprints require an `arxiv` identifier and are displayed with an explicit **Preprint** label.

@@ -17,27 +17,7 @@
     syncThemeButton();
   });
 
-  const menuButton = document.querySelector('.menu-toggle');
   const nav = document.getElementById('main-nav');
-  const closeMenu = (returnFocus = false) => {
-    menuButton.setAttribute('aria-expanded', 'false');
-    nav.classList.remove('is-open');
-    if (returnFocus) menuButton.focus();
-  };
-  menuButton.addEventListener('click', () => {
-    const open = menuButton.getAttribute('aria-expanded') !== 'true';
-    menuButton.setAttribute('aria-expanded', String(open));
-    nav.classList.toggle('is-open', open);
-  });
-  nav.addEventListener('click', event => {
-    if (event.target.closest('a')) closeMenu();
-  });
-  document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && nav.classList.contains('is-open')) closeMenu(true);
-  });
-  document.addEventListener('click', event => {
-    if (!nav.contains(event.target) && !menuButton.contains(event.target)) closeMenu();
-  });
 
   const publicationCards = [...document.querySelectorAll('.publication')];
   const yearGroups = [...document.querySelectorAll('.publication-year')];
@@ -48,7 +28,7 @@
   const viewButtons = [...document.querySelectorAll('[data-view]')];
   const topicButtons = [...document.querySelectorAll('[data-topic]')];
   const state = { view: 'selected', topic: 'all' };
-  const searchText = new Map(publicationCards.map(card => [card, card.querySelector('.publication-body').textContent.toLocaleLowerCase() + ' ' + card.querySelector('.publication-venue').textContent.toLocaleLowerCase()]));
+  const searchText = new Map(publicationCards.map(card => [card, card.querySelector('.publication-body').textContent.toLocaleLowerCase()]));
   const filterPapers = () => {
     const terms = search.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
     let visible = 0;
@@ -119,7 +99,7 @@
     const sections = navLinks.map(anchor => document.querySelector(anchor.getAttribute('href'))).filter(Boolean);
     const visibleSections = new Set();
     const updateNav = () => {
-      const current = sections.filter(section => visibleSections.has(section.id)).at(-1);
+      const current = sections.find(section => visibleSections.has(section.id));
       if (!current) return;
       for (const anchor of navLinks) {
         if (anchor.hash === '#' + current.id) anchor.setAttribute('aria-current', 'location');
@@ -132,7 +112,7 @@
         else visibleSections.delete(entry.target.id);
       }
       updateNav();
-    }, { rootMargin: '-90px 0px -50% 0px', threshold: 0 });
+    }, { rootMargin: '-100px 0px -50% 0px', threshold: 0 });
     sections.forEach(section => observer.observe(section));
   }
 })();

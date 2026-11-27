@@ -25,66 +25,28 @@
 </head>
 <body id="page-top">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="wordmark" href="#page-top" aria-label="$name, home"><span class="monogram" aria-hidden="true">zw.</span><span>$name</span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">$icon_menu<span class="sr-only">Toggle navigation</span></button>
-      <nav id="main-nav" aria-label="Main navigation">
-        <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#projects">Open source</a><a href="#experience">Experience</a>
-      </nav>
-      <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">$icon_sun</button>
+  <header class="site-header"><div class="header-inner content-width"><a class="wordmark" href="#page-top" aria-label="$name, home"><span class="monogram" aria-hidden="true">zw.</span><span>$name</span></a><nav id="main-nav" aria-label="Main navigation"><a href="#about">About</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#research">Research</a><a href="#projects">Code</a><a href="#experience">Experience</a></nav><button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">$icon_sun</button></div></header>
+
+  <main class="page-layout content-width" id="main">
+    <aside class="profile-sidebar" aria-labelledby="name-heading"><img class="profile-photo" src="$photo" alt="Zongwei Wang overlooking a riverside town" width="400" height="400" fetchpriority="high"><div class="profile-identity"><h1 id="name-heading">$name</h1><p class="chinese-name" lang="zh-Hans">$chinese_name</p><p class="affiliation"><strong>$affiliation</strong><span>$school</span></p></div><div class="profile-links"><a class="profile-email" href="mailto:$email" id="contact">$icon_mail $email</a><div class="social-links" aria-label="Academic profiles">$socials</div></div></aside>
+
+    <div class="main-column">
+      <section class="about-section" id="about" aria-labelledby="about-heading"><span id="home" class="anchor-alias" aria-hidden="true"></span><h2 id="about-heading">About me</h2><div class="about-text">$bio</div><div class="research-overview" aria-label="Research interests">$research_overview</div></section>
+
+      <section class="content-section news-section" id="news" aria-labelledby="news-heading"><span id="awards" class="anchor-alias" aria-hidden="true"></span><div class="section-heading"><h2 id="news-heading">Recent updates</h2></div><ul class="news-list">$news_recent</ul><details class="news-archive"><summary>Earlier updates <span>($news_archive_count)</span></summary><ul class="news-list">$news_archive</ul></details></section>
+
+      <section class="content-section publications-section" id="publications" aria-labelledby="publications-heading">
+        <div class="section-heading"><h2 id="publications-heading">Publications</h2><a href="contents/publications.bib" download>Download BibTeX</a></div><p class="section-description">Selected papers and preprints. <strong>$name</strong> is highlighted; expand Summary for a brief overview.</p>
+        <div class="publication-controls" aria-label="Publication filters"><div class="publication-toolbar"><div class="view-switch" role="group" aria-label="Publication selection"><button type="button" data-view="selected" aria-pressed="true">Selected <span>$selected_count</span></button><button type="button" data-view="all" aria-pressed="false">All work <span>$count</span></button></div><label class="search-field">$icon_search<span class="sr-only">Search publication titles, authors, and venues</span><input id="publication-search" type="search" placeholder="Search papers, authors, venues…" autocomplete="off"></label><label class="year-filter"><span class="sr-only">Publication year</span><select id="publication-year"><option value="all">All years</option>$year_options</select></label></div><div class="topic-filters" role="group" aria-label="Research topic"><button type="button" data-topic="all" aria-pressed="true">All topics</button><button type="button" data-topic="agents" aria-pressed="false">AI agents</button><button type="button" data-topic="security" aria-pressed="false">Security</button><button type="button" data-topic="denoising" aria-pressed="false">Denoising</button><button type="button" data-topic="other" aria-pressed="false">Other research</button></div></div>
+        <p id="publication-status" class="publication-status" role="status" aria-live="polite">$count publications and preprints</p><div id="publication-list">$publications</div><div class="empty-state" id="no-publications" hidden><h3>No matching publications</h3><p>Try a different keyword, topic, or year.</p><button type="button" class="button" id="reset-filters">Reset filters</button></div>
+      </section>
+
+      <section class="content-section research-section" id="research" aria-labelledby="research-heading"><div class="section-heading"><h2 id="research-heading">Research directions</h2></div><div class="directions-list">$research</div></section>
+      <section class="content-section projects-section" id="projects" aria-labelledby="projects-heading"><div class="section-heading"><h2 id="projects-heading">Open source</h2><a href="https://github.com/CoderWZW" target="_blank" rel="noopener noreferrer">GitHub profile</a></div><div class="project-list">$projects</div></section>
+      <section class="content-section experience-section" id="experience" aria-labelledby="experience-heading"><div class="section-heading"><h2 id="experience-heading">Experience &amp; service</h2></div><div class="experience-grid"><div><h3 class="subsection-title">Education &amp; experience</h3><ul class="timeline">$education</ul></div><aside class="service"><h3 class="subsection-title">Academic service</h3><p>Conference reviewer</p><div class="service-venues">$service_conferences</div><p>Journal reviewer</p><ul>$service_journals</ul><p class="tutorial-note"><a href="https://secure-robust-recsys.github.io/" target="_blank" rel="noopener noreferrer">WSDM 2025 tutorial: Secure &amp; Robust Recommender Systems</a></p></aside></div></section>
     </div>
-  </header>
-
-  <main id="main">
-    <section class="hero content-width" id="about" aria-labelledby="name-heading">
-      <div class="hero-copy">
-        <p class="eyebrow hero-eyebrow">Recommender systems <span aria-hidden="true">/</span> Trustworthy AI</p>
-        <h1 id="name-heading">$name<span class="chinese-name" lang="zh-Hans">$chinese_name</span></h1>
-        <p class="hero-statement">Building trustworthy recommendation<br class="desktop-break"> with intelligent agents.</p>
-        <p class="affiliation">$school<br><strong>$affiliation</strong></p>
-        <div class="hero-actions"><a class="button button-primary" href="mailto:$email">$icon_mail Get in touch</a><a class="button button-secondary" href="#publications">Explore my research</a></div>
-        <div class="social-links" aria-label="Academic profiles">$socials</div>
-      </div>
-      <figure class="portrait-block">
-        <div class="portrait-frame"><img src="$photo" alt="Zongwei Wang overlooking a riverside town" width="400" height="400" fetchpriority="high"></div>
-        <figcaption><span class="portrait-line" aria-hidden="true"></span>Curiosity, collaboration, and reliable AI.</figcaption>
-      </figure>
-    </section>
-
-    <div class="content-width intro-row">
-      <section class="about-text" aria-label="Biography"><p class="eyebrow">A little about me</p>$bio</section>
-      <aside class="focus-note"><p class="eyebrow">Current focus</p><p>From securing recommendation pipelines to building agents that learn, collaborate, and improve.</p><a href="#research">Research directions</a></aside>
-    </div>
-
-    <section class="research-section section-space" id="research" aria-labelledby="research-heading">
-      <div class="content-width"><div class="section-heading"><div><p class="eyebrow">Questions I work on</p><h2 id="research-heading">Research directions</h2></div><p>Better decisions.<br>More reliable intelligence.</p></div><div class="directions-grid">$research</div></div>
-    </section>
-
-    <section class="content-width section-space" aria-labelledby="featured-heading"><div class="section-heading"><div><p class="eyebrow">A closer look</p><h2 id="featured-heading">Research spotlight</h2></div><a href="#publications">Browse publications</a></div><div class="featured-grid">$featured</div></section>
-
-    <section class="content-width news-section" id="news" aria-labelledby="news-heading"><div><p class="eyebrow">From the research desk</p><h2 id="news-heading">Recent updates</h2></div><ul class="news-list">$news</ul></section>
-
-    <section class="content-width section-space publications-section" id="publications" aria-labelledby="publications-heading">
-      <div class="section-heading"><div><p class="eyebrow">Papers, tutorials &amp; preprints</p><h2 id="publications-heading">Publications</h2></div><a class="bib-download" href="contents/publications.bib" download>Download BibTeX</a></div>
-      <p class="section-description">Selected work and collaborative research. My name is highlighted; arXiv preprints are marked separately from published work.</p>
-      <div class="publication-controls" aria-label="Publication filters">
-        <div class="publication-toolbar"><div class="view-switch" role="group" aria-label="Publication selection"><button type="button" data-view="selected" aria-pressed="true">Selected work <span>$selected_count</span></button><button type="button" data-view="all" aria-pressed="false">All work <span>$count</span></button></div><label class="search-field">$icon_search<span class="sr-only">Search publication titles, authors, and venues</span><input id="publication-search" type="search" placeholder="Search papers, authors, venues…" autocomplete="off"></label></div>
-        <div class="filter-toolbar"><div class="topic-filters" role="group" aria-label="Research topic"><button type="button" data-topic="all" aria-pressed="true">All topics</button><button type="button" data-topic="agents" aria-pressed="false">AI agents</button><button type="button" data-topic="security" aria-pressed="false">Security</button><button type="button" data-topic="denoising" aria-pressed="false">Denoising</button><button type="button" data-topic="other" aria-pressed="false">Other research</button></div><label class="year-filter"><span class="sr-only">Publication year</span><select id="publication-year"><option value="all">All years</option>$year_options</select></label></div>
-      </div>
-      <p id="publication-status" class="publication-status" role="status" aria-live="polite">$count publications and preprints</p>
-      <div id="publication-list">$publications</div>
-      <div class="empty-state" id="no-publications" hidden><h3>No matching publications</h3><p>Try a different keyword, topic, or year.</p><button type="button" class="button button-secondary" id="reset-filters">Reset filters</button></div>
-    </section>
-
-    <section class="projects-section section-space" id="projects" aria-labelledby="projects-heading"><div class="content-width"><div class="section-heading"><div><p class="eyebrow">Code for the research community</p><h2 id="projects-heading">Open source</h2></div><a href="https://github.com/CoderWZW" target="_blank" rel="noopener noreferrer">More on GitHub</a></div><div class="project-list">$projects</div></div></section>
-
-    <section class="content-width section-space experience-section" id="experience" aria-labelledby="experience-heading"><div class="section-heading"><div><p class="eyebrow">Academic background</p><h2 id="experience-heading">Experience &amp; service</h2></div></div><div class="experience-grid"><div><h3 class="subsection-title">Education &amp; experience</h3><ul class="timeline">$education</ul></div><aside class="service"><h3 class="subsection-title">Academic service</h3><p>Reviewer for conferences</p><div class="service-venues">$service_conferences</div><p>Reviewer for journals</p><ul>$service_journals</ul><div class="tutorial-note"><p class="eyebrow">WSDM 2025 tutorial</p><a href="https://secure-robust-recsys.github.io/" target="_blank" rel="noopener noreferrer">Towards Secure and Robust Recommender Systems: A Data-Centric Perspective</a></div></aside></div></section>
-
-    <section class="contact-section" id="contact" aria-labelledby="contact-heading"><div class="content-width contact-inner"><div><p class="eyebrow">Let’s exchange ideas</p><h2 id="contact-heading">Interested in trustworthy<br>recommendation and AI agents?</h2><p>I welcome conversations about research and collaboration.</p></div><a class="contact-email" href="mailto:$email">$email</a></div></section>
   </main>
 
-  <footer class="content-width site-footer"><p>© $year $name <span lang="zh-Hans">$chinese_name</span></p><p>Updated $updated <span aria-hidden="true">·</span> <a href="https://github.com/CoderWZW/CoderWZW.github.io" target="_blank" rel="noopener noreferrer">Website source</a></p><a href="#page-top">Back to top</a></footer>
-  <p id="copy-status" class="sr-only" role="status" aria-live="polite"></p>
+  <footer class="content-width site-footer"><p>© $year $name <span lang="zh-Hans">$chinese_name</span></p><p>Updated $updated <span aria-hidden="true">·</span> <a href="https://github.com/CoderWZW/CoderWZW.github.io" target="_blank" rel="noopener noreferrer">Website source</a></p><a href="#page-top">Back to top</a></footer><p id="copy-status" class="sr-only" role="status" aria-live="polite"></p>
 </body>
 </html>

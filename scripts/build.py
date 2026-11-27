@@ -44,10 +44,11 @@ def icon(name, cls=''):
     }
     return f'<svg class="icon {e(cls)}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{paths[name]}</svg>'
 
-def link(url, text, cls=''):
+def link(url, text, cls='', title=None):
     assert url.startswith(('https://', 'mailto:', '#', 'contents/')), f'Unsafe URL: {url}'
     extra = ' target="_blank" rel="noopener noreferrer"' if url.startswith('https://') else ''
-    return f'<a href="{e(url)}" class="{e(cls)}"{extra}>{text}</a>'
+    title_attr = f' title="{e(title)}"' if title else ''
+    return f'<a href="{e(url)}" class="{e(cls)}"{title_attr}{extra}>{text}</a>'
 
 def paper_url(p):
     if p.get('doi'):
@@ -85,6 +86,8 @@ def paper_links(p):
     for field, label in [('code', 'Code'), ('website', 'Project')]:
         if p.get(field):
             links.append(link(p[field], label))
+    if p.get('summary'):
+        links.append(f'<details class="paper-summary-disclosure"><summary>Summary</summary><p class="paper-summary">{e(p["summary"])}</p></details>')
     citation = e(bibtex(p))
     links.append(f'<details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>{citation}</code></pre><button class="copy-citation" type="button">{icon("copy")} Copy BibTeX</button></div></details>')
     return '<div class="paper-links">' + ''.join(links) + '</div>'
@@ -92,12 +95,10 @@ def paper_links(p):
 def render_paper(p):
     authors = ', '.join(f'<strong>{e(a)}</strong>' if a == site['name'] else e(a) for a in p['authors'])
     role = f'<span class="author-role">{e(p["role"])}</span>' if p.get('role') else ''
-    summary = f'<p class="paper-summary">{e(p["summary"])}</p>' if p.get('summary') else ''
     badge = 'preprint' if p['kind'] == 'preprint' else 'published'
     type_label = {'preprint': 'Preprint', 'conference': 'Conference', 'journal': 'Journal', 'tutorial': 'Tutorial'}[p['kind']]
     return f'''<article class="publication" id="paper-{e(p['id'])}" data-selected="{str(p['selected']).lower()}" data-topics="{e(' '.join(p['topics']))}" data-year="{p['year']}">
-      <div class="publication-venue"><span class="venue-badge {badge}">{e(p['venue'])}</span><span class="paper-type">{type_label}</span></div>
-      <div class="publication-body"><h4>{link(paper_url(p), e(p['title']))}</h4><p class="paper-authors">{authors}</p>{role}{summary}{paper_links(p)}</div>
+      <div class="publication-body"><h4>{link(paper_url(p), e(p['title']))}</h4><p class="paper-authors">{authors}</p>{role}<div class="paper-meta"><div class="publication-venue"><span class="venue-badge {badge}">{e(p['venue'])}</span><span class="paper-type">{type_label}</span></div>{paper_links(p)}</div></div>
     </article>'''
 
 socials = ''.join(link(item['url'], e(item['label']), 'social-link') for item in site['links'])
@@ -109,20 +110,25 @@ for paragraph in site['bio']:
     bio.append(f'<p>{text}</p>')
 
 directions = []
+research_overview = []
+research_anchors = ['research-security', 'research-agents', 'research-trust']
 for index, direction in enumerate(site['research']):
     works = ''.join(link(paper_url(by_id[key]), e(short_name(by_id[key]))) for key in direction['works'])
-    directions.append(f'''<article class="direction"><div class="direction-icon">{icon(['shield', 'spark', 'agents'][index])}</div><p class="eyebrow">{e(direction['label'])}</p><h3>{e(direction['title'])}</h3><p>{e(direction['description'])}</p><div class="direction-works">{works}</div></article>''')
-
-featured = []
-for key in site['featured']:
-    p = by_id[key]
-    featured.append(f'''<article class="featured-paper"><div class="featured-meta"><span>{e(short_name(p))}</span><span>{e(p['venue'])} · {p['year']}{' · Preprint' if p['kind'] == 'preprint' else ''}</span></div><h3>{link(paper_url(p), e(p['title']))}</h3><p>{e(p.get('summary', ''))}</p><div class="featured-links">{link(paper_url(p), 'Read paper')}{link(p['code'], 'View code') if p.get('code') else ''}</div></article>''')
+    anchor = research_anchors[index]
+    research_overview.append(link('#' + anchor, e(direction['title'])))
+    directions.append(f'''<article class="direction" id="{anchor}"><h3>{e(direction['title'])}</h3><div><p>{e(direction['description'])}</p><div class="direction-works">{works}</div></div></article>''')
 
 news = []
 for item in site['news']:
     text = e(item['text'])
     if item.get('paper'):
-        text += ' ' + link(paper_url(by_id[item['paper']]), 'Read paper', 'news-link')
+        p = by_id[item['paper']]
+        if 'has been accepted by ACM Transactions on Information Systems' in item['text']:
+            text = 'Accepted by <strong>ACM TOIS</strong>: ' + link(paper_url(p), e(short_name(p)), 'news-link', p['title']) + '.'
+        elif item['text'].startswith(short_name(p) + ':'):
+            text = link(paper_url(p), e(short_name(p)), 'news-link', p['title']) + ':' + e(item['text'].split(':', 1)[1])
+        else:
+            text += ' ' + link(paper_url(p), 'Read paper', 'news-link')
     news.append(f'<li><time datetime="{item["datetime"]}">{e(item["date"])}</time><p>{text}</p></li>')
 
 years = sorted({p['year'] for p in papers}, reverse=True)
@@ -132,7 +138,7 @@ for year in years:
 
 projects = []
 for item in site['projects']:
-    projects.append(f'''<article class="project"><div class="project-icon">{icon('code')}</div><div class="project-body"><p class="eyebrow">{e(item['tag'])}</p><h3>{link(item['url'], e(item['name']))}</h3><p>{e(item['description'])}</p></div><div class="project-links">{link(item['url'], 'Repository')}{link(paper_url(by_id[item['paper']]), 'Paper')}</div></article>''')
+    projects.append(f'''<article class="project"><div class="project-heading"><h3>{link(item['url'], e(item['name']))}</h3><div class="project-links">{link(item['url'], 'Code')}{link(paper_url(by_id[item['paper']]), 'Paper')}</div></div><p>{e(item['description'])}</p></article>''')
 
 education = ''.join(f'<li><time>{e(item["date"])}</time><div><h3>{e(item["title"])}</h3><p>{e(item["detail"])}</p></div></li>' for item in site['education'])
 service_conferences = ''.join(f'<span>{e(name)}</span>' for name in site['service']['conferences'])
@@ -150,7 +156,8 @@ template = Template((ROOT / 'scripts/page.html').read_text())
 html = template.substitute(
     name=e(site['name']), chinese_name=e(site['chinese_name']), email=e(site['email']),
     affiliation=e(site['affiliation']), school=e(site['school']), photo=e(site['photo']),
-    socials=socials, bio=''.join(bio), research=''.join(directions), featured=''.join(featured), news=''.join(news),
+    socials=socials, bio=''.join(bio), research=''.join(directions), research_overview=''.join(research_overview),
+    news_recent=''.join(news[:3]), news_archive=''.join(news[3:]), news_archive_count=max(0, len(news) - 3),
     publications=''.join(publications), year_options=''.join(f'<option value="{y}">{y}</option>' for y in years),
     count=len(papers), selected_count=sum(p['selected'] for p in papers), projects=''.join(projects),
     education=education, service_conferences=service_conferences, service_journals=service_journals,
