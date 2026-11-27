@@ -1,0 +1,926 @@
+{
+  "name": "Zongwei Wang",
+  "chinese_name": "王宗威",
+  "email": "zongwei@cqu.edu.cn",
+  "affiliation": "Chongqing University",
+  "school": "School of Big Data & Software Engineering",
+  "updated": "2026-11-27",
+  "photo": "static/assets/img/photo.jpg",
+  "links": [
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=pedoYGAAAAAJ"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/CoderWZW"
+    },
+    {
+      "label": "DBLP",
+      "url": "https://dblp.org/pid/125/8211-2.html"
+    },
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0000-0002-9774-4596"
+    }
+  ],
+  "bio": [
+    "I study how to make recommender systems and AI agents more trustworthy. My research connects adversarial security, data quality, and multi-agent learning, with a growing focus on agents that improve through interaction, feedback, and reusable skills.",
+    "I conduct my doctoral research at the School of Big Data & Software Engineering, Chongqing University, supervised by Prof. Min Gao. In 2024, I visited The University of Queensland and worked with Prof. Hongzhi Yin."
+  ],
+  "research": [
+    {
+      "title": "Secure recommendation",
+      "label": "Robustness & defense",
+      "description": "Understanding poisoning, text manipulation, and spectral vulnerabilities in graph and LLM-based recommenders; developing practical detection and defense methods.",
+      "works": [
+        "backfires",
+        "idfree",
+        "clear"
+      ]
+    },
+    {
+      "title": "Self-improving agents",
+      "label": "Learning & co-evolution",
+      "description": "Building recommender and user agents that learn from interaction, discover reusable communication skills, and adapt their decision-making over time.",
+      "works": [
+        "coars",
+        "agentcom",
+        "ruleagent"
+      ]
+    },
+    {
+      "title": "Trustworthy multi-agent AI",
+      "label": "Collaboration & human alignment",
+      "description": "Combining complementary agent perspectives for reliable decisions, while studying misinformation, belief manipulation, and bias in human-facing agents.",
+      "works": [
+        "pamas",
+        "outgroup"
+      ]
+    }
+  ],
+  "featured": [
+    "coars",
+    "ruleagent",
+    "outgroup"
+  ],
+  "news": [
+    {
+      "date": "Aug 2026",
+      "datetime": "2026-08",
+      "text": "AgentCom: personalized communication skills and failure-driven skill evolution for recommender agents.",
+      "paper": "agentcom"
+    },
+    {
+      "date": "Apr 2026",
+      "datetime": "2026-04",
+      "text": "CoARS: self-distilled reinforcement learning for co-evolving recommender and user agents.",
+      "paper": "coars"
+    },
+    {
+      "date": "Apr 2026",
+      "datetime": "2026-04",
+      "text": "Two papers accepted at SIGIR 2026, on LLM recommendation security and generative bid shading."
+    },
+    {
+      "date": "Jan 2026",
+      "datetime": "2026-01",
+      "text": "Two papers accepted at WWW 2026, including PAMAS for multi-agent misinformation detection.",
+      "paper": "pamas"
+    }
+  ],
+  "education": [
+    {
+      "date": "Since Sep 2023",
+      "title": "Doctoral research · Software Engineering",
+      "detail": "Chongqing University · Advisor: Prof. Min Gao"
+    },
+    {
+      "date": "2024",
+      "title": "Visiting student",
+      "detail": "The University of Queensland · Host: Prof. Hongzhi Yin"
+    },
+    {
+      "date": "Jul 2022 – Sep 2023",
+      "title": "Research assistant",
+      "detail": "Chongqing University"
+    },
+    {
+      "date": "Sep 2018 – Jun 2021",
+      "title": "Master’s studies · Software Engineering & Vehicle Engineering",
+      "detail": "Chongqing University"
+    },
+    {
+      "date": "Sep 2014 – Jun 2018",
+      "title": "Bachelor’s studies · Big Data & Software Engineering",
+      "detail": "Chongqing University"
+    }
+  ],
+  "service": {
+    "conferences": [
+      "KDD",
+      "SIGIR",
+      "WWW",
+      "WSDM",
+      "CIKM"
+    ],
+    "journals": [
+      "IEEE TPAMI",
+      "IEEE TKDE",
+      "ACM TOIS",
+      "Information Sciences",
+      "Neural Networks",
+      "Knowledge-Based Systems"
+    ]
+  },
+  "projects": [
+    {
+      "name": "CoARS",
+      "tag": "Agentic recommendation",
+      "description": "A research codebase for co-evolving recommender and user agents, including sequential recommendation tools and evaluation utilities.",
+      "url": "https://github.com/CoderWZW/CoARS",
+      "paper": "coars"
+    },
+    {
+      "name": "RuleAgent",
+      "tag": "Autonomous denoising",
+      "description": "Language agents discover interpretable recommendation denoising rules, supported by the LossEraser training strategy.",
+      "url": "https://github.com/CoderWZW/RuleAgent",
+      "paper": "ruleagent"
+    },
+    {
+      "name": "ARLib",
+      "tag": "Recommendation security",
+      "description": "A framework for studying poisoning attacks on recommender systems, including contrastive recommendation vulnerabilities.",
+      "url": "https://github.com/CoderWZW/ARLib",
+      "paper": "clear"
+    },
+    {
+      "name": "PAMAS",
+      "tag": "Multi-agent detection",
+      "description": "Adaptive hierarchical agents aggregate complementary perspectives for misinformation detection.",
+      "url": "https://github.com/CoderWZW/PAMAS",
+      "paper": "pamas"
+    },
+    {
+      "name": "BOD",
+      "tag": "Recommendation denoising",
+      "description": "The implementation of efficient bi-level optimization for recommendation denoising, published at KDD 2023.",
+      "url": "https://github.com/CoderWZW/BOD",
+      "paper": "bod"
+    }
+  ],
+  "publications": [
+    {
+      "id": "agentcom",
+      "title": "Personalized Communication Skills for Agentic Recommender Systems",
+      "authors": [
+        "Zongwei Wang",
+        "Min Gao",
+        "Guangyu Hu",
+        "Xinyi Gao",
+        "Junliang Yu"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "kind": "preprint",
+      "topics": [
+        "agents"
+      ],
+      "selected": true,
+      "arxiv": "2608.08417",
+      "summary": "Personalized advisor communication, reusable skills, and failure-driven skill evolution for user agents."
+    },
+    {
+      "id": "coars",
+      "title": "Self-Distilled Reinforcement Learning for Co-Evolving Agentic Recommender Systems",
+      "authors": [
+        "Zongwei Wang",
+        "Min Gao",
+        "Hongzhi Yin",
+        "Junliang Yu",
+        "Tong Chen",
+        "Quoc Viet Hung Nguyen",
+        "Shazia Sadiq",
+        "Tianrui Li"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "kind": "preprint",
+      "topics": [
+        "agents"
+      ],
+      "selected": true,
+      "arxiv": "2604.10029",
+      "code": "https://github.com/CoderWZW/CoARS",
+      "summary": "Co-evolving recommender and user agents through interaction rewards and self-distilled credit assignment."
+    },
+    {
+      "id": "ruleagent",
+      "title": "RuleAgent: Discovering Rules for Recommendation Denoising with Autonomous Language Agents",
+      "authors": [
+        "Zongwei Wang",
+        "Min Gao",
+        "Junliang Yu",
+        "Yupeng Hou",
+        "Shazia Sadiq",
+        "Hongzhi Yin"
+      ],
+      "year": 2026,
+      "venue": "ACM TOIS",
+      "kind": "journal",
+      "topics": [
+        "agents",
+        "denoising"
+      ],
+      "selected": true,
+      "doi": "10.1145/3841469",
+      "arxiv": "2503.23374",
+      "code": "https://github.com/CoderWZW/RuleAgent",
+      "summary": "Autonomous discovery of interpretable denoising rules, with LossEraser for efficient training updates."
+    },
+    {
+      "id": "secure-survey",
+      "title": "Secure Recommender Systems: A Co-evolutionary Survey of Vulnerabilities, Attacks, and Defenses",
+      "authors": [
+        "Zongwei Wang",
+        "Min Gao",
+        "Junliang Yu",
+        "Sijia Li",
+        "Lei Zhou",
+        "Mingchao Cheng",
+        "Juntao Liu",
+        "Tong Chen",
+        "Shazia Sadiq",
+        "Hongzhi Yin"
+      ],
+      "year": 2026,
+      "venue": "ACM TOIS",
+      "kind": "journal",
+      "topics": [
+        "security"
+      ],
+      "selected": true,
+      "doi": "10.1145/3849811",
+      "summary": "A unified view of how recommendation paradigms, adversarial threats, and defensive mechanisms evolve together."
+    },
+    {
+      "id": "outgroup",
+      "title": "When Agents See Humans as the Outgroup: Belief-Dependent Bias in LLM-Powered Agents",
+      "authors": [
+        "Zongwei Wang",
+        "Bincheng Gu",
+        "Hongyu Yu",
+        "Junliang Yu",
+        "Tao He",
+        "Jiayin Feng",
+        "Chenghua Lin",
+        "Min Gao"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "kind": "preprint",
+      "topics": [
+        "agents",
+        "security"
+      ],
+      "selected": true,
+      "arxiv": "2601.00240",
+      "code": "https://github.com/CoderWZW/BPA",
+      "summary": "Intergroup bias, identity-belief manipulation, and safeguards for agents interacting with people."
+    },
+    {
+      "id": "tasco",
+      "title": "Beyond Confidence: Stability-Aware Test-Time Adaptation for LLM Reasoning",
+      "authors": [
+        "Bincheng Gu",
+        "Min Gao",
+        "Zongwei Wang",
+        "Yibing Bai",
+        "Yulan He",
+        "Junliang Yu"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "kind": "preprint",
+      "topics": [
+        "agents"
+      ],
+      "selected": false,
+      "arxiv": "2609.11393"
+    },
+    {
+      "id": "latent-reasoning",
+      "title": "Where Reasoning Matters: Rethinking Latent Reasoning in Semantic ID-based Generative Recommendation",
+      "authors": [
+        "Shangxin Yang",
+        "Min Gao",
+        "Zongwei Wang",
+        "Junliang Yu"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "kind": "preprint",
+      "topics": [
+        "agents"
+      ],
+      "selected": false,
+      "arxiv": "2607.12425"
+    },
+    {
+      "id": "dual-view",
+      "title": "Disagreement as Signals: Dual-view Calibration for Sequential Recommendation Denoising",
+      "authors": [
+        "Sijia Li",
+        "Min Gao",
+        "Zongwei Wang",
+        "Zhiyi Liu",
+        "Xin Xia",
+        "Yi Zhang"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "kind": "preprint",
+      "topics": [
+        "denoising"
+      ],
+      "selected": false,
+      "arxiv": "2604.24048"
+    },
+    {
+      "id": "puda",
+      "title": "Prompt-Unknown Promotion Attacks against LLM-based Sequential Recommender Systems",
+      "authors": [
+        "Yuchuan Zhao",
+        "Tong Chen",
+        "Junliang Yu",
+        "Zongwei Wang",
+        "Lizhen Cui",
+        "Hongzhi Yin"
+      ],
+      "year": 2026,
+      "venue": "SIGIR",
+      "kind": "conference",
+      "topics": [
+        "security",
+        "agents"
+      ],
+      "selected": false,
+      "arxiv": "2604.23640"
+    },
+    {
+      "id": "bid-shading",
+      "title": "Generative Bid Shading in Real-Time Bidding Advertising",
+      "authors": [
+        "Yinqiu Huang",
+        "Hao Ma",
+        "Wenshuai Chen",
+        "Zongwei Wang",
+        "Shuli Wang",
+        "Yongqiang Zhang",
+        "Xue Wei",
+        "Yinhua Zhu",
+        "Haitao Wang",
+        "Xingxing Wang"
+      ],
+      "year": 2026,
+      "venue": "SIGIR",
+      "kind": "conference",
+      "topics": [
+        "other"
+      ],
+      "selected": false
+    },
+    {
+      "id": "pamas",
+      "title": "PAMAS: Self-Adaptive Multi-Agent System with Perspective Aggregation for Misinformation Detection",
+      "authors": [
+        "Zongwei Wang",
+        "Min Gao",
+        "Junliang Yu",
+        "Tong Chen",
+        "Chenghua Lin"
+      ],
+      "year": 2026,
+      "venue": "WWW",
+      "kind": "conference",
+      "topics": [
+        "agents",
+        "security"
+      ],
+      "selected": true,
+      "doi": "10.1145/3774904.3792166",
+      "code": "https://github.com/CoderWZW/PAMAS",
+      "summary": "Hierarchical collaboration and adaptive perspective aggregation for reliable misinformation detection."
+    },
+    {
+      "id": "fingerprints",
+      "title": "Prompt-Induced Linguistic Fingerprints for LLM-Generated Fake News Detection",
+      "authors": [
+        "Chi Wang",
+        "Min Gao",
+        "Zongwei Wang",
+        "Junwei Yin",
+        "Kai Shu",
+        "Chenghua Lin"
+      ],
+      "year": 2026,
+      "venue": "WWW",
+      "kind": "conference",
+      "topics": [
+        "security",
+        "agents"
+      ],
+      "selected": false
+    },
+    {
+      "id": "backfires",
+      "title": "When Graph Contrastive Learning Backfires: Spectral Vulnerability and Defense in Recommendation",
+      "authors": [
+        "Zongwei Wang",
+        "Min Gao",
+        "Junliang Yu",
+        "Shazia Sadiq",
+        "Hongzhi Yin",
+        "Ling Liu"
+      ],
+      "year": 2026,
+      "venue": "ACM TOIS",
+      "kind": "journal",
+      "topics": [
+        "security"
+      ],
+      "selected": true,
+      "doi": "10.1145/3779448",
+      "arxiv": "2507.07436",
+      "code": "https://github.com/CoderWZW/ARLib",
+      "summary": "Spectral analysis of promotion vulnerabilities in graph contrastive recommendation, with targeted mitigation."
+    },
+    {
+      "id": "model-extraction",
+      "title": "Budget and Frequency Controlled Cost-Aware Model Extraction Attack on Sequential Recommenders",
+      "authors": [
+        "Lei Zhou",
+        "Min Gao",
+        "Zongwei Wang",
+        "Yibing Bai"
+      ],
+      "year": 2025,
+      "venue": "CIKM",
+      "kind": "conference",
+      "topics": [
+        "security"
+      ],
+      "selected": false,
+      "role": "Co-corresponding author"
+    },
+    {
+      "id": "ordered",
+      "title": "Linking Ordered and Orderless Modeling for Sequential Recommendation",
+      "authors": [
+        "Sijia Li",
+        "Min Gao",
+        "Zongwei Wang",
+        "Yibing Bai",
+        "Wuhan Chen"
+      ],
+      "year": 2025,
+      "venue": "CIKM",
+      "kind": "conference",
+      "topics": [
+        "other"
+      ],
+      "selected": false
+    },
+    {
+      "id": "sequences-humans",
+      "title": "Seeing Sequences like Humans: Pattern Classification Driven Time-Series Forecasting via Vision Language Models",
+      "authors": [
+        "Xingyu Liu",
+        "Min Gao",
+        "Zongwei Wang",
+        "Yibing Bai"
+      ],
+      "year": 2025,
+      "venue": "CIKM",
+      "kind": "conference",
+      "topics": [
+        "other"
+      ],
+      "selected": false
+    },
+    {
+      "id": "stacking",
+      "title": "Progressive Stacking for Scalable Graph Condensation",
+      "authors": [
+        "Yibing Bai",
+        "Min Gao",
+        "Zongwei Wang",
+        "Xinyi Gao",
+        "Wentao Li"
+      ],
+      "year": 2025,
+      "venue": "KDD",
+      "kind": "conference",
+      "topics": [
+        "other"
+      ],
+      "selected": false
+    },
+    {
+      "id": "freqllm",
+      "title": "FreqLLM: Frequency-Aware Large Language Models for Time Series Forecasting",
+      "authors": [
+        "Shunnan Wang",
+        "Min Gao",
+        "Zongwei Wang",
+        "Yibing Bai",
+        "Feng Jiang",
+        "Guansong Pang"
+      ],
+      "year": 2025,
+      "venue": "IJCAI",
+      "kind": "conference",
+      "topics": [
+        "other"
+      ],
+      "selected": false
+    },
+    {
+      "id": "idfree",
+      "title": "ID-Free Not Risk-Free: LLM-Powered Agents Unveil Risks in ID-Free Recommender Systems",
+      "authors": [
+        "Zongwei Wang",
+        "Min Gao",
+        "Junliang Yu",
+        "Xinyi Gao",
+        "Quoc Viet Hung Nguyen",
+        "Shazia Sadiq",
+        "Hongzhi Yin"
+      ],
+      "year": 2025,
+      "venue": "SIGIR",
+      "kind": "conference",
+      "topics": [
+        "security",
+        "agents"
+      ],
+      "selected": true,
+      "doi": "10.1145/3726302.3730003",
+      "arxiv": "2409.11690",
+      "summary": "Multi-agent text rewriting exposes promotion risks in ID-free recommenders and motivates detection safeguards."
+    },
+    {
+      "id": "graph-sequence",
+      "title": "Graph with Sequence: Broad-Range Semantic Modeling for Fake News Detection",
+      "authors": [
+        "Junwei Yin",
+        "Min Gao",
+        "Kai Shu",
+        "Wentao Li",
+        "Yinqiu Huang",
+        "Zongwei Wang"
+      ],
+      "year": 2025,
+      "venue": "WWW",
+      "kind": "conference",
+      "topics": [
+        "security"
+      ],
+      "selected": false
+    },
+    {
+      "id": "tutorial",
+      "title": "Towards Secure and Robust Recommender Systems: A Data-Centric Perspective",
+      "authors": [
+        "Zongwei Wang",
+        "Junliang Yu",
+        "Tong Chen",
+        "Hongzhi Yin",
+        "Shazia Sadiq",
+        "Min Gao"
+      ],
+      "year": 2025,
+      "venue": "WSDM",
+      "kind": "tutorial",
+      "topics": [
+        "security",
+        "denoising"
+      ],
+      "selected": true,
+      "doi": "10.1145/3701551.3703484",
+      "website": "https://secure-robust-recsys.github.io/",
+      "summary": "A tutorial connecting recommendation data quality, adversarial threats, and robust learning."
+    },
+    {
+      "id": "large",
+      "title": "LARGE: A leadership perception framework for group recommendation",
+      "authors": [
+        "Dingyi Gan",
+        "Min Gao",
+        "Wentao Li",
+        "Zongwei Wang",
+        "Linxin Guo",
+        "Feng Jiang",
+        "Yuqi Song"
+      ],
+      "year": 2025,
+      "venue": "Expert Systems with Applications",
+      "kind": "journal",
+      "topics": [
+        "other"
+      ],
+      "selected": false,
+      "paper": "https://www.sciencedirect.com/science/article/abs/pii/S0957417424022838"
+    },
+    {
+      "id": "adaptive-graph",
+      "title": "A unified adaptive graph structure generation method for spatio-temporal graph forecasting",
+      "authors": [
+        "Xu Wang",
+        "Nanjie Lai",
+        "Peiji Liu",
+        "Zongwei Wang",
+        "Min Gao"
+      ],
+      "year": 2024,
+      "venue": "Knowledge-Based Systems",
+      "kind": "journal",
+      "topics": [
+        "other"
+      ],
+      "selected": false,
+      "paper": "https://www.sciencedirect.com/science/article/abs/pii/S095070512401445X"
+    },
+    {
+      "id": "clear",
+      "title": "Unveiling Vulnerabilities of Contrastive Recommender Systems to Poisoning Attacks",
+      "authors": [
+        "Zongwei Wang",
+        "Junliang Yu",
+        "Min Gao",
+        "Hongzhi Yin",
+        "Bin Cui",
+        "Shazia Sadiq"
+      ],
+      "year": 2024,
+      "venue": "KDD",
+      "kind": "conference",
+      "topics": [
+        "security"
+      ],
+      "selected": true,
+      "arxiv": "2311.18244",
+      "code": "https://github.com/CoderWZW/ARLib/blob/main/attack/White/CLeaR.py",
+      "summary": "Bi-level poisoning optimization reveals security weaknesses in contrastive recommendation models."
+    },
+    {
+      "id": "poison-survey",
+      "title": "Poisoning Attacks and Defenses in Recommender Systems: A Survey",
+      "authors": [
+        "Zongwei Wang",
+        "Junliang Yu",
+        "Min Gao",
+        "Wei Yuan",
+        "Guanhua Ye",
+        "Shazia Sadiq",
+        "Hongzhi Yin"
+      ],
+      "year": 2024,
+      "venue": "arXiv",
+      "kind": "preprint",
+      "topics": [
+        "security"
+      ],
+      "selected": false,
+      "arxiv": "2406.01022"
+    },
+    {
+      "id": "stealthy",
+      "title": "Stealthy attack on graph recommendation system",
+      "authors": [
+        "Hao Ma",
+        "Min Gao",
+        "Feng Wei",
+        "Zongwei Wang",
+        "Feng Jiang",
+        "Zehua Zhao",
+        "Zhengyi Yang"
+      ],
+      "year": 2024,
+      "venue": "Expert Systems with Applications",
+      "kind": "journal",
+      "topics": [
+        "security"
+      ],
+      "selected": false,
+      "doi": "10.1016/j.eswa.2024.124476"
+    },
+    {
+      "id": "ranking-enhanced",
+      "title": "Ranking Enhanced Fine-grained Contrastive Learning for Recommendation",
+      "authors": [
+        "Yunhang Yao",
+        "Min Gao",
+        "Hongwei Zhou",
+        "Zongwei Wang",
+        "Zehua Zhao",
+        "Qingyu Xiong"
+      ],
+      "year": 2024,
+      "venue": "ICASSP",
+      "kind": "conference",
+      "topics": [
+        "other"
+      ],
+      "selected": false,
+      "paper": "https://ieeexplore.ieee.org/document/10446207/"
+    },
+    {
+      "id": "bod",
+      "title": "Efficient Bi-Level Optimization for Recommendation Denoising",
+      "authors": [
+        "Zongwei Wang",
+        "Min Gao",
+        "Wentao Li",
+        "Junliang Yu",
+        "Linxin Guo",
+        "Hongzhi Yin"
+      ],
+      "year": 2023,
+      "venue": "KDD",
+      "kind": "conference",
+      "topics": [
+        "denoising"
+      ],
+      "selected": true,
+      "doi": "10.1145/3580305.3599324",
+      "code": "https://github.com/CoderWZW/BOD",
+      "summary": "Adaptive bi-level optimization learns to reduce noisy implicit feedback in recommendation."
+    },
+    {
+      "id": "adopters",
+      "title": "Who Are the Best Adopters? User Selection Model for Free Trial Item Promotion",
+      "authors": [
+        "Shiqi Wang",
+        "Chongming Gao",
+        "Min Gao",
+        "Junliang Yu",
+        "Zongwei Wang",
+        "Hongzhi Yin"
+      ],
+      "year": 2023,
+      "venue": "IEEE Transactions on Big Data",
+      "kind": "journal",
+      "topics": [
+        "other"
+      ],
+      "selected": false,
+      "paper": "https://ieeexplore.ieee.org/document/9882319/",
+      "code": "https://github.com/Strawberry47/SMILE"
+    },
+    {
+      "id": "predictive",
+      "title": "Predictive and Contrastive: Dual-Auxiliary Learning for Recommendation",
+      "authors": [
+        "Yinghui Tao",
+        "Min Gao",
+        "Junliang Yu",
+        "Zongwei Wang",
+        "Qingyu Xiong",
+        "Xu Wang"
+      ],
+      "year": 2022,
+      "venue": "IEEE Transactions on Computational Social Systems",
+      "kind": "journal",
+      "topics": [
+        "other"
+      ],
+      "selected": false,
+      "paper": "https://ieeexplore.ieee.org/document/9815030/",
+      "code": "https://github.com/xhhhhhhh/Dual"
+    },
+    {
+      "id": "graybox",
+      "title": "Gray-Box Shilling Attack: An Adversarial Learning Approach",
+      "authors": [
+        "Zongwei Wang",
+        "Min Gao",
+        "Jundong Li",
+        "Junwei Zhang",
+        "Jiang Zhong"
+      ],
+      "year": 2022,
+      "venue": "ACM TIST",
+      "kind": "journal",
+      "topics": [
+        "security"
+      ],
+      "selected": true,
+      "doi": "10.1145/3512352",
+      "code": "https://github.com/CoderWZW/GSA_GANs"
+    },
+    {
+      "id": "stgsp",
+      "title": "ST-GSP: Spatial-Temporal Global Semantic Representation Learning for Urban Flow Prediction",
+      "authors": [
+        "Liang Zhao",
+        "Min Gao",
+        "Zongwei Wang"
+      ],
+      "year": 2022,
+      "venue": "WSDM",
+      "kind": "conference",
+      "topics": [
+        "other"
+      ],
+      "selected": false,
+      "doi": "10.1145/3488560.3498444",
+      "code": "https://github.com/k51/STGSP"
+    },
+    {
+      "id": "ada",
+      "title": "Ada: Adversarial Learning Based Data Augmentation for Malicious Users Detection",
+      "authors": [
+        "Jia Wang",
+        "Min Gao",
+        "Zongwei Wang",
+        "Chenghua Lin",
+        "Wei Zhou",
+        "Junhao Wen"
+      ],
+      "year": 2022,
+      "venue": "Applied Soft Computing",
+      "kind": "journal",
+      "topics": [
+        "security"
+      ],
+      "selected": false,
+      "code": "https://github.com/JJia000/Ada",
+      "paper": "https://www.sciencedirect.com/science/article/pii/S1568494622000035"
+    },
+    {
+      "id": "goat",
+      "title": "Ready for Emerging Threats to Recommender Systems? A Graph Convolution-based Generative Shilling Attack",
+      "authors": [
+        "Fan Wu",
+        "Min Gao",
+        "Junliang Yu",
+        "Zongwei Wang",
+        "Kecheng Liu",
+        "Xu Wang"
+      ],
+      "year": 2021,
+      "venue": "Information Sciences",
+      "kind": "journal",
+      "topics": [
+        "security"
+      ],
+      "selected": false,
+      "paper": "https://www.sciencedirect.com/science/article/pii/S0020025521007313",
+      "code": "https://github.com/silentair/GOAT"
+    },
+    {
+      "id": "path-reasoning",
+      "title": "Path-based Reasoning over Heterogeneous Networks for Recommendation via Bidirectional Modeling",
+      "authors": [
+        "Junwei Zhang",
+        "Min Gao",
+        "Junliang Yu",
+        "Linda Yang",
+        "Zongwei Wang",
+        "Qingyu Xiong"
+      ],
+      "year": 2021,
+      "venue": "Neurocomputing",
+      "kind": "journal",
+      "topics": [
+        "other"
+      ],
+      "selected": false,
+      "paper": "https://www.sciencedirect.com/science/article/pii/S0925231221010821",
+      "code": "https://github.com/0411tony/Yue"
+    },
+    {
+      "id": "minimax",
+      "title": "A Minimax Game for Generative and Discriminative Sample Models in Recommendation Systems",
+      "authors": [
+        "Zongwei Wang",
+        "Min Gao",
+        "Xinyi Wang",
+        "Junliang Yu",
+        "Qingyu Xiong",
+        "Junhao Wen"
+      ],
+      "year": 2019,
+      "venue": "PAKDD",
+      "kind": "conference",
+      "topics": [
+        "denoising"
+      ],
+      "selected": false,
+      "doi": "10.1007/978-3-030-16145-3_33",
+      "code": "https://github.com/CoderWZW/UGAN-CWGAN-"
+    }
+  ]
+}

@@ -1,177 +1,432 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta name="description" content="Academic Webpage" />
-    <meta name="author" content="senli1073" />
-    <title id="title"></title>
-
-    <!-- Icon -->
-    <link rel="icon" type="image/x-icon" href="static/assets/favicon.ico" />
-
-    <!-- Bootstrap icons-->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" />
-
-    <!-- Google fonts-->
-    <link rel="preconnect" href="https://fonts.gstatic.com" />
-    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,600;1,600&amp;display=swap"
-        rel="stylesheet" />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,300;0,500;0,600;0,700;1,300;1,500;1,600;1,700&amp;display=swap"
-        rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,400;1,400&amp;display=swap"
-        rel="stylesheet" />
-
-    <!-- Core theme CSS (includes Bootstrap)-->
-    <link type="text/css" href="static/css/styles.css" rel="stylesheet" />
-    <link type="text/css" href="static/css/main.css" rel="stylesheet" />
-
-    <!-- Bootstrap core JS-->
-    <script type="text/javascript" src="static/js/bootstrap.bundle.min.js"></script>
-
-    <!-- For Compatability -->
-    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
-    
-    <!-- Markdown -->
-    <script type="text/javascript" src="static/js/marked.min.js"></script>
-
-    <!-- Mathematics -->
-    <script>
-        // See https://docs.mathjax.org/en/latest/index.html for more details.
-        MathJax = {
-            tex: {
-                packages: {},              // extensions to use
-                inlineMath: [              // start/end delimiter pairs for in-line math
-                    ['$', '$'],
-                    ['\\(', '\\)']
-                ],
-                displayMath: [             // start/end delimiter pairs for display math
-                    ['$$', '$$'],
-                    ['\\[', '\\]']
-                ],
-                processEscapes: false,      // use \$ to produce a literal dollar sign
-                processEnvironments: true, // process \begin{xxx}...\end{xxx} outside math mode
-                processRefs: true,         // process \ref{...} outside of math mode
-                digits: /^(?:[0-9]+(?:\{,\}[0-9]{3})*(?:\.[0-9]*)?|\.[0-9]+)/,    // pattern for recognizing numbers
-                tags: 'all',              // or 'ams' or 'all'
-                tagSide: 'right',          // side for \tag macros
-                tagIndent: '0.8em',        // amount to indent tags
-                useLabelIds: true,         // use label name rather than tag for ids
-                maxMacros: 10000,          // maximum number of macro substitutions per expression
-                maxBuffer: 5 * 1024,       // maximum size for the internal TeX string (5K)
-                // baseURL:                   // URL for use with links to tags (when there is a <base> tag in effect)
-                // (document.getElementsByTagName('base').length === 0) ? '' : String(document.location).replace(/#.*$/, ''),
-                formatError:               // function called when TeX syntax errors occur
-                    (jax, err) => jax.formatError(err)
-            }
-        };
-    </script>
-    <script type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
-    <script type="text/javascript" id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-    
-    <!-- Core JS-->
-    <script type="text/javascript" src="static/js/scripts.js"></script>
-    <script type="text/javascript" src="static/js/js-yaml.min.js"></script>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Zongwei Wang | Trustworthy Recommender Systems &amp; AI Agents</title>
+  <meta name="description" content="Zongwei Wang (王宗威), Chongqing University. Research on secure recommender systems, self-improving AI agents, recommendation denoising, and trustworthy multi-agent collaboration.">
+  <meta name="author" content="Zongwei Wang">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Zongwei Wang | Recommender Systems &amp; AI Agents">
+  <meta property="og:description" content="Research on trustworthy recommendation, self-improving agents, and human-facing AI safety.">
+  <meta property="og:url" content="https://coderwzw.github.io/">
+  <meta property="og:image" content="https://coderwzw.github.io/static/assets/img/photo.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://coderwzw.github.io/">
+  <link rel="icon" type="image/svg+xml" href="static/assets/monogram.svg">
+  <link rel="stylesheet" href="static/css/academic.css?v=e501ecfb7b">
+  <script>
+    document.documentElement.classList.add('js');
+    try { if (localStorage.getItem('zw-theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch (error) { /* Storage can be unavailable. */ }
+  </script>
+  <script src="static/js/academic.js?v=e501ecfb7b" defer></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Zongwei Wang", "alternateName": "王宗威", "url": "https://coderwzw.github.io/", "image": "https://coderwzw.github.io/static/assets/img/photo.jpg", "email": "zongwei@cqu.edu.cn", "affiliation": {"@type": "CollegeOrUniversity", "name": "Chongqing University"}, "sameAs": ["https://scholar.google.com/citations?user=pedoYGAAAAAJ", "https://github.com/CoderWZW", "https://dblp.org/pid/125/8211-2.html", "https://orcid.org/0000-0002-9774-4596"], "knowsAbout": ["Recommender systems", "AI agents", "Adversarial machine learning", "Recommendation denoising", "Multi-agent systems"]}</script>
 </head>
-
 <body id="page-top">
-    <!-- Navigation-->
-    <nav class="header navbar navbar-expand-lg navbar-light fixed-top shadow-sm" id="mainNav">
-        <div class="container px-5">
-            <a id="page-top-title" class="navbar-brand fw-bold" href="#page-top"></a>
-            <!-- <a href="#page-top"><img src="static/assets/img/CUMT_LOGO.svg" style="width: 11rem;"></a> -->
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
-                aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-                MENU
-                <i class="bi-list"></i>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarResponsive">
-                <ul class="navbar-nav ms-auto me-4 my-3 my-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link me-lg-3" href="#page-top">HOME</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link me-lg-3" href="#publications">PUBLICATIONS</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link me-lg-3" href="#awards">NEWS</a>
-                    </li>
-
-                </ul>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Top Section -->
-    <section class="top-section" style="background-image: url('static/assets/img/background.jpg');">
-        <div class="top-section-content">
-            <div class="container px-5">
-                <h2 id="top-section-bg-text" class="text-white display-3 lh-1 font-alt"></h2>
-            </div>
-        </div>
-    </section>
-    <!-- Top Section -->
-
-    <!-- Photo -->
-    <div class="container px-5">
-        <div id="avatar">
-            <img class="shadow" src="static/assets/img/photo.jpg">
-        </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#page-top" aria-label="Zongwei Wang, home"><span class="monogram" aria-hidden="true">zw.</span><span>Zongwei Wang</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="sr-only">Toggle navigation</span></button>
+      <nav id="main-nav" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#projects">Open source</a><a href="#experience">Experience</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
     </div>
-    <!-- Photo -->
-    
-    <!-- Home -->
-    <section class="bg-gradient-primary-to-secondary-light mt5 md5" id="home">
-        <div class="container px-5">
-            <header>
-                <h2 id="home-subtitle"> </h2>
-                <!-- <span class="bi bi-list"></span> -->
-            </header>
-            <div class="main-body" id="home-md"></div>
-        </div>
+  </header>
+
+  <main id="main">
+    <section class="hero content-width" id="about" aria-labelledby="name-heading">
+      <div class="hero-copy">
+        <p class="eyebrow hero-eyebrow">Recommender systems <span aria-hidden="true">/</span> Trustworthy AI</p>
+        <h1 id="name-heading">Zongwei Wang<span class="chinese-name" lang="zh-Hans">王宗威</span></h1>
+        <p class="hero-statement">Building trustworthy recommendation<br class="desktop-break"> with intelligent agents.</p>
+        <p class="affiliation">School of Big Data &amp; Software Engineering<br><strong>Chongqing University</strong></p>
+        <div class="hero-actions"><a class="button button-primary" href="mailto:zongwei@cqu.edu.cn"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg> Get in touch</a><a class="button button-secondary" href="#publications">Explore my research</a></div>
+        <div class="social-links" aria-label="Academic profiles"><a href="https://scholar.google.com/citations?user=pedoYGAAAAAJ" class="social-link" target="_blank" rel="noopener noreferrer">Google Scholar</a><a href="https://github.com/CoderWZW" class="social-link" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://dblp.org/pid/125/8211-2.html" class="social-link" target="_blank" rel="noopener noreferrer">DBLP</a><a href="https://orcid.org/0000-0002-9774-4596" class="social-link" target="_blank" rel="noopener noreferrer">ORCID</a></div>
+      </div>
+      <figure class="portrait-block">
+        <div class="portrait-frame"><img src="static/assets/img/photo.jpg" alt="Zongwei Wang overlooking a riverside town" width="400" height="400" fetchpriority="high"></div>
+        <figcaption><span class="portrait-line" aria-hidden="true"></span>Curiosity, collaboration, and reliable AI.</figcaption>
+      </figure>
     </section>
-    <!-- Home -->
 
-    <!-- Publications -->
-    <section class="bg-gradient-primary-to-secondary-gray mt5 md5" id="publications">
-        <div class="container px-5">
-            <header>
-                <h2 id="publications-subtitle"><i class="bi bi-file-text-fill"></i>&nbsp;SELECTED PUBLICATIONS</h2>
-            </header>
-            <div class="main-body" id="publications-md"></div>
+    <div class="content-width intro-row">
+      <section class="about-text" aria-label="Biography"><p class="eyebrow">A little about me</p><p>I study how to make recommender systems and AI agents more trustworthy. My research connects adversarial security, data quality, and multi-agent learning, with a growing focus on agents that improve through interaction, feedback, and reusable skills.</p><p>I conduct my doctoral research at the School of Big Data &amp; Software Engineering, Chongqing University, supervised by <a href="https://www.cse.cqu.edu.cn/info/2095/7111.htm" class="" target="_blank" rel="noopener noreferrer">Prof. Min Gao</a>. In 2024, I visited The University of Queensland and worked with <a href="https://sites.google.com/view/hongzhi-yin/home" class="" target="_blank" rel="noopener noreferrer">Prof. Hongzhi Yin</a>.</p></section>
+      <aside class="focus-note"><p class="eyebrow">Current focus</p><p>From securing recommendation pipelines to building agents that learn, collaborate, and improve.</p><a href="#research">Research directions</a></aside>
+    </div>
 
-        </div>
+    <section class="research-section section-space" id="research" aria-labelledby="research-heading">
+      <div class="content-width"><div class="section-heading"><div><p class="eyebrow">Questions I work on</p><h2 id="research-heading">Research directions</h2></div><p>Better decisions.<br>More reliable intelligence.</p></div><div class="directions-grid"><article class="direction"><div class="direction-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6l8-3Z"/><path d="m8 12 3 3 5-6"/></svg></div><p class="eyebrow">Robustness &amp; defense</p><h3>Secure recommendation</h3><p>Understanding poisoning, text manipulation, and spectral vulnerabilities in graph and LLM-based recommenders; developing practical detection and defense methods.</p><div class="direction-works"><a href="https://doi.org/10.1145/3779448" class="" target="_blank" rel="noopener noreferrer">GCL Backfires</a><a href="https://doi.org/10.1145/3726302.3730003" class="" target="_blank" rel="noopener noreferrer">ID-Free Not Risk-Free</a><a href="https://arxiv.org/abs/2311.18244" class="" target="_blank" rel="noopener noreferrer">CLeaR</a></div></article><article class="direction"><div class="direction-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5L12 2Z"/></svg></div><p class="eyebrow">Learning &amp; co-evolution</p><h3>Self-improving agents</h3><p>Building recommender and user agents that learn from interaction, discover reusable communication skills, and adapt their decision-making over time.</p><div class="direction-works"><a href="https://arxiv.org/abs/2604.10029" class="" target="_blank" rel="noopener noreferrer">CoARS</a><a href="https://arxiv.org/abs/2608.08417" class="" target="_blank" rel="noopener noreferrer">AgentCom</a><a href="https://doi.org/10.1145/3841469" class="" target="_blank" rel="noopener noreferrer">RuleAgent</a></div></article><article class="direction"><div class="direction-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="7" r="3"/><circle cx="17" cy="9" r="2"/><path d="M2 21v-3a6 6 0 0 1 12 0v3m3-6a4 4 0 0 1 5 4v2"/></svg></div><p class="eyebrow">Collaboration &amp; human alignment</p><h3>Trustworthy multi-agent AI</h3><p>Combining complementary agent perspectives for reliable decisions, while studying misinformation, belief manipulation, and bias in human-facing agents.</p><div class="direction-works"><a href="https://doi.org/10.1145/3774904.3792166" class="" target="_blank" rel="noopener noreferrer">PAMAS</a><a href="https://arxiv.org/abs/2601.00240" class="" target="_blank" rel="noopener noreferrer">Agent–human bias</a></div></article></div></div>
     </section>
-    <!-- Publications  -->
 
-    <!-- Awards -->
-    <section class="bg-gradient-primary-to-secondary-light mt5 md5" id="awards">
-        <div class="container px-5">
-            <header>
-                <h2 id="awards-subtitle"><i class="bi bi-award-fill"></i>NEWS </h2>
-            </header>
-            <div class="main-body" id="awards-md"></div>
+    <section class="content-width section-space" aria-labelledby="featured-heading"><div class="section-heading"><div><p class="eyebrow">A closer look</p><h2 id="featured-heading">Research spotlight</h2></div><a href="#publications">Browse publications</a></div><div class="featured-grid"><article class="featured-paper"><div class="featured-meta"><span>CoARS</span><span>arXiv · 2026 · Preprint</span></div><h3><a href="https://arxiv.org/abs/2604.10029" class="" target="_blank" rel="noopener noreferrer">Self-Distilled Reinforcement Learning for Co-Evolving Agentic Recommender Systems</a></h3><p>Co-evolving recommender and user agents through interaction rewards and self-distilled credit assignment.</p><div class="featured-links"><a href="https://arxiv.org/abs/2604.10029" class="" target="_blank" rel="noopener noreferrer">Read paper</a><a href="https://github.com/CoderWZW/CoARS" class="" target="_blank" rel="noopener noreferrer">View code</a></div></article><article class="featured-paper"><div class="featured-meta"><span>RuleAgent</span><span>ACM TOIS · 2026</span></div><h3><a href="https://doi.org/10.1145/3841469" class="" target="_blank" rel="noopener noreferrer">RuleAgent: Discovering Rules for Recommendation Denoising with Autonomous Language Agents</a></h3><p>Autonomous discovery of interpretable denoising rules, with LossEraser for efficient training updates.</p><div class="featured-links"><a href="https://doi.org/10.1145/3841469" class="" target="_blank" rel="noopener noreferrer">Read paper</a><a href="https://github.com/CoderWZW/RuleAgent" class="" target="_blank" rel="noopener noreferrer">View code</a></div></article><article class="featured-paper"><div class="featured-meta"><span>Agent–human bias</span><span>arXiv · 2026 · Preprint</span></div><h3><a href="https://arxiv.org/abs/2601.00240" class="" target="_blank" rel="noopener noreferrer">When Agents See Humans as the Outgroup: Belief-Dependent Bias in LLM-Powered Agents</a></h3><p>Intergroup bias, identity-belief manipulation, and safeguards for agents interacting with people.</p><div class="featured-links"><a href="https://arxiv.org/abs/2601.00240" class="" target="_blank" rel="noopener noreferrer">Read paper</a><a href="https://github.com/CoderWZW/BPA" class="" target="_blank" rel="noopener noreferrer">View code</a></div></article></div></section>
 
-        </div>
+    <section class="content-width news-section" id="news" aria-labelledby="news-heading"><div><p class="eyebrow">From the research desk</p><h2 id="news-heading">Recent updates</h2></div><ul class="news-list"><li><time datetime="2026-08">Aug 2026</time><p>AgentCom: personalized communication skills and failure-driven skill evolution for recommender agents. <a href="https://arxiv.org/abs/2608.08417" class="news-link" target="_blank" rel="noopener noreferrer">Read paper</a></p></li><li><time datetime="2026-04">Apr 2026</time><p>CoARS: self-distilled reinforcement learning for co-evolving recommender and user agents. <a href="https://arxiv.org/abs/2604.10029" class="news-link" target="_blank" rel="noopener noreferrer">Read paper</a></p></li><li><time datetime="2026-04">Apr 2026</time><p>Two papers accepted at SIGIR 2026, on LLM recommendation security and generative bid shading.</p></li><li><time datetime="2026-01">Jan 2026</time><p>Two papers accepted at WWW 2026, including PAMAS for multi-agent misinformation detection. <a href="https://doi.org/10.1145/3774904.3792166" class="news-link" target="_blank" rel="noopener noreferrer">Read paper</a></p></li></ul></section>
+
+    <section class="content-width section-space publications-section" id="publications" aria-labelledby="publications-heading">
+      <div class="section-heading"><div><p class="eyebrow">Papers, tutorials &amp; preprints</p><h2 id="publications-heading">Publications</h2></div><a class="bib-download" href="contents/publications.bib" download>Download BibTeX</a></div>
+      <p class="section-description">Selected work and collaborative research. My name is highlighted; arXiv preprints are marked separately from published work.</p>
+      <div class="publication-controls" aria-label="Publication filters">
+        <div class="publication-toolbar"><div class="view-switch" role="group" aria-label="Publication selection"><button type="button" data-view="selected" aria-pressed="true">Selected work <span>12</span></button><button type="button" data-view="all" aria-pressed="false">All work <span>36</span></button></div><label class="search-field"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span class="sr-only">Search publication titles, authors, and venues</span><input id="publication-search" type="search" placeholder="Search papers, authors, venues…" autocomplete="off"></label></div>
+        <div class="filter-toolbar"><div class="topic-filters" role="group" aria-label="Research topic"><button type="button" data-topic="all" aria-pressed="true">All topics</button><button type="button" data-topic="agents" aria-pressed="false">AI agents</button><button type="button" data-topic="security" aria-pressed="false">Security</button><button type="button" data-topic="denoising" aria-pressed="false">Denoising</button><button type="button" data-topic="other" aria-pressed="false">Other research</button></div><label class="year-filter"><span class="sr-only">Publication year</span><select id="publication-year"><option value="all">All years</option><option value="2026">2026</option><option value="2025">2025</option><option value="2024">2024</option><option value="2023">2023</option><option value="2022">2022</option><option value="2021">2021</option><option value="2019">2019</option></select></label></div>
+      </div>
+      <p id="publication-status" class="publication-status" role="status" aria-live="polite">36 publications and preprints</p>
+      <div id="publication-list"><section class="publication-year" aria-labelledby="year-2026" data-year="2026"><h3 id="year-2026" class="year-heading">2026</h3><div><article class="publication" id="paper-agentcom" data-selected="true" data-topics="agents" data-year="2026">
+      <div class="publication-venue"><span class="venue-badge preprint">arXiv</span><span class="paper-type">Preprint</span></div>
+      <div class="publication-body"><h4><a href="https://arxiv.org/abs/2608.08417" class="" target="_blank" rel="noopener noreferrer">Personalized Communication Skills for Agentic Recommender Systems</a></h4><p class="paper-authors"><strong>Zongwei Wang</strong>, Min Gao, Guangyu Hu, Xinyi Gao, Junliang Yu</p><p class="paper-summary">Personalized advisor communication, reusable skills, and failure-driven skill evolution for user agents.</p><div class="paper-links"><a href="https://arxiv.org/abs/2608.08417" class="" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://arxiv.org/pdf/2608.08417" class="" target="_blank" rel="noopener noreferrer">PDF</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@misc{agentcom2026,
+  title = {{Personalized Communication Skills for Agentic Recommender Systems}},
+  author = {Zongwei Wang and Min Gao and Guangyu Hu and Xinyi Gao and Junliang Yu},
+  year = {2026},
+  eprint = {2608.08417},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2608.08417}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-coars" data-selected="true" data-topics="agents" data-year="2026">
+      <div class="publication-venue"><span class="venue-badge preprint">arXiv</span><span class="paper-type">Preprint</span></div>
+      <div class="publication-body"><h4><a href="https://arxiv.org/abs/2604.10029" class="" target="_blank" rel="noopener noreferrer">Self-Distilled Reinforcement Learning for Co-Evolving Agentic Recommender Systems</a></h4><p class="paper-authors"><strong>Zongwei Wang</strong>, Min Gao, Hongzhi Yin, Junliang Yu, Tong Chen, Quoc Viet Hung Nguyen, Shazia Sadiq, Tianrui Li</p><p class="paper-summary">Co-evolving recommender and user agents through interaction rewards and self-distilled credit assignment.</p><div class="paper-links"><a href="https://arxiv.org/abs/2604.10029" class="" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://arxiv.org/pdf/2604.10029" class="" target="_blank" rel="noopener noreferrer">PDF</a><a href="https://github.com/CoderWZW/CoARS" class="" target="_blank" rel="noopener noreferrer">Code</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@misc{coars2026,
+  title = {{Self-Distilled Reinforcement Learning for Co-Evolving Agentic Recommender Systems}},
+  author = {Zongwei Wang and Min Gao and Hongzhi Yin and Junliang Yu and Tong Chen and Quoc Viet Hung Nguyen and Shazia Sadiq and Tianrui Li},
+  year = {2026},
+  eprint = {2604.10029},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2604.10029}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-ruleagent" data-selected="true" data-topics="agents denoising" data-year="2026">
+      <div class="publication-venue"><span class="venue-badge published">ACM TOIS</span><span class="paper-type">Journal</span></div>
+      <div class="publication-body"><h4><a href="https://doi.org/10.1145/3841469" class="" target="_blank" rel="noopener noreferrer">RuleAgent: Discovering Rules for Recommendation Denoising with Autonomous Language Agents</a></h4><p class="paper-authors"><strong>Zongwei Wang</strong>, Min Gao, Junliang Yu, Yupeng Hou, Shazia Sadiq, Hongzhi Yin</p><p class="paper-summary">Autonomous discovery of interpretable denoising rules, with LossEraser for efficient training updates.</p><div class="paper-links"><a href="https://doi.org/10.1145/3841469" class="" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://arxiv.org/abs/2503.23374" class="" target="_blank" rel="noopener noreferrer">arXiv</a><a href="https://arxiv.org/pdf/2503.23374" class="" target="_blank" rel="noopener noreferrer">PDF</a><a href="https://github.com/CoderWZW/RuleAgent" class="" target="_blank" rel="noopener noreferrer">Code</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@article{ruleagent2026,
+  title = {{RuleAgent: Discovering Rules for Recommendation Denoising with Autonomous Language Agents}},
+  author = {Zongwei Wang and Min Gao and Junliang Yu and Yupeng Hou and Shazia Sadiq and Hongzhi Yin},
+  year = {2026},
+  journal = {ACM Transactions on Information Systems},
+  doi = {10.1145/3841469},
+  url = {https://doi.org/10.1145/3841469}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-secure-survey" data-selected="true" data-topics="security" data-year="2026">
+      <div class="publication-venue"><span class="venue-badge published">ACM TOIS</span><span class="paper-type">Journal</span></div>
+      <div class="publication-body"><h4><a href="https://doi.org/10.1145/3849811" class="" target="_blank" rel="noopener noreferrer">Secure Recommender Systems: A Co-evolutionary Survey of Vulnerabilities, Attacks, and Defenses</a></h4><p class="paper-authors"><strong>Zongwei Wang</strong>, Min Gao, Junliang Yu, Sijia Li, Lei Zhou, Mingchao Cheng, Juntao Liu, Tong Chen, Shazia Sadiq, Hongzhi Yin</p><p class="paper-summary">A unified view of how recommendation paradigms, adversarial threats, and defensive mechanisms evolve together.</p><div class="paper-links"><a href="https://doi.org/10.1145/3849811" class="" target="_blank" rel="noopener noreferrer">Paper</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@article{secure-survey2026,
+  title = {{Secure Recommender Systems: A Co-evolutionary Survey of Vulnerabilities, Attacks, and Defenses}},
+  author = {Zongwei Wang and Min Gao and Junliang Yu and Sijia Li and Lei Zhou and Mingchao Cheng and Juntao Liu and Tong Chen and Shazia Sadiq and Hongzhi Yin},
+  year = {2026},
+  journal = {ACM Transactions on Information Systems},
+  doi = {10.1145/3849811},
+  url = {https://doi.org/10.1145/3849811}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-outgroup" data-selected="true" data-topics="agents security" data-year="2026">
+      <div class="publication-venue"><span class="venue-badge preprint">arXiv</span><span class="paper-type">Preprint</span></div>
+      <div class="publication-body"><h4><a href="https://arxiv.org/abs/2601.00240" class="" target="_blank" rel="noopener noreferrer">When Agents See Humans as the Outgroup: Belief-Dependent Bias in LLM-Powered Agents</a></h4><p class="paper-authors"><strong>Zongwei Wang</strong>, Bincheng Gu, Hongyu Yu, Junliang Yu, Tao He, Jiayin Feng, Chenghua Lin, Min Gao</p><p class="paper-summary">Intergroup bias, identity-belief manipulation, and safeguards for agents interacting with people.</p><div class="paper-links"><a href="https://arxiv.org/abs/2601.00240" class="" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://arxiv.org/pdf/2601.00240" class="" target="_blank" rel="noopener noreferrer">PDF</a><a href="https://github.com/CoderWZW/BPA" class="" target="_blank" rel="noopener noreferrer">Code</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@misc{outgroup2026,
+  title = {{When Agents See Humans as the Outgroup: Belief-Dependent Bias in LLM-Powered Agents}},
+  author = {Zongwei Wang and Bincheng Gu and Hongyu Yu and Junliang Yu and Tao He and Jiayin Feng and Chenghua Lin and Min Gao},
+  year = {2026},
+  eprint = {2601.00240},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2601.00240}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-tasco" data-selected="false" data-topics="agents" data-year="2026">
+      <div class="publication-venue"><span class="venue-badge preprint">arXiv</span><span class="paper-type">Preprint</span></div>
+      <div class="publication-body"><h4><a href="https://arxiv.org/abs/2609.11393" class="" target="_blank" rel="noopener noreferrer">Beyond Confidence: Stability-Aware Test-Time Adaptation for LLM Reasoning</a></h4><p class="paper-authors">Bincheng Gu, Min Gao, <strong>Zongwei Wang</strong>, Yibing Bai, Yulan He, Junliang Yu</p><div class="paper-links"><a href="https://arxiv.org/abs/2609.11393" class="" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://arxiv.org/pdf/2609.11393" class="" target="_blank" rel="noopener noreferrer">PDF</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@misc{tasco2026,
+  title = {{Beyond Confidence: Stability-Aware Test-Time Adaptation for LLM Reasoning}},
+  author = {Bincheng Gu and Min Gao and Zongwei Wang and Yibing Bai and Yulan He and Junliang Yu},
+  year = {2026},
+  eprint = {2609.11393},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2609.11393}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-latent-reasoning" data-selected="false" data-topics="agents" data-year="2026">
+      <div class="publication-venue"><span class="venue-badge preprint">arXiv</span><span class="paper-type">Preprint</span></div>
+      <div class="publication-body"><h4><a href="https://arxiv.org/abs/2607.12425" class="" target="_blank" rel="noopener noreferrer">Where Reasoning Matters: Rethinking Latent Reasoning in Semantic ID-based Generative Recommendation</a></h4><p class="paper-authors">Shangxin Yang, Min Gao, <strong>Zongwei Wang</strong>, Junliang Yu</p><div class="paper-links"><a href="https://arxiv.org/abs/2607.12425" class="" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://arxiv.org/pdf/2607.12425" class="" target="_blank" rel="noopener noreferrer">PDF</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@misc{latent-reasoning2026,
+  title = {{Where Reasoning Matters: Rethinking Latent Reasoning in Semantic ID-based Generative Recommendation}},
+  author = {Shangxin Yang and Min Gao and Zongwei Wang and Junliang Yu},
+  year = {2026},
+  eprint = {2607.12425},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2607.12425}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-dual-view" data-selected="false" data-topics="denoising" data-year="2026">
+      <div class="publication-venue"><span class="venue-badge preprint">arXiv</span><span class="paper-type">Preprint</span></div>
+      <div class="publication-body"><h4><a href="https://arxiv.org/abs/2604.24048" class="" target="_blank" rel="noopener noreferrer">Disagreement as Signals: Dual-view Calibration for Sequential Recommendation Denoising</a></h4><p class="paper-authors">Sijia Li, Min Gao, <strong>Zongwei Wang</strong>, Zhiyi Liu, Xin Xia, Yi Zhang</p><div class="paper-links"><a href="https://arxiv.org/abs/2604.24048" class="" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://arxiv.org/pdf/2604.24048" class="" target="_blank" rel="noopener noreferrer">PDF</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@misc{dual-view2026,
+  title = {{Disagreement as Signals: Dual-view Calibration for Sequential Recommendation Denoising}},
+  author = {Sijia Li and Min Gao and Zongwei Wang and Zhiyi Liu and Xin Xia and Yi Zhang},
+  year = {2026},
+  eprint = {2604.24048},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2604.24048}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-puda" data-selected="false" data-topics="security agents" data-year="2026">
+      <div class="publication-venue"><span class="venue-badge published">SIGIR</span><span class="paper-type">Conference</span></div>
+      <div class="publication-body"><h4><a href="https://arxiv.org/abs/2604.23640" class="" target="_blank" rel="noopener noreferrer">Prompt-Unknown Promotion Attacks against LLM-based Sequential Recommender Systems</a></h4><p class="paper-authors">Yuchuan Zhao, Tong Chen, Junliang Yu, <strong>Zongwei Wang</strong>, Lizhen Cui, Hongzhi Yin</p><div class="paper-links"><a href="https://arxiv.org/abs/2604.23640" class="" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://arxiv.org/pdf/2604.23640" class="" target="_blank" rel="noopener noreferrer">PDF</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@inproceedings{puda2026,
+  title = {{Prompt-Unknown Promotion Attacks against LLM-based Sequential Recommender Systems}},
+  author = {Yuchuan Zhao and Tong Chen and Junliang Yu and Zongwei Wang and Lizhen Cui and Hongzhi Yin},
+  year = {2026},
+  booktitle = {SIGIR},
+  url = {https://arxiv.org/abs/2604.23640}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-bid-shading" data-selected="false" data-topics="other" data-year="2026">
+      <div class="publication-venue"><span class="venue-badge published">SIGIR</span><span class="paper-type">Conference</span></div>
+      <div class="publication-body"><h4><a href="https://scholar.google.com/scholar?q=Generative%20Bid%20Shading%20in%20Real-Time%20Bidding%20Advertising" class="" target="_blank" rel="noopener noreferrer">Generative Bid Shading in Real-Time Bidding Advertising</a></h4><p class="paper-authors">Yinqiu Huang, Hao Ma, Wenshuai Chen, <strong>Zongwei Wang</strong>, Shuli Wang, Yongqiang Zhang, Xue Wei, Yinhua Zhu, Haitao Wang, Xingxing Wang</p><div class="paper-links"><a href="https://scholar.google.com/scholar?q=Generative%20Bid%20Shading%20in%20Real-Time%20Bidding%20Advertising" class="" target="_blank" rel="noopener noreferrer">Find paper</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@inproceedings{bid-shading2026,
+  title = {{Generative Bid Shading in Real-Time Bidding Advertising}},
+  author = {Yinqiu Huang and Hao Ma and Wenshuai Chen and Zongwei Wang and Shuli Wang and Yongqiang Zhang and Xue Wei and Yinhua Zhu and Haitao Wang and Xingxing Wang},
+  year = {2026},
+  booktitle = {SIGIR},
+  url = {https://scholar.google.com/scholar?q=Generative%20Bid%20Shading%20in%20Real-Time%20Bidding%20Advertising}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-pamas" data-selected="true" data-topics="agents security" data-year="2026">
+      <div class="publication-venue"><span class="venue-badge published">WWW</span><span class="paper-type">Conference</span></div>
+      <div class="publication-body"><h4><a href="https://doi.org/10.1145/3774904.3792166" class="" target="_blank" rel="noopener noreferrer">PAMAS: Self-Adaptive Multi-Agent System with Perspective Aggregation for Misinformation Detection</a></h4><p class="paper-authors"><strong>Zongwei Wang</strong>, Min Gao, Junliang Yu, Tong Chen, Chenghua Lin</p><p class="paper-summary">Hierarchical collaboration and adaptive perspective aggregation for reliable misinformation detection.</p><div class="paper-links"><a href="https://doi.org/10.1145/3774904.3792166" class="" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/CoderWZW/PAMAS" class="" target="_blank" rel="noopener noreferrer">Code</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@inproceedings{pamas2026,
+  title = {{PAMAS: Self-Adaptive Multi-Agent System with Perspective Aggregation for Misinformation Detection}},
+  author = {Zongwei Wang and Min Gao and Junliang Yu and Tong Chen and Chenghua Lin},
+  year = {2026},
+  booktitle = {WWW},
+  doi = {10.1145/3774904.3792166},
+  url = {https://doi.org/10.1145/3774904.3792166}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-fingerprints" data-selected="false" data-topics="security agents" data-year="2026">
+      <div class="publication-venue"><span class="venue-badge published">WWW</span><span class="paper-type">Conference</span></div>
+      <div class="publication-body"><h4><a href="https://scholar.google.com/scholar?q=Prompt-Induced%20Linguistic%20Fingerprints%20for%20LLM-Generated%20Fake%20News%20Detection" class="" target="_blank" rel="noopener noreferrer">Prompt-Induced Linguistic Fingerprints for LLM-Generated Fake News Detection</a></h4><p class="paper-authors">Chi Wang, Min Gao, <strong>Zongwei Wang</strong>, Junwei Yin, Kai Shu, Chenghua Lin</p><div class="paper-links"><a href="https://scholar.google.com/scholar?q=Prompt-Induced%20Linguistic%20Fingerprints%20for%20LLM-Generated%20Fake%20News%20Detection" class="" target="_blank" rel="noopener noreferrer">Find paper</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@inproceedings{fingerprints2026,
+  title = {{Prompt-Induced Linguistic Fingerprints for LLM-Generated Fake News Detection}},
+  author = {Chi Wang and Min Gao and Zongwei Wang and Junwei Yin and Kai Shu and Chenghua Lin},
+  year = {2026},
+  booktitle = {WWW},
+  url = {https://scholar.google.com/scholar?q=Prompt-Induced%20Linguistic%20Fingerprints%20for%20LLM-Generated%20Fake%20News%20Detection}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-backfires" data-selected="true" data-topics="security" data-year="2026">
+      <div class="publication-venue"><span class="venue-badge published">ACM TOIS</span><span class="paper-type">Journal</span></div>
+      <div class="publication-body"><h4><a href="https://doi.org/10.1145/3779448" class="" target="_blank" rel="noopener noreferrer">When Graph Contrastive Learning Backfires: Spectral Vulnerability and Defense in Recommendation</a></h4><p class="paper-authors"><strong>Zongwei Wang</strong>, Min Gao, Junliang Yu, Shazia Sadiq, Hongzhi Yin, Ling Liu</p><p class="paper-summary">Spectral analysis of promotion vulnerabilities in graph contrastive recommendation, with targeted mitigation.</p><div class="paper-links"><a href="https://doi.org/10.1145/3779448" class="" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://arxiv.org/abs/2507.07436" class="" target="_blank" rel="noopener noreferrer">arXiv</a><a href="https://arxiv.org/pdf/2507.07436" class="" target="_blank" rel="noopener noreferrer">PDF</a><a href="https://github.com/CoderWZW/ARLib" class="" target="_blank" rel="noopener noreferrer">Code</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@article{backfires2026,
+  title = {{When Graph Contrastive Learning Backfires: Spectral Vulnerability and Defense in Recommendation}},
+  author = {Zongwei Wang and Min Gao and Junliang Yu and Shazia Sadiq and Hongzhi Yin and Ling Liu},
+  year = {2026},
+  journal = {ACM Transactions on Information Systems},
+  doi = {10.1145/3779448},
+  url = {https://doi.org/10.1145/3779448}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article></div></section><section class="publication-year" aria-labelledby="year-2025" data-year="2025"><h3 id="year-2025" class="year-heading">2025</h3><div><article class="publication" id="paper-model-extraction" data-selected="false" data-topics="security" data-year="2025">
+      <div class="publication-venue"><span class="venue-badge published">CIKM</span><span class="paper-type">Conference</span></div>
+      <div class="publication-body"><h4><a href="https://scholar.google.com/scholar?q=Budget%20and%20Frequency%20Controlled%20Cost-Aware%20Model%20Extraction%20Attack%20on%20Sequential%20Recommenders" class="" target="_blank" rel="noopener noreferrer">Budget and Frequency Controlled Cost-Aware Model Extraction Attack on Sequential Recommenders</a></h4><p class="paper-authors">Lei Zhou, Min Gao, <strong>Zongwei Wang</strong>, Yibing Bai</p><span class="author-role">Co-corresponding author</span><div class="paper-links"><a href="https://scholar.google.com/scholar?q=Budget%20and%20Frequency%20Controlled%20Cost-Aware%20Model%20Extraction%20Attack%20on%20Sequential%20Recommenders" class="" target="_blank" rel="noopener noreferrer">Find paper</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@inproceedings{model-extraction2025,
+  title = {{Budget and Frequency Controlled Cost-Aware Model Extraction Attack on Sequential Recommenders}},
+  author = {Lei Zhou and Min Gao and Zongwei Wang and Yibing Bai},
+  year = {2025},
+  booktitle = {CIKM},
+  url = {https://scholar.google.com/scholar?q=Budget%20and%20Frequency%20Controlled%20Cost-Aware%20Model%20Extraction%20Attack%20on%20Sequential%20Recommenders}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-ordered" data-selected="false" data-topics="other" data-year="2025">
+      <div class="publication-venue"><span class="venue-badge published">CIKM</span><span class="paper-type">Conference</span></div>
+      <div class="publication-body"><h4><a href="https://scholar.google.com/scholar?q=Linking%20Ordered%20and%20Orderless%20Modeling%20for%20Sequential%20Recommendation" class="" target="_blank" rel="noopener noreferrer">Linking Ordered and Orderless Modeling for Sequential Recommendation</a></h4><p class="paper-authors">Sijia Li, Min Gao, <strong>Zongwei Wang</strong>, Yibing Bai, Wuhan Chen</p><div class="paper-links"><a href="https://scholar.google.com/scholar?q=Linking%20Ordered%20and%20Orderless%20Modeling%20for%20Sequential%20Recommendation" class="" target="_blank" rel="noopener noreferrer">Find paper</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@inproceedings{ordered2025,
+  title = {{Linking Ordered and Orderless Modeling for Sequential Recommendation}},
+  author = {Sijia Li and Min Gao and Zongwei Wang and Yibing Bai and Wuhan Chen},
+  year = {2025},
+  booktitle = {CIKM},
+  url = {https://scholar.google.com/scholar?q=Linking%20Ordered%20and%20Orderless%20Modeling%20for%20Sequential%20Recommendation}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-sequences-humans" data-selected="false" data-topics="other" data-year="2025">
+      <div class="publication-venue"><span class="venue-badge published">CIKM</span><span class="paper-type">Conference</span></div>
+      <div class="publication-body"><h4><a href="https://scholar.google.com/scholar?q=Seeing%20Sequences%20like%20Humans%3A%20Pattern%20Classification%20Driven%20Time-Series%20Forecasting%20via%20Vision%20Language%20Models" class="" target="_blank" rel="noopener noreferrer">Seeing Sequences like Humans: Pattern Classification Driven Time-Series Forecasting via Vision Language Models</a></h4><p class="paper-authors">Xingyu Liu, Min Gao, <strong>Zongwei Wang</strong>, Yibing Bai</p><div class="paper-links"><a href="https://scholar.google.com/scholar?q=Seeing%20Sequences%20like%20Humans%3A%20Pattern%20Classification%20Driven%20Time-Series%20Forecasting%20via%20Vision%20Language%20Models" class="" target="_blank" rel="noopener noreferrer">Find paper</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@inproceedings{sequences-humans2025,
+  title = {{Seeing Sequences like Humans: Pattern Classification Driven Time-Series Forecasting via Vision Language Models}},
+  author = {Xingyu Liu and Min Gao and Zongwei Wang and Yibing Bai},
+  year = {2025},
+  booktitle = {CIKM},
+  url = {https://scholar.google.com/scholar?q=Seeing%20Sequences%20like%20Humans%3A%20Pattern%20Classification%20Driven%20Time-Series%20Forecasting%20via%20Vision%20Language%20Models}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-stacking" data-selected="false" data-topics="other" data-year="2025">
+      <div class="publication-venue"><span class="venue-badge published">KDD</span><span class="paper-type">Conference</span></div>
+      <div class="publication-body"><h4><a href="https://scholar.google.com/scholar?q=Progressive%20Stacking%20for%20Scalable%20Graph%20Condensation" class="" target="_blank" rel="noopener noreferrer">Progressive Stacking for Scalable Graph Condensation</a></h4><p class="paper-authors">Yibing Bai, Min Gao, <strong>Zongwei Wang</strong>, Xinyi Gao, Wentao Li</p><div class="paper-links"><a href="https://scholar.google.com/scholar?q=Progressive%20Stacking%20for%20Scalable%20Graph%20Condensation" class="" target="_blank" rel="noopener noreferrer">Find paper</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@inproceedings{stacking2025,
+  title = {{Progressive Stacking for Scalable Graph Condensation}},
+  author = {Yibing Bai and Min Gao and Zongwei Wang and Xinyi Gao and Wentao Li},
+  year = {2025},
+  booktitle = {KDD},
+  url = {https://scholar.google.com/scholar?q=Progressive%20Stacking%20for%20Scalable%20Graph%20Condensation}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-freqllm" data-selected="false" data-topics="other" data-year="2025">
+      <div class="publication-venue"><span class="venue-badge published">IJCAI</span><span class="paper-type">Conference</span></div>
+      <div class="publication-body"><h4><a href="https://scholar.google.com/scholar?q=FreqLLM%3A%20Frequency-Aware%20Large%20Language%20Models%20for%20Time%20Series%20Forecasting" class="" target="_blank" rel="noopener noreferrer">FreqLLM: Frequency-Aware Large Language Models for Time Series Forecasting</a></h4><p class="paper-authors">Shunnan Wang, Min Gao, <strong>Zongwei Wang</strong>, Yibing Bai, Feng Jiang, Guansong Pang</p><div class="paper-links"><a href="https://scholar.google.com/scholar?q=FreqLLM%3A%20Frequency-Aware%20Large%20Language%20Models%20for%20Time%20Series%20Forecasting" class="" target="_blank" rel="noopener noreferrer">Find paper</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@inproceedings{freqllm2025,
+  title = {{FreqLLM: Frequency-Aware Large Language Models for Time Series Forecasting}},
+  author = {Shunnan Wang and Min Gao and Zongwei Wang and Yibing Bai and Feng Jiang and Guansong Pang},
+  year = {2025},
+  booktitle = {IJCAI},
+  url = {https://scholar.google.com/scholar?q=FreqLLM%3A%20Frequency-Aware%20Large%20Language%20Models%20for%20Time%20Series%20Forecasting}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-idfree" data-selected="true" data-topics="security agents" data-year="2025">
+      <div class="publication-venue"><span class="venue-badge published">SIGIR</span><span class="paper-type">Conference</span></div>
+      <div class="publication-body"><h4><a href="https://doi.org/10.1145/3726302.3730003" class="" target="_blank" rel="noopener noreferrer">ID-Free Not Risk-Free: LLM-Powered Agents Unveil Risks in ID-Free Recommender Systems</a></h4><p class="paper-authors"><strong>Zongwei Wang</strong>, Min Gao, Junliang Yu, Xinyi Gao, Quoc Viet Hung Nguyen, Shazia Sadiq, Hongzhi Yin</p><p class="paper-summary">Multi-agent text rewriting exposes promotion risks in ID-free recommenders and motivates detection safeguards.</p><div class="paper-links"><a href="https://doi.org/10.1145/3726302.3730003" class="" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://arxiv.org/abs/2409.11690" class="" target="_blank" rel="noopener noreferrer">arXiv</a><a href="https://arxiv.org/pdf/2409.11690" class="" target="_blank" rel="noopener noreferrer">PDF</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@inproceedings{idfree2025,
+  title = {{ID-Free Not Risk-Free: LLM-Powered Agents Unveil Risks in ID-Free Recommender Systems}},
+  author = {Zongwei Wang and Min Gao and Junliang Yu and Xinyi Gao and Quoc Viet Hung Nguyen and Shazia Sadiq and Hongzhi Yin},
+  year = {2025},
+  booktitle = {SIGIR},
+  doi = {10.1145/3726302.3730003},
+  url = {https://doi.org/10.1145/3726302.3730003}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-graph-sequence" data-selected="false" data-topics="security" data-year="2025">
+      <div class="publication-venue"><span class="venue-badge published">WWW</span><span class="paper-type">Conference</span></div>
+      <div class="publication-body"><h4><a href="https://scholar.google.com/scholar?q=Graph%20with%20Sequence%3A%20Broad-Range%20Semantic%20Modeling%20for%20Fake%20News%20Detection" class="" target="_blank" rel="noopener noreferrer">Graph with Sequence: Broad-Range Semantic Modeling for Fake News Detection</a></h4><p class="paper-authors">Junwei Yin, Min Gao, Kai Shu, Wentao Li, Yinqiu Huang, <strong>Zongwei Wang</strong></p><div class="paper-links"><a href="https://scholar.google.com/scholar?q=Graph%20with%20Sequence%3A%20Broad-Range%20Semantic%20Modeling%20for%20Fake%20News%20Detection" class="" target="_blank" rel="noopener noreferrer">Find paper</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@inproceedings{graph-sequence2025,
+  title = {{Graph with Sequence: Broad-Range Semantic Modeling for Fake News Detection}},
+  author = {Junwei Yin and Min Gao and Kai Shu and Wentao Li and Yinqiu Huang and Zongwei Wang},
+  year = {2025},
+  booktitle = {WWW},
+  url = {https://scholar.google.com/scholar?q=Graph%20with%20Sequence%3A%20Broad-Range%20Semantic%20Modeling%20for%20Fake%20News%20Detection}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-tutorial" data-selected="true" data-topics="security denoising" data-year="2025">
+      <div class="publication-venue"><span class="venue-badge published">WSDM</span><span class="paper-type">Tutorial</span></div>
+      <div class="publication-body"><h4><a href="https://doi.org/10.1145/3701551.3703484" class="" target="_blank" rel="noopener noreferrer">Towards Secure and Robust Recommender Systems: A Data-Centric Perspective</a></h4><p class="paper-authors"><strong>Zongwei Wang</strong>, Junliang Yu, Tong Chen, Hongzhi Yin, Shazia Sadiq, Min Gao</p><p class="paper-summary">A tutorial connecting recommendation data quality, adversarial threats, and robust learning.</p><div class="paper-links"><a href="https://doi.org/10.1145/3701551.3703484" class="" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://secure-robust-recsys.github.io/" class="" target="_blank" rel="noopener noreferrer">Project</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@inproceedings{tutorial2025,
+  title = {{Towards Secure and Robust Recommender Systems: A Data-Centric Perspective}},
+  author = {Zongwei Wang and Junliang Yu and Tong Chen and Hongzhi Yin and Shazia Sadiq and Min Gao},
+  year = {2025},
+  booktitle = {WSDM},
+  doi = {10.1145/3701551.3703484},
+  url = {https://doi.org/10.1145/3701551.3703484}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-large" data-selected="false" data-topics="other" data-year="2025">
+      <div class="publication-venue"><span class="venue-badge published">Expert Systems with Applications</span><span class="paper-type">Journal</span></div>
+      <div class="publication-body"><h4><a href="https://www.sciencedirect.com/science/article/abs/pii/S0957417424022838" class="" target="_blank" rel="noopener noreferrer">LARGE: A leadership perception framework for group recommendation</a></h4><p class="paper-authors">Dingyi Gan, Min Gao, Wentao Li, <strong>Zongwei Wang</strong>, Linxin Guo, Feng Jiang, Yuqi Song</p><div class="paper-links"><a href="https://www.sciencedirect.com/science/article/abs/pii/S0957417424022838" class="" target="_blank" rel="noopener noreferrer">Paper</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@article{large2025,
+  title = {{LARGE: A leadership perception framework for group recommendation}},
+  author = {Dingyi Gan and Min Gao and Wentao Li and Zongwei Wang and Linxin Guo and Feng Jiang and Yuqi Song},
+  year = {2025},
+  journal = {Expert Systems with Applications},
+  url = {https://www.sciencedirect.com/science/article/abs/pii/S0957417424022838}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article></div></section><section class="publication-year" aria-labelledby="year-2024" data-year="2024"><h3 id="year-2024" class="year-heading">2024</h3><div><article class="publication" id="paper-adaptive-graph" data-selected="false" data-topics="other" data-year="2024">
+      <div class="publication-venue"><span class="venue-badge published">Knowledge-Based Systems</span><span class="paper-type">Journal</span></div>
+      <div class="publication-body"><h4><a href="https://www.sciencedirect.com/science/article/abs/pii/S095070512401445X" class="" target="_blank" rel="noopener noreferrer">A unified adaptive graph structure generation method for spatio-temporal graph forecasting</a></h4><p class="paper-authors">Xu Wang, Nanjie Lai, Peiji Liu, <strong>Zongwei Wang</strong>, Min Gao</p><div class="paper-links"><a href="https://www.sciencedirect.com/science/article/abs/pii/S095070512401445X" class="" target="_blank" rel="noopener noreferrer">Paper</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@article{adaptive-graph2024,
+  title = {{A unified adaptive graph structure generation method for spatio-temporal graph forecasting}},
+  author = {Xu Wang and Nanjie Lai and Peiji Liu and Zongwei Wang and Min Gao},
+  year = {2024},
+  journal = {Knowledge-Based Systems},
+  url = {https://www.sciencedirect.com/science/article/abs/pii/S095070512401445X}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-clear" data-selected="true" data-topics="security" data-year="2024">
+      <div class="publication-venue"><span class="venue-badge published">KDD</span><span class="paper-type">Conference</span></div>
+      <div class="publication-body"><h4><a href="https://arxiv.org/abs/2311.18244" class="" target="_blank" rel="noopener noreferrer">Unveiling Vulnerabilities of Contrastive Recommender Systems to Poisoning Attacks</a></h4><p class="paper-authors"><strong>Zongwei Wang</strong>, Junliang Yu, Min Gao, Hongzhi Yin, Bin Cui, Shazia Sadiq</p><p class="paper-summary">Bi-level poisoning optimization reveals security weaknesses in contrastive recommendation models.</p><div class="paper-links"><a href="https://arxiv.org/abs/2311.18244" class="" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://arxiv.org/pdf/2311.18244" class="" target="_blank" rel="noopener noreferrer">PDF</a><a href="https://github.com/CoderWZW/ARLib/blob/main/attack/White/CLeaR.py" class="" target="_blank" rel="noopener noreferrer">Code</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@inproceedings{clear2024,
+  title = {{Unveiling Vulnerabilities of Contrastive Recommender Systems to Poisoning Attacks}},
+  author = {Zongwei Wang and Junliang Yu and Min Gao and Hongzhi Yin and Bin Cui and Shazia Sadiq},
+  year = {2024},
+  booktitle = {KDD},
+  url = {https://arxiv.org/abs/2311.18244}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-poison-survey" data-selected="false" data-topics="security" data-year="2024">
+      <div class="publication-venue"><span class="venue-badge preprint">arXiv</span><span class="paper-type">Preprint</span></div>
+      <div class="publication-body"><h4><a href="https://arxiv.org/abs/2406.01022" class="" target="_blank" rel="noopener noreferrer">Poisoning Attacks and Defenses in Recommender Systems: A Survey</a></h4><p class="paper-authors"><strong>Zongwei Wang</strong>, Junliang Yu, Min Gao, Wei Yuan, Guanhua Ye, Shazia Sadiq, Hongzhi Yin</p><div class="paper-links"><a href="https://arxiv.org/abs/2406.01022" class="" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://arxiv.org/pdf/2406.01022" class="" target="_blank" rel="noopener noreferrer">PDF</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@misc{poison-survey2024,
+  title = {{Poisoning Attacks and Defenses in Recommender Systems: A Survey}},
+  author = {Zongwei Wang and Junliang Yu and Min Gao and Wei Yuan and Guanhua Ye and Shazia Sadiq and Hongzhi Yin},
+  year = {2024},
+  eprint = {2406.01022},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2406.01022}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-stealthy" data-selected="false" data-topics="security" data-year="2024">
+      <div class="publication-venue"><span class="venue-badge published">Expert Systems with Applications</span><span class="paper-type">Journal</span></div>
+      <div class="publication-body"><h4><a href="https://doi.org/10.1016/j.eswa.2024.124476" class="" target="_blank" rel="noopener noreferrer">Stealthy attack on graph recommendation system</a></h4><p class="paper-authors">Hao Ma, Min Gao, Feng Wei, <strong>Zongwei Wang</strong>, Feng Jiang, Zehua Zhao, Zhengyi Yang</p><div class="paper-links"><a href="https://doi.org/10.1016/j.eswa.2024.124476" class="" target="_blank" rel="noopener noreferrer">Paper</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@article{stealthy2024,
+  title = {{Stealthy attack on graph recommendation system}},
+  author = {Hao Ma and Min Gao and Feng Wei and Zongwei Wang and Feng Jiang and Zehua Zhao and Zhengyi Yang},
+  year = {2024},
+  journal = {Expert Systems with Applications},
+  doi = {10.1016/j.eswa.2024.124476},
+  url = {https://doi.org/10.1016/j.eswa.2024.124476}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-ranking-enhanced" data-selected="false" data-topics="other" data-year="2024">
+      <div class="publication-venue"><span class="venue-badge published">ICASSP</span><span class="paper-type">Conference</span></div>
+      <div class="publication-body"><h4><a href="https://ieeexplore.ieee.org/document/10446207/" class="" target="_blank" rel="noopener noreferrer">Ranking Enhanced Fine-grained Contrastive Learning for Recommendation</a></h4><p class="paper-authors">Yunhang Yao, Min Gao, Hongwei Zhou, <strong>Zongwei Wang</strong>, Zehua Zhao, Qingyu Xiong</p><div class="paper-links"><a href="https://ieeexplore.ieee.org/document/10446207/" class="" target="_blank" rel="noopener noreferrer">Paper</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@inproceedings{ranking-enhanced2024,
+  title = {{Ranking Enhanced Fine-grained Contrastive Learning for Recommendation}},
+  author = {Yunhang Yao and Min Gao and Hongwei Zhou and Zongwei Wang and Zehua Zhao and Qingyu Xiong},
+  year = {2024},
+  booktitle = {ICASSP},
+  url = {https://ieeexplore.ieee.org/document/10446207/}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article></div></section><section class="publication-year" aria-labelledby="year-2023" data-year="2023"><h3 id="year-2023" class="year-heading">2023</h3><div><article class="publication" id="paper-bod" data-selected="true" data-topics="denoising" data-year="2023">
+      <div class="publication-venue"><span class="venue-badge published">KDD</span><span class="paper-type">Conference</span></div>
+      <div class="publication-body"><h4><a href="https://doi.org/10.1145/3580305.3599324" class="" target="_blank" rel="noopener noreferrer">Efficient Bi-Level Optimization for Recommendation Denoising</a></h4><p class="paper-authors"><strong>Zongwei Wang</strong>, Min Gao, Wentao Li, Junliang Yu, Linxin Guo, Hongzhi Yin</p><p class="paper-summary">Adaptive bi-level optimization learns to reduce noisy implicit feedback in recommendation.</p><div class="paper-links"><a href="https://doi.org/10.1145/3580305.3599324" class="" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/CoderWZW/BOD" class="" target="_blank" rel="noopener noreferrer">Code</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@inproceedings{bod2023,
+  title = {{Efficient Bi-Level Optimization for Recommendation Denoising}},
+  author = {Zongwei Wang and Min Gao and Wentao Li and Junliang Yu and Linxin Guo and Hongzhi Yin},
+  year = {2023},
+  booktitle = {KDD},
+  doi = {10.1145/3580305.3599324},
+  url = {https://doi.org/10.1145/3580305.3599324}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-adopters" data-selected="false" data-topics="other" data-year="2023">
+      <div class="publication-venue"><span class="venue-badge published">IEEE Transactions on Big Data</span><span class="paper-type">Journal</span></div>
+      <div class="publication-body"><h4><a href="https://ieeexplore.ieee.org/document/9882319/" class="" target="_blank" rel="noopener noreferrer">Who Are the Best Adopters? User Selection Model for Free Trial Item Promotion</a></h4><p class="paper-authors">Shiqi Wang, Chongming Gao, Min Gao, Junliang Yu, <strong>Zongwei Wang</strong>, Hongzhi Yin</p><div class="paper-links"><a href="https://ieeexplore.ieee.org/document/9882319/" class="" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/Strawberry47/SMILE" class="" target="_blank" rel="noopener noreferrer">Code</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@article{adopters2023,
+  title = {{Who Are the Best Adopters? User Selection Model for Free Trial Item Promotion}},
+  author = {Shiqi Wang and Chongming Gao and Min Gao and Junliang Yu and Zongwei Wang and Hongzhi Yin},
+  year = {2023},
+  journal = {IEEE Transactions on Big Data},
+  url = {https://ieeexplore.ieee.org/document/9882319/}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article></div></section><section class="publication-year" aria-labelledby="year-2022" data-year="2022"><h3 id="year-2022" class="year-heading">2022</h3><div><article class="publication" id="paper-predictive" data-selected="false" data-topics="other" data-year="2022">
+      <div class="publication-venue"><span class="venue-badge published">IEEE Transactions on Computational Social Systems</span><span class="paper-type">Journal</span></div>
+      <div class="publication-body"><h4><a href="https://ieeexplore.ieee.org/document/9815030/" class="" target="_blank" rel="noopener noreferrer">Predictive and Contrastive: Dual-Auxiliary Learning for Recommendation</a></h4><p class="paper-authors">Yinghui Tao, Min Gao, Junliang Yu, <strong>Zongwei Wang</strong>, Qingyu Xiong, Xu Wang</p><div class="paper-links"><a href="https://ieeexplore.ieee.org/document/9815030/" class="" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/xhhhhhhh/Dual" class="" target="_blank" rel="noopener noreferrer">Code</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@article{predictive2022,
+  title = {{Predictive and Contrastive: Dual-Auxiliary Learning for Recommendation}},
+  author = {Yinghui Tao and Min Gao and Junliang Yu and Zongwei Wang and Qingyu Xiong and Xu Wang},
+  year = {2022},
+  journal = {IEEE Transactions on Computational Social Systems},
+  url = {https://ieeexplore.ieee.org/document/9815030/}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-graybox" data-selected="true" data-topics="security" data-year="2022">
+      <div class="publication-venue"><span class="venue-badge published">ACM TIST</span><span class="paper-type">Journal</span></div>
+      <div class="publication-body"><h4><a href="https://doi.org/10.1145/3512352" class="" target="_blank" rel="noopener noreferrer">Gray-Box Shilling Attack: An Adversarial Learning Approach</a></h4><p class="paper-authors"><strong>Zongwei Wang</strong>, Min Gao, Jundong Li, Junwei Zhang, Jiang Zhong</p><div class="paper-links"><a href="https://doi.org/10.1145/3512352" class="" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/CoderWZW/GSA_GANs" class="" target="_blank" rel="noopener noreferrer">Code</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@article{graybox2022,
+  title = {{Gray-Box Shilling Attack: An Adversarial Learning Approach}},
+  author = {Zongwei Wang and Min Gao and Jundong Li and Junwei Zhang and Jiang Zhong},
+  year = {2022},
+  journal = {ACM Transactions on Intelligent Systems and Technology},
+  doi = {10.1145/3512352},
+  url = {https://doi.org/10.1145/3512352}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-stgsp" data-selected="false" data-topics="other" data-year="2022">
+      <div class="publication-venue"><span class="venue-badge published">WSDM</span><span class="paper-type">Conference</span></div>
+      <div class="publication-body"><h4><a href="https://doi.org/10.1145/3488560.3498444" class="" target="_blank" rel="noopener noreferrer">ST-GSP: Spatial-Temporal Global Semantic Representation Learning for Urban Flow Prediction</a></h4><p class="paper-authors">Liang Zhao, Min Gao, <strong>Zongwei Wang</strong></p><div class="paper-links"><a href="https://doi.org/10.1145/3488560.3498444" class="" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/k51/STGSP" class="" target="_blank" rel="noopener noreferrer">Code</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@inproceedings{stgsp2022,
+  title = {{ST-GSP: Spatial-Temporal Global Semantic Representation Learning for Urban Flow Prediction}},
+  author = {Liang Zhao and Min Gao and Zongwei Wang},
+  year = {2022},
+  booktitle = {WSDM},
+  doi = {10.1145/3488560.3498444},
+  url = {https://doi.org/10.1145/3488560.3498444}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-ada" data-selected="false" data-topics="security" data-year="2022">
+      <div class="publication-venue"><span class="venue-badge published">Applied Soft Computing</span><span class="paper-type">Journal</span></div>
+      <div class="publication-body"><h4><a href="https://www.sciencedirect.com/science/article/pii/S1568494622000035" class="" target="_blank" rel="noopener noreferrer">Ada: Adversarial Learning Based Data Augmentation for Malicious Users Detection</a></h4><p class="paper-authors">Jia Wang, Min Gao, <strong>Zongwei Wang</strong>, Chenghua Lin, Wei Zhou, Junhao Wen</p><div class="paper-links"><a href="https://www.sciencedirect.com/science/article/pii/S1568494622000035" class="" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/JJia000/Ada" class="" target="_blank" rel="noopener noreferrer">Code</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@article{ada2022,
+  title = {{Ada: Adversarial Learning Based Data Augmentation for Malicious Users Detection}},
+  author = {Jia Wang and Min Gao and Zongwei Wang and Chenghua Lin and Wei Zhou and Junhao Wen},
+  year = {2022},
+  journal = {Applied Soft Computing},
+  url = {https://www.sciencedirect.com/science/article/pii/S1568494622000035}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article></div></section><section class="publication-year" aria-labelledby="year-2021" data-year="2021"><h3 id="year-2021" class="year-heading">2021</h3><div><article class="publication" id="paper-goat" data-selected="false" data-topics="security" data-year="2021">
+      <div class="publication-venue"><span class="venue-badge published">Information Sciences</span><span class="paper-type">Journal</span></div>
+      <div class="publication-body"><h4><a href="https://www.sciencedirect.com/science/article/pii/S0020025521007313" class="" target="_blank" rel="noopener noreferrer">Ready for Emerging Threats to Recommender Systems? A Graph Convolution-based Generative Shilling Attack</a></h4><p class="paper-authors">Fan Wu, Min Gao, Junliang Yu, <strong>Zongwei Wang</strong>, Kecheng Liu, Xu Wang</p><div class="paper-links"><a href="https://www.sciencedirect.com/science/article/pii/S0020025521007313" class="" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/silentair/GOAT" class="" target="_blank" rel="noopener noreferrer">Code</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@article{goat2021,
+  title = {{Ready for Emerging Threats to Recommender Systems? A Graph Convolution-based Generative Shilling Attack}},
+  author = {Fan Wu and Min Gao and Junliang Yu and Zongwei Wang and Kecheng Liu and Xu Wang},
+  year = {2021},
+  journal = {Information Sciences},
+  url = {https://www.sciencedirect.com/science/article/pii/S0020025521007313}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article><article class="publication" id="paper-path-reasoning" data-selected="false" data-topics="other" data-year="2021">
+      <div class="publication-venue"><span class="venue-badge published">Neurocomputing</span><span class="paper-type">Journal</span></div>
+      <div class="publication-body"><h4><a href="https://www.sciencedirect.com/science/article/pii/S0925231221010821" class="" target="_blank" rel="noopener noreferrer">Path-based Reasoning over Heterogeneous Networks for Recommendation via Bidirectional Modeling</a></h4><p class="paper-authors">Junwei Zhang, Min Gao, Junliang Yu, Linda Yang, <strong>Zongwei Wang</strong>, Qingyu Xiong</p><div class="paper-links"><a href="https://www.sciencedirect.com/science/article/pii/S0925231221010821" class="" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/0411tony/Yue" class="" target="_blank" rel="noopener noreferrer">Code</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@article{path-reasoning2021,
+  title = {{Path-based Reasoning over Heterogeneous Networks for Recommendation via Bidirectional Modeling}},
+  author = {Junwei Zhang and Min Gao and Junliang Yu and Linda Yang and Zongwei Wang and Qingyu Xiong},
+  year = {2021},
+  journal = {Neurocomputing},
+  url = {https://www.sciencedirect.com/science/article/pii/S0925231221010821}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article></div></section><section class="publication-year" aria-labelledby="year-2019" data-year="2019"><h3 id="year-2019" class="year-heading">2019</h3><div><article class="publication" id="paper-minimax" data-selected="false" data-topics="denoising" data-year="2019">
+      <div class="publication-venue"><span class="venue-badge published">PAKDD</span><span class="paper-type">Conference</span></div>
+      <div class="publication-body"><h4><a href="https://doi.org/10.1007/978-3-030-16145-3_33" class="" target="_blank" rel="noopener noreferrer">A Minimax Game for Generative and Discriminative Sample Models in Recommendation Systems</a></h4><p class="paper-authors"><strong>Zongwei Wang</strong>, Min Gao, Xinyi Wang, Junliang Yu, Qingyu Xiong, Junhao Wen</p><div class="paper-links"><a href="https://doi.org/10.1007/978-3-030-16145-3_33" class="" target="_blank" rel="noopener noreferrer">Paper</a><a href="https://github.com/CoderWZW/UGAN-CWGAN-" class="" target="_blank" rel="noopener noreferrer">Code</a><details class="citation"><summary>BibTeX</summary><div class="citation-panel"><pre><code>@inproceedings{minimax2019,
+  title = {{A Minimax Game for Generative and Discriminative Sample Models in Recommendation Systems}},
+  author = {Zongwei Wang and Min Gao and Xinyi Wang and Junliang Yu and Qingyu Xiong and Junhao Wen},
+  year = {2019},
+  booktitle = {PAKDD},
+  doi = {10.1007/978-3-030-16145-3_33},
+  url = {https://doi.org/10.1007/978-3-030-16145-3_33}
+}</code></pre><button class="copy-citation" type="button"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg> Copy BibTeX</button></div></details></div></div>
+    </article></div></section></div>
+      <div class="empty-state" id="no-publications" hidden><h3>No matching publications</h3><p>Try a different keyword, topic, or year.</p><button type="button" class="button button-secondary" id="reset-filters">Reset filters</button></div>
     </section>
-    <!-- Awards -->
 
+    <section class="projects-section section-space" id="projects" aria-labelledby="projects-heading"><div class="content-width"><div class="section-heading"><div><p class="eyebrow">Code for the research community</p><h2 id="projects-heading">Open source</h2></div><a href="https://github.com/CoderWZW" target="_blank" rel="noopener noreferrer">More on GitHub</a></div><div class="project-list"><article class="project"><div class="project-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 16"/></svg></div><div class="project-body"><p class="eyebrow">Agentic recommendation</p><h3><a href="https://github.com/CoderWZW/CoARS" class="" target="_blank" rel="noopener noreferrer">CoARS</a></h3><p>A research codebase for co-evolving recommender and user agents, including sequential recommendation tools and evaluation utilities.</p></div><div class="project-links"><a href="https://github.com/CoderWZW/CoARS" class="" target="_blank" rel="noopener noreferrer">Repository</a><a href="https://arxiv.org/abs/2604.10029" class="" target="_blank" rel="noopener noreferrer">Paper</a></div></article><article class="project"><div class="project-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 16"/></svg></div><div class="project-body"><p class="eyebrow">Autonomous denoising</p><h3><a href="https://github.com/CoderWZW/RuleAgent" class="" target="_blank" rel="noopener noreferrer">RuleAgent</a></h3><p>Language agents discover interpretable recommendation denoising rules, supported by the LossEraser training strategy.</p></div><div class="project-links"><a href="https://github.com/CoderWZW/RuleAgent" class="" target="_blank" rel="noopener noreferrer">Repository</a><a href="https://doi.org/10.1145/3841469" class="" target="_blank" rel="noopener noreferrer">Paper</a></div></article><article class="project"><div class="project-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 16"/></svg></div><div class="project-body"><p class="eyebrow">Recommendation security</p><h3><a href="https://github.com/CoderWZW/ARLib" class="" target="_blank" rel="noopener noreferrer">ARLib</a></h3><p>A framework for studying poisoning attacks on recommender systems, including contrastive recommendation vulnerabilities.</p></div><div class="project-links"><a href="https://github.com/CoderWZW/ARLib" class="" target="_blank" rel="noopener noreferrer">Repository</a><a href="https://arxiv.org/abs/2311.18244" class="" target="_blank" rel="noopener noreferrer">Paper</a></div></article><article class="project"><div class="project-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 16"/></svg></div><div class="project-body"><p class="eyebrow">Multi-agent detection</p><h3><a href="https://github.com/CoderWZW/PAMAS" class="" target="_blank" rel="noopener noreferrer">PAMAS</a></h3><p>Adaptive hierarchical agents aggregate complementary perspectives for misinformation detection.</p></div><div class="project-links"><a href="https://github.com/CoderWZW/PAMAS" class="" target="_blank" rel="noopener noreferrer">Repository</a><a href="https://doi.org/10.1145/3774904.3792166" class="" target="_blank" rel="noopener noreferrer">Paper</a></div></article><article class="project"><div class="project-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 16"/></svg></div><div class="project-body"><p class="eyebrow">Recommendation denoising</p><h3><a href="https://github.com/CoderWZW/BOD" class="" target="_blank" rel="noopener noreferrer">BOD</a></h3><p>The implementation of efficient bi-level optimization for recommendation denoising, published at KDD 2023.</p></div><div class="project-links"><a href="https://github.com/CoderWZW/BOD" class="" target="_blank" rel="noopener noreferrer">Repository</a><a href="https://doi.org/10.1145/3580305.3599324" class="" target="_blank" rel="noopener noreferrer">Paper</a></div></article></div></div></section>
 
-    <!-- Footer-->
-    <footer class="bg-bottom text-center py-5">
-        <div class="container px-5">
-            <div class="text-white-50 small">
-                <div id="copyright-text" class="mb-2"></div>
-                <a id="github-link" href="https://github.com/CoderWZW">Github</a>
-                <span class="mx-1">&middot;</span>
-                <a id="license-link" href="https://github.com/CoderWZW/CoderWZW.github.io/blob/main/LICENSE">License</a>
-            </div>
-        </div>
-    </footer>
+    <section class="content-width section-space experience-section" id="experience" aria-labelledby="experience-heading"><div class="section-heading"><div><p class="eyebrow">Academic background</p><h2 id="experience-heading">Experience &amp; service</h2></div></div><div class="experience-grid"><div><h3 class="subsection-title">Education &amp; experience</h3><ul class="timeline"><li><time>Since Sep 2023</time><div><h3>Doctoral research · Software Engineering</h3><p>Chongqing University · Advisor: Prof. Min Gao</p></div></li><li><time>2024</time><div><h3>Visiting student</h3><p>The University of Queensland · Host: Prof. Hongzhi Yin</p></div></li><li><time>Jul 2022 – Sep 2023</time><div><h3>Research assistant</h3><p>Chongqing University</p></div></li><li><time>Sep 2018 – Jun 2021</time><div><h3>Master’s studies · Software Engineering &amp; Vehicle Engineering</h3><p>Chongqing University</p></div></li><li><time>Sep 2014 – Jun 2018</time><div><h3>Bachelor’s studies · Big Data &amp; Software Engineering</h3><p>Chongqing University</p></div></li></ul></div><aside class="service"><h3 class="subsection-title">Academic service</h3><p>Reviewer for conferences</p><div class="service-venues"><span>KDD</span><span>SIGIR</span><span>WWW</span><span>WSDM</span><span>CIKM</span></div><p>Reviewer for journals</p><ul><li>IEEE TPAMI</li><li>IEEE TKDE</li><li>ACM TOIS</li><li>Information Sciences</li><li>Neural Networks</li><li>Knowledge-Based Systems</li></ul><div class="tutorial-note"><p class="eyebrow">WSDM 2025 tutorial</p><a href="https://secure-robust-recsys.github.io/" target="_blank" rel="noopener noreferrer">Towards Secure and Robust Recommender Systems: A Data-Centric Perspective</a></div></aside></div></section>
 
+    <section class="contact-section" id="contact" aria-labelledby="contact-heading"><div class="content-width contact-inner"><div><p class="eyebrow">Let’s exchange ideas</p><h2 id="contact-heading">Interested in trustworthy<br>recommendation and AI agents?</h2><p>I welcome conversations about research and collaboration.</p></div><a class="contact-email" href="mailto:zongwei@cqu.edu.cn">zongwei@cqu.edu.cn</a></div></section>
+  </main>
+
+  <footer class="content-width site-footer"><p>© 2026 Zongwei Wang <span lang="zh-Hans">王宗威</span></p><p>Updated November 2026 <span aria-hidden="true">·</span> <a href="https://github.com/CoderWZW/CoderWZW.github.io" target="_blank" rel="noopener noreferrer">Website source</a></p><a href="#page-top">Back to top</a></footer>
+  <p id="copy-status" class="sr-only" role="status" aria-live="polite"></p>
 </body>
-
 </html>

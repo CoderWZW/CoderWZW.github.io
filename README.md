@@ -1,0 +1,62 @@
+# Zongwei Wang · Academic homepage
+
+Personal academic website for **Zongwei Wang (王宗威)** at Chongqing University.
+
+Live website: **https://coderwzw.github.io/**
+
+The homepage is plain HTML, CSS, and JavaScript. It works on GitHub Pages without a package manager, a build service, an API key, or a third-party CDN. All biography and publication content is included directly in the HTML, so it remains readable without JavaScript.
+
+## Update the content
+
+1. Edit `contents/site.json`. It contains the biography, research directions, publications, projects, updates, and experience.
+2. Run `python3 scripts/build.py` using Python 3.9 or later; only the standard library is required.
+3. Commit the updated JSON and generated files, including `index.html`.
+
+To check generated files without changing them:
+
+```sh
+python3 scripts/build.py --check
+node --check static/js/academic.js
+```
+
+No build command is required for deployment: GitHub Pages serves the committed files from the existing publishing branch.
+
+## Files
+
+| File | Purpose |
+| --- | --- |
+| `contents/site.json` | Source of truth for personal and academic content |
+| `scripts/page.html` | HTML page template |
+| `scripts/build.py` | Generates HTML, Markdown mirrors, and BibTeX |
+| `index.html` | Generated, deployable homepage |
+| `static/css/academic.css` | Responsive layout, themes, and print styles |
+| `static/js/academic.js` | Publication filters, navigation, theme switch, and citation copying |
+| `contents/publications.bib` | Downloadable bibliography |
+| `contents/home.md`, `contents/publications.md`, `contents/awards.md` | Generated Markdown content for reuse |
+| `static/assets/img/photo.jpg` | Existing homepage photograph |
+
+The earlier theme files remain in the repository to preserve existing asset URLs and history; the new page uses `academic.css` and `academic.js`.
+
+## Publication records
+
+Each record has a unique `id`, a title, an ordered `authors` array, a year, a venue, a `kind`, and topic tags. Supported kinds are `conference`, `journal`, `tutorial`, and `preprint`. Preprints require an `arxiv` identifier and are displayed with an explicit **Preprint** label.
+
+Set `selected` to `true` for a paper to appear in the initial Selected work view. The All work view includes every record. Optional fields include `doi`, `arxiv`, `paper`, `code`, `website`, `summary`, and `role`. Link only to public repositories. For records without a direct paper URL, the website shows **Find paper** and searches the title in Google Scholar.
+
+A direct URL such as `https://coderwzw.github.io/#paper-coars` reveals and scrolls to that paper, even when it is outside the selected view.
+
+## Content provenance
+
+The November 2026 update retains the biography, education, academic service, and existing publication list from the previous homepage. It adds publicly available research from arXiv, publisher records, author publication pages, and the author's public GitHub repositories. Unpublished work is labeled as a preprint; a manuscript under review is not labeled as accepted.
+
+Useful public records:
+
+- [DBLP author record](https://dblp.org/pid/125/8211-2.html)
+- [CoARS preprint](https://arxiv.org/abs/2604.10029)
+- [AgentCom preprint](https://arxiv.org/abs/2608.08417)
+- [RuleAgent preprint](https://arxiv.org/abs/2503.23374) and [TOIS DOI](https://doi.org/10.1145/3841469)
+- [Agent–human bias preprint](https://arxiv.org/abs/2601.00240)
+- [Secure Recommender Systems survey DOI](https://doi.org/10.1145/3849811)
+- [UQ publication records](https://about.uq.edu.au/experts-publication/10854/4748)
+
+The profile does not infer a graduation date or a new position. Update the doctoral status and experience when the corresponding information is confirmed.

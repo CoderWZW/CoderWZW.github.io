@@ -1,28 +1,33 @@
-I am a third-year PhD student at the School of Big Data & Software Engineering, Chongqing University, supervised by [Prof. Min Gao](https://www.cse.cqu.edu.cn/info/2095/7111.htm).
+# Zongwei Wang | 王宗威
 
-In 2024, I was a visiting student of the University of Queensland, supervised by [Prof. Hongzhi Yin](https://sites.google.com/view/hongzhi-yin/home). 
+I study how to make recommender systems and AI agents more trustworthy. My research connects adversarial security, data quality, and multi-agent learning, with a growing focus on agents that improve through interaction, feedback, and reusable skills.
 
-In 2025, I delivered a first-author tutorial entitled “Towards Secure and Robust Recommender Systems: A Data-Centric Perspective” at WSDM 2025.
+I conduct my doctoral research at the School of Big Data & Software Engineering, Chongqing University, supervised by Prof. Min Gao. In 2024, I visited The University of Queensland and worked with Prof. Hongzhi Yin.
 
-I also serve as a reviewer for top conferences, including KDD, SIGIR, WWW, WSDM, and CIKM, as well as leading journals such as TPAMI, TKDE, TOIS, Information Sciences, Neural Networks, and Knowledge-Based Systems.
+## Research
 
-#### GitHub
-[ github.com/CoderWZW](https://github.com/CoderWZW)
+### Secure recommendation
 
-#### Email
+Understanding poisoning, text manipulation, and spectral vulnerabilities in graph and LLM-based recommenders; developing practical detection and defense methods.
+
+### Self-improving agents
+
+Building recommender and user agents that learn from interaction, discover reusable communication skills, and adapt their decision-making over time.
+
+### Trustworthy multi-agent AI
+
+Combining complementary agent perspectives for reliable decisions, while studying misinformation, belief manipulation, and bias in human-facing agents.
+
+## Education and experience
+
+- Since Sep 2023: Doctoral research · Software Engineering. Chongqing University · Advisor: Prof. Min Gao.
+- 2024: Visiting student. The University of Queensland · Host: Prof. Hongzhi Yin.
+- Jul 2022 – Sep 2023: Research assistant. Chongqing University.
+- Sep 2018 – Jun 2021: Master’s studies · Software Engineering & Vehicle Engineering. Chongqing University.
+- Sep 2014 – Jun 2018: Bachelor’s studies · Big Data & Software Engineering. Chongqing University.
+
+## Contact
+
 zongwei@cqu.edu.cn
 
-#### Education
-2023.09 - present, Doctor, Big Data & Software Engineering, Chongqing University.
-
-2022.07 - 2023.09, Research Assistant, Chongqing University.
-
-2018.09 - 2021.06, Master, Software Engineering & Vehicle Engineering, Chongqing University.
-
-2014.09 - 2018.06, Bachelor, Big Data & Software Engineering, Chongqing University.
-
-#### Research Interests
-Recommender System, Poisoning Attacks, Secure Recommender System
-
-#### Featured Project 
-[ARLib](https://github.com/CoderWZW/ARLib/tree/main): an open-source framework for conducting data poisoning attacks on recommendation systems, designed to assist researchers and practitioners.
+[Google Scholar](https://scholar.google.com/citations?user=pedoYGAAAAAJ) · [GitHub](https://github.com/CoderWZW) · [DBLP](https://dblp.org/pid/125/8211-2.html) · [ORCID](https://orcid.org/0000-0002-9774-4596)
