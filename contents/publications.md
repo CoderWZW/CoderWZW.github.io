@@ -4,9 +4,9 @@ Preprints are explicitly marked.
 
 ## 2026
 
-- **Zongwei Wang**, Min Gao, Guangyu Hu, Xinyi Gao, Junliang Yu. **Personalized Communication Skills for Agentic Recommender Systems**. arXiv, 2026 (preprint). [Paper](https://arxiv.org/abs/2608.08417)
+- **Zongwei Wang**, Min Gao, Hongzhi Yin, Junliang Yu, Tong Chen, Quoc Viet Hung Nguyen, Shazia Sadiq, Tianrui Li. **Self-Distilled Reinforcement Learning for Co-Evolving Agentic Recommender Systems**. IEEE TKDE, 2026 (accepted). [Paper](https://arxiv.org/abs/2604.10029) · [Code](https://github.com/CoderWZW/CoARS)
 
-- **Zongwei Wang**, Min Gao, Hongzhi Yin, Junliang Yu, Tong Chen, Quoc Viet Hung Nguyen, Shazia Sadiq, Tianrui Li. **Self-Distilled Reinforcement Learning for Co-Evolving Agentic Recommender Systems**. arXiv, 2026 (preprint). [Paper](https://arxiv.org/abs/2604.10029) · [Code](https://github.com/CoderWZW/CoARS)
+- **Zongwei Wang**, Min Gao, Guangyu Hu, Xinyi Gao, Junliang Yu. **Personalized Communication Skills for Agentic Recommender Systems**. arXiv, 2026 (preprint). [Paper](https://arxiv.org/abs/2608.08417)
 
 - **Zongwei Wang**, Min Gao, Junliang Yu, Yupeng Hou, Shazia Sadiq, Hongzhi Yin. **RuleAgent: Discovering Rules for Recommendation Denoising with Autonomous Language Agents**. ACM TOIS, 2026. [Paper](https://doi.org/10.1145/3841469) · [Code](https://github.com/CoderWZW/RuleAgent)
 

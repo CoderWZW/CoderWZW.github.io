@@ -47,6 +47,8 @@ The first three news items are shown initially; the remaining items are availabl
 
 Each record has a unique `id`, a title, an ordered `authors` array, a year, a venue, a `kind`, and topic tags. Supported kinds are `conference`, `journal`, `tutorial`, and `preprint`. Preprints require an `arxiv` identifier and are displayed with an explicit **Preprint** label.
 
+For an accepted journal manuscript, set `kind` to `journal`, use the journal as `venue`, and add `status: "accepted"` with `accepted_date` in `YYYY-MM-DD` format. It displays **Accepted** and adds an acceptance note to BibTeX. Keep the public arXiv and code links until publisher metadata becomes available.
+
 Set `selected` to `true` for a paper to appear in the initial Selected work view. The All work view includes every record. Optional fields include `doi`, `arxiv`, `paper`, `code`, `website`, `summary`, and `role`. Link only to public repositories. For records without a direct paper URL, the website shows **Find paper** and searches the title in Google Scholar.
 
 A direct URL such as `https://coderwzw.github.io/#paper-coars` reveals and scrolls to that paper, even when it is outside the selected view.
@@ -58,7 +60,7 @@ The November 2026 update retains the biography, education, academic service, and
 Useful public records:
 
 - [DBLP author record](https://dblp.org/pid/125/8211-2.html)
-- [CoARS preprint](https://arxiv.org/abs/2604.10029)
+- [CoARS manuscript](https://arxiv.org/abs/2604.10029)
 - [AgentCom preprint](https://arxiv.org/abs/2608.08417)
 - [RuleAgent preprint](https://arxiv.org/abs/2503.23374) and [TOIS DOI](https://doi.org/10.1145/3841469)
 - [Agent–human bias preprint](https://arxiv.org/abs/2601.00240)

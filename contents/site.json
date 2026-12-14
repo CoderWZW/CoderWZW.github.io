@@ -4,7 +4,7 @@
   "email": "zongwei@cqu.edu.cn",
   "affiliation": "Chongqing University",
   "school": "School of Big Data & Software Engineering",
-  "updated": "2026-11-27",
+  "updated": "2026-12-14",
   "photo": "static/assets/img/photo.jpg",
   "links": [
     {
@@ -65,6 +65,12 @@
     "outgroup"
   ],
   "news": [
+    {
+      "date": "Dec 2026",
+      "datetime": "2026-12-11",
+      "paper": "coars",
+      "text": "Our paper “Self-Distilled Reinforcement Learning for Co-Evolving Agentic Recommender Systems” has been accepted by IEEE Transactions on Knowledge and Data Engineering (TKDE)."
+    },
     {
       "date": "2026",
       "datetime": "2026",
@@ -190,6 +196,32 @@
   ],
   "publications": [
     {
+      "id": "coars",
+      "title": "Self-Distilled Reinforcement Learning for Co-Evolving Agentic Recommender Systems",
+      "authors": [
+        "Zongwei Wang",
+        "Min Gao",
+        "Hongzhi Yin",
+        "Junliang Yu",
+        "Tong Chen",
+        "Quoc Viet Hung Nguyen",
+        "Shazia Sadiq",
+        "Tianrui Li"
+      ],
+      "year": 2026,
+      "venue": "IEEE TKDE",
+      "kind": "journal",
+      "topics": [
+        "agents"
+      ],
+      "selected": true,
+      "arxiv": "2604.10029",
+      "code": "https://github.com/CoderWZW/CoARS",
+      "summary": "Co-evolving recommender and user agents through interaction rewards and self-distilled credit assignment.",
+      "status": "accepted",
+      "accepted_date": "2026-12-11"
+    },
+    {
       "id": "agentcom",
       "title": "Personalized Communication Skills for Agentic Recommender Systems",
       "authors": [
@@ -208,30 +240,6 @@
       "selected": true,
       "arxiv": "2608.08417",
       "summary": "Personalized advisor communication, reusable skills, and failure-driven skill evolution for user agents."
-    },
-    {
-      "id": "coars",
-      "title": "Self-Distilled Reinforcement Learning for Co-Evolving Agentic Recommender Systems",
-      "authors": [
-        "Zongwei Wang",
-        "Min Gao",
-        "Hongzhi Yin",
-        "Junliang Yu",
-        "Tong Chen",
-        "Quoc Viet Hung Nguyen",
-        "Shazia Sadiq",
-        "Tianrui Li"
-      ],
-      "year": 2026,
-      "venue": "arXiv",
-      "kind": "preprint",
-      "topics": [
-        "agents"
-      ],
-      "selected": true,
-      "arxiv": "2604.10029",
-      "code": "https://github.com/CoderWZW/CoARS",
-      "summary": "Co-evolving recommender and user agents through interaction rewards and self-distilled credit assignment."
     },
     {
       "id": "ruleagent",

@@ -23,6 +23,9 @@ for p in papers:
     assert p['year'] <= int(site['updated'][:4]), f'Future publication year in {p["id"]}'
     assert p['kind'] in {'conference', 'journal', 'tutorial', 'preprint'}
     assert set(p['topics']) <= {'agents', 'security', 'denoising', 'other'}
+    if p.get('status') == 'accepted':
+        assert p['kind'] == 'journal', f'Accepted journal status requires a journal record: {p["id"]}'
+        assert date.fromisoformat(p['accepted_date']) <= date.fromisoformat(site['updated'])
     if p['kind'] == 'preprint':
         assert p.get('arxiv'), f'Preprint must have an arXiv identifier: {p["id"]}'
 
@@ -63,7 +66,7 @@ def short_name(p):
     return names.get(p['id'], p['title'].split(':')[0])
 
 def bibtex(p):
-    names = {'ACM TOIS': 'ACM Transactions on Information Systems', 'ACM TIST': 'ACM Transactions on Intelligent Systems and Technology'}
+    names = {'ACM TOIS': 'ACM Transactions on Information Systems', 'ACM TIST': 'ACM Transactions on Intelligent Systems and Technology', 'IEEE TKDE': 'IEEE Transactions on Knowledge and Data Engineering'}
     kind = {'conference': 'inproceedings', 'tutorial': 'inproceedings', 'journal': 'article', 'preprint': 'misc'}[p['kind']]
     fields = [f'  title = {{{{{p["title"]}}}}}', f'  author = {{{" and ".join(p["authors"])}}}', f'  year = {{{p["year"]}}}']
     if p['kind'] != 'preprint':
@@ -71,6 +74,8 @@ def bibtex(p):
         fields.append(f'  {field} = {{{names.get(p["venue"], p["venue"])}}}')
     if p.get('doi'):
         fields.append(f'  doi = {{{p["doi"]}}}')
+    if p.get('status') == 'accepted':
+        fields.append('  note = {Accepted for publication}')
     if p['kind'] == 'preprint':
         fields.extend([f'  eprint = {{{p["arxiv"]}}}', '  archivePrefix = {arXiv}'])
     fields.append(f'  url = {{{paper_url(p)}}}')
@@ -78,7 +83,8 @@ def bibtex(p):
 
 def paper_links(p):
     has_paper = any(p.get(k) for k in ['doi', 'arxiv', 'paper'])
-    links = [link(paper_url(p), 'Paper' if has_paper else 'Find paper')]
+    paper_label = 'arXiv' if p.get('status') == 'accepted' and p.get('arxiv') and not p.get('doi') else ('Paper' if has_paper else 'Find paper')
+    links = [link(paper_url(p), paper_label)]
     if p.get('arxiv') and p.get('doi'):
         links.append(link('https://arxiv.org/abs/' + p['arxiv'], 'arXiv'))
     if p.get('arxiv'):
@@ -95,8 +101,8 @@ def paper_links(p):
 def render_paper(p):
     authors = ', '.join(f'<strong>{e(a)}</strong>' if a == site['name'] else e(a) for a in p['authors'])
     role = f'<span class="author-role">{e(p["role"])}</span>' if p.get('role') else ''
-    badge = 'preprint' if p['kind'] == 'preprint' else 'published'
-    type_label = {'preprint': 'Preprint', 'conference': 'Conference', 'journal': 'Journal', 'tutorial': 'Tutorial'}[p['kind']]
+    badge = 'accepted' if p.get('status') == 'accepted' else ('preprint' if p['kind'] == 'preprint' else 'published')
+    type_label = 'Accepted' if p.get('status') == 'accepted' else {'preprint': 'Preprint', 'conference': 'Conference', 'journal': 'Journal', 'tutorial': 'Tutorial'}[p['kind']]
     return f'''<article class="publication" id="paper-{e(p['id'])}" data-selected="{str(p['selected']).lower()}" data-topics="{e(' '.join(p['topics']))}" data-year="{p['year']}">
       <div class="publication-body"><h4>{link(paper_url(p), e(p['title']))}</h4><p class="paper-authors">{authors}</p>{role}<div class="paper-meta"><div class="publication-venue"><span class="venue-badge {badge}">{e(p['venue'])}</span><span class="paper-type">{type_label}</span></div>{paper_links(p)}</div></div>
     </article>'''
@@ -123,8 +129,8 @@ for item in site['news']:
     text = e(item['text'])
     if item.get('paper'):
         p = by_id[item['paper']]
-        if 'has been accepted by ACM Transactions on Information Systems' in item['text']:
-            text = 'Accepted by <strong>ACM TOIS</strong>: ' + link(paper_url(p), e(short_name(p)), 'news-link', p['title']) + '.'
+        if 'has been accepted by' in item['text'] and p['kind'] == 'journal':
+            text = 'Accepted by <strong>' + e(p['venue']) + '</strong>: ' + link(paper_url(p), e(short_name(p)), 'news-link', p['title']) + '.'
         elif item['text'].startswith(short_name(p) + ':'):
             text = link(paper_url(p), e(short_name(p)), 'news-link', p['title']) + ':' + e(item['text'].split(':', 1)[1])
         else:
@@ -176,7 +182,8 @@ for year in years:
         if p['year'] != year:
             continue
         authors = ', '.join('**' + name + '**' if name == site['name'] else name for name in p['authors'])
-        publications_md += f'- {authors}. **{p["title"]}**. {p["venue"]}, {p["year"]}' + (' (preprint)' if p['kind'] == 'preprint' else '') + f'. [Paper]({paper_url(p)})'
+        status_note = ' (accepted)' if p.get('status') == 'accepted' else (' (preprint)' if p['kind'] == 'preprint' else '')
+        publications_md += f'- {authors}. **{p["title"]}**. {p["venue"]}, {p["year"]}' + status_note + f'. [Paper]({paper_url(p)})'
         if p.get('code'):
             publications_md += f' · [Code]({p["code"]})'
         publications_md += '\n\n'
