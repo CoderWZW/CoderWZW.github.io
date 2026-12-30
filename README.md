@@ -1,6 +1,6 @@
 # Zongwei Wang · Academic homepage
 
-Personal academic website for **Zongwei Wang (王宗威)** at Chongqing University.
+Personal academic website for **Zongwei Wang (王宗威)**, Assistant Professor at the School of Computing and Artificial Intelligence, Southwest Jiaotong University.
 
 Live website: **https://coderwzw.github.io/**
 
@@ -67,4 +67,4 @@ Useful public records:
 - [Secure Recommender Systems survey DOI](https://doi.org/10.1145/3849811)
 - [UQ publication records](https://about.uq.edu.au/experts-publication/10854/4748)
 
-The profile does not infer a graduation date or a new position. Update the doctoral status and experience when the corresponding information is confirmed.
+Professional roles and degree information are maintained from details confirmed by the author.

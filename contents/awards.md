@@ -1,5 +1,7 @@
 # News
 
+- Dec 2026: I have joined the School of Computing and Artificial Intelligence, Southwest Jiaotong University, as an Assistant Professor.
+
 - Dec 2026: Our paper “Self-Distilled Reinforcement Learning for Co-Evolving Agentic Recommender Systems” has been accepted by IEEE Transactions on Knowledge and Data Engineering (TKDE).
 
 - 2026: Our paper “Secure Recommender Systems: A Co-evolutionary Survey of Vulnerabilities, Attacks, and Defenses” has been accepted by ACM Transactions on Information Systems (TOIS).

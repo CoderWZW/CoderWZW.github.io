@@ -152,16 +152,20 @@ service_journals = ''.join(f'<li>{e(name)}</li>' for name in site['service']['jo
 updated = date.fromisoformat(site['updated']).strftime('%B %Y')
 asset_version = hashlib.sha256(((ROOT / 'static/css/academic.css').read_text() + (ROOT / 'static/js/academic.js').read_text()).encode()).hexdigest()[:10]
 
+profile_description = f'{site["name"]} ({site["chinese_name"]}), {site["position"]} at {site["affiliation"]}. Research on trustworthy recommender systems, AI agents, and recommendation security.'
 jsonld = json.dumps({'@context': 'https://schema.org', '@type': 'Person', 'name': site['name'], 'alternateName': site['chinese_name'],
                     'url': 'https://coderwzw.github.io/', 'image': 'https://coderwzw.github.io/' + site['photo'],
-                    'email': site['email'], 'affiliation': {'@type': 'CollegeOrUniversity', 'name': site['affiliation']},
+                    'email': site['email'], 'jobTitle': site['position'],
+                    'affiliation': {'@type': 'CollegeOrUniversity', 'name': site['affiliation']},
+                    'worksFor': {'@type': 'CollegeOrUniversity', 'name': site['affiliation']},
                     'sameAs': [item['url'] for item in site['links']],
                     'knowsAbout': ['Recommender systems', 'AI agents', 'Adversarial machine learning', 'Recommendation denoising', 'Multi-agent systems']}, ensure_ascii=False).replace('</', '<\\/')
 
 template = Template((ROOT / 'scripts/page.html').read_text())
 html = template.substitute(
     name=e(site['name']), chinese_name=e(site['chinese_name']), email=e(site['email']),
-    affiliation=e(site['affiliation']), school=e(site['school']), photo=e(site['photo']),
+    affiliation=e(site['affiliation']), school=e(site['school']), position=e(site['position']), photo=e(site['photo']),
+    profile_description=e(profile_description),
     socials=socials, bio=''.join(bio), research=''.join(directions), research_overview=''.join(research_overview),
     news_recent=''.join(news[:3]), news_archive=''.join(news[3:]), news_archive_count=max(0, len(news) - 3),
     publications=''.join(publications), year_options=''.join(f'<option value="{y}">{y}</option>' for y in years),

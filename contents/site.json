@@ -2,9 +2,9 @@
   "name": "Zongwei Wang",
   "chinese_name": "王宗威",
   "email": "zongwei@cqu.edu.cn",
-  "affiliation": "Chongqing University",
-  "school": "School of Big Data & Software Engineering",
-  "updated": "2026-12-14",
+  "affiliation": "Southwest Jiaotong University",
+  "school": "School of Computing and Artificial Intelligence",
+  "updated": "2026-12-30",
   "photo": "static/assets/img/photo.jpg",
   "links": [
     {
@@ -25,8 +25,8 @@
     }
   ],
   "bio": [
-    "I study how to make recommender systems and AI agents more trustworthy. My research connects adversarial security, data quality, and multi-agent learning, with a growing focus on agents that improve through interaction, feedback, and reusable skills.",
-    "I conduct my doctoral research at the School of Big Data & Software Engineering, Chongqing University, supervised by Prof. Min Gao. In 2024 and 2026, I visited The University of Queensland and worked with Prof. Hongzhi Yin."
+    "I am an Assistant Professor at the School of Computing and Artificial Intelligence, Southwest Jiaotong University. I received my Ph.D. in Software Engineering from Chongqing University in 2026, advised by Prof. Min Gao. In 2024 and 2026, I visited The University of Queensland and worked with Prof. Hongzhi Yin.",
+    "I study how to make recommender systems and AI agents more trustworthy. My research connects adversarial security, data quality, and multi-agent learning, with a growing focus on agents that improve through interaction, feedback, and reusable skills."
   ],
   "research": [
     {
@@ -65,6 +65,11 @@
     "outgroup"
   ],
   "news": [
+    {
+      "date": "Dec 2026",
+      "datetime": "2026-12",
+      "text": "I have joined the School of Computing and Artificial Intelligence, Southwest Jiaotong University, as an Assistant Professor."
+    },
     {
       "date": "Dec 2026",
       "datetime": "2026-12-11",
@@ -115,8 +120,13 @@
   ],
   "education": [
     {
-      "date": "Since Sep 2023",
-      "title": "Doctoral research · Software Engineering",
+      "date": "2026 – present",
+      "title": "Assistant Professor",
+      "detail": "School of Computing and Artificial Intelligence · Southwest Jiaotong University"
+    },
+    {
+      "date": "2023 – 2026",
+      "title": "Ph.D. · Software Engineering",
       "detail": "Chongqing University · Advisor: Prof. Min Gao"
     },
     {
@@ -948,5 +958,6 @@
       "doi": "10.1007/978-3-030-16145-3_33",
       "code": "https://github.com/CoderWZW/UGAN-CWGAN-"
     }
-  ]
+  ],
+  "position": "Assistant Professor"
 }
