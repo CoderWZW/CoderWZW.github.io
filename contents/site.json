@@ -68,54 +68,63 @@
     {
       "date": "Dec 2026",
       "datetime": "2026-12",
-      "text": "I have joined the School of Computing and Artificial Intelligence, Southwest Jiaotong University, as an Assistant Professor."
+      "text": "I have joined the School of Computing and Artificial Intelligence, Southwest Jiaotong University, as an Assistant Professor.",
+      "id": "appointment-swjtu"
     },
     {
       "date": "Dec 2026",
       "datetime": "2026-12-11",
       "paper": "coars",
-      "text": "Our paper “Self-Distilled Reinforcement Learning for Co-Evolving Agentic Recommender Systems” has been accepted by IEEE Transactions on Knowledge and Data Engineering (TKDE)."
+      "text": "Our paper “Self-Distilled Reinforcement Learning for Co-Evolving Agentic Recommender Systems” has been accepted by IEEE Transactions on Knowledge and Data Engineering (TKDE).",
+      "id": "coars-tkde"
     },
     {
       "date": "2026",
       "datetime": "2026",
       "text": "Our paper “Secure Recommender Systems: A Co-evolutionary Survey of Vulnerabilities, Attacks, and Defenses” has been accepted by ACM Transactions on Information Systems (TOIS).",
-      "paper": "secure-survey"
+      "paper": "secure-survey",
+      "id": "secure-survey-tois"
     },
     {
       "date": "2026",
       "datetime": "2026",
       "text": "Our paper “RuleAgent: Discovering Rules for Recommendation Denoising with Autonomous Language Agents” has been accepted by ACM Transactions on Information Systems (TOIS).",
-      "paper": "ruleagent"
+      "paper": "ruleagent",
+      "id": "ruleagent-tois"
     },
     {
       "date": "Aug 2026",
       "datetime": "2026-08",
       "text": "AgentCom: personalized communication skills and failure-driven skill evolution for recommender agents.",
-      "paper": "agentcom"
+      "paper": "agentcom",
+      "id": "agentcom-preprint"
     },
     {
       "date": "Apr 2026",
       "datetime": "2026-04",
       "text": "CoARS: self-distilled reinforcement learning for co-evolving recommender and user agents.",
-      "paper": "coars"
+      "paper": "coars",
+      "id": "coars-preprint"
     },
     {
       "date": "Apr 2026",
       "datetime": "2026-04",
-      "text": "Two papers accepted at SIGIR 2026, on LLM recommendation security and generative bid shading."
+      "text": "Two papers accepted at SIGIR 2026, on LLM recommendation security and generative bid shading.",
+      "id": "sigir-2026"
     },
     {
       "date": "Jan 2026",
       "datetime": "2026-01",
       "text": "Two papers accepted at WWW 2026, including PAMAS for multi-agent misinformation detection.",
-      "paper": "pamas"
+      "paper": "pamas",
+      "id": "www-2026"
     },
     {
       "date": "Nov 2025",
       "datetime": "2025-11",
       "text": "Our paper “When Graph Contrastive Learning Backfires: Spectral Vulnerability and Defense in Recommendation” has been accepted by ACM Transactions on Information Systems (TOIS).",
-      "paper": "backfires"
+      "paper": "backfires",
+      "id": "backfires-tois"
     }
   ],
   "education": [

@@ -9,8 +9,9 @@ The homepage is plain HTML, CSS, and JavaScript. It works on GitHub Pages withou
 ## Update the content
 
 1. Edit `contents/site.json`. It contains the biography, research directions, publications, projects, updates, and experience.
-2. Run `python3 scripts/build.py` using Python 3.9 or later; only the standard library is required.
-3. Commit the updated JSON and generated files, including `index.html`.
+2. Update the corresponding Chinese text in `contents/i18n.json`. News items use stable `id` values; paper summaries use publication IDs. Keep titles, author lists, acceptance status, and links in `site.json`.
+3. Run `python3 scripts/build.py` using Python 3.9 or later; only the standard library is required.
+4. Commit the updated JSON and generated files, including `index.html` and `zh/index.html`.
 
 To check generated files without changing them:
 
@@ -26,9 +27,11 @@ No build command is required for deployment: GitHub Pages serves the committed f
 | File | Purpose |
 | --- | --- |
 | `contents/site.json` | Source of truth for personal and academic content |
+| `contents/i18n.json` | English and Chinese interface labels, plus Chinese content translations |
 | `scripts/page.html` | HTML page template |
 | `scripts/build.py` | Generates HTML, Markdown mirrors, and BibTeX |
 | `index.html` | Generated, deployable homepage |
+| `zh/index.html` | Generated Chinese homepage |
 | `static/css/academic.css` | Responsive layout, themes, and print styles |
 | `static/js/academic.js` | Publication filters, navigation, theme switch, and citation copying |
 | `contents/publications.bib` | Downloadable bibliography |
@@ -36,6 +39,12 @@ No build command is required for deployment: GitHub Pages serves the committed f
 | `static/assets/img/photo.jpg` | Existing homepage photograph |
 
 The earlier theme files remain in the repository to preserve existing asset URLs and history; the new page uses `academic.css` and `academic.js`.
+
+## Languages
+
+The root URL **https://coderwzw.github.io/** always opens in English. Visitors can choose **中文** in the header to open **https://coderwzw.github.io/zh/**, or choose **EN** to return. Browser language and previous language selections do not change the English default.
+
+Both pages are generated as complete HTML and can be switched without JavaScript. With JavaScript enabled, switching also preserves the current section or publication permalink. Search, filters, citation copying, theme controls, metadata, and accessibility labels use the current page language. Paper titles, author lists, venue names, and BibTeX remain in their original form for accurate retrieval and citation.
 
 ## Layout and browsing
 

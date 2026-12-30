@@ -1,52 +1,57 @@
 <!doctype html>
-<html lang="en">
+<html lang="$language">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>$name | Trustworthy Recommender Systems &amp; AI Agents</title>
+  <title>$t_page_title</title>
   <meta name="description" content="$profile_description">
   <meta name="author" content="$name">
   <meta property="og:type" content="profile">
-  <meta property="og:title" content="$name | Recommender Systems &amp; AI Agents">
+  <meta property="og:title" content="$t_og_title">
   <meta property="og:description" content="$profile_description">
-  <meta property="og:url" content="https://coderwzw.github.io/">
+  <meta property="og:url" content="$page_url">
+  <meta property="og:locale" content="$locale">
   <meta property="og:image" content="https://coderwzw.github.io/$photo">
   <meta name="twitter:card" content="summary">
-  <link rel="canonical" href="https://coderwzw.github.io/">
-  <link rel="icon" type="image/svg+xml" href="static/assets/monogram.svg">
-  <link rel="stylesheet" href="static/css/academic.css?v=$asset_version">
+  <link rel="canonical" href="$page_url">
+  <link rel="alternate" hreflang="en" href="https://coderwzw.github.io/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://coderwzw.github.io/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://coderwzw.github.io/">
+  <link rel="icon" type="image/svg+xml" href="${prefix}static/assets/monogram.svg">
+  <link rel="stylesheet" href="${prefix}static/css/academic.css?v=$asset_version">
   <script>
     document.documentElement.classList.add('js');
     try { if (localStorage.getItem('zw-theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch (error) { /* Storage can be unavailable. */ }
   </script>
-  <script src="static/js/academic.js?v=$asset_version" defer></script>
+  <script src="${prefix}static/js/academic.js?v=$asset_version" defer></script>
   <script type="application/ld+json">$jsonld</script>
+  <script type="application/json" id="ui-copy">$client_strings</script>
 </head>
 <body id="page-top">
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header"><div class="header-inner content-width"><a class="wordmark" href="#page-top" aria-label="$name, home"><span class="monogram" aria-hidden="true">zw.</span><span>$name</span></a><nav id="main-nav" aria-label="Main navigation"><a href="#about">About</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#research">Research</a><a href="#projects">Code</a><a href="#experience">Experience</a></nav><button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">$icon_sun</button></div></header>
+  <a class="skip-link" href="#main">$t_skip</a>
+  <header class="site-header"><div class="header-inner content-width"><a class="wordmark" href="#page-top" aria-label="$t_home_label"><span class="monogram" aria-hidden="true">zw.</span><span>$display_name</span></a><nav id="main-nav" aria-label="$t_nav_label"><a href="#about">$t_nav_about</a><a href="#news">$t_nav_news</a><a href="#publications">$t_nav_publications</a><a href="#research">$t_nav_research</a><a href="#projects">$t_nav_projects</a><a href="#experience">$t_nav_experience</a></nav><nav class="language-switch" aria-label="$t_language_label"><a href="$english_href" lang="en" hreflang="en" data-language="en" aria-label="$t_english_label"$english_current>EN</a><a href="$chinese_href" lang="zh-Hans" hreflang="zh-Hans" data-language="zh" aria-label="$t_chinese_label"$chinese_current>中文</a></nav><button class="theme-toggle" type="button" aria-label="$t_switch_dark" aria-pressed="false">$icon_sun</button></div></header>
 
   <main class="page-layout content-width" id="main">
-    <aside class="profile-sidebar" aria-labelledby="name-heading"><img class="profile-photo" src="$photo" alt="Zongwei Wang overlooking a riverside town" width="400" height="400" fetchpriority="high"><div class="profile-identity"><h1 id="name-heading">$name</h1><p class="chinese-name" lang="zh-Hans">$chinese_name</p><p class="profile-position">$position</p><p class="affiliation"><strong>$affiliation</strong><span>$school</span></p></div><div class="profile-links"><a class="profile-email" href="mailto:$email" id="contact">$icon_mail $email</a><div class="social-links" aria-label="Academic profiles">$socials</div></div></aside>
+    <aside class="profile-sidebar" aria-labelledby="name-heading"><img class="profile-photo" src="${prefix}$photo" alt="$t_photo_alt" width="400" height="400" fetchpriority="high"><div class="profile-identity"><h1 id="name-heading">$display_name</h1><p class="chinese-name" lang="$alternate_lang">$alternate_name</p><p class="profile-position">$position</p><p class="affiliation"><strong>$affiliation</strong><span>$school</span></p></div><div class="profile-links"><a class="profile-email" href="mailto:$email" id="contact">$icon_mail $email</a><div class="social-links" aria-label="$t_profiles_label">$socials</div></div></aside>
 
     <div class="main-column">
-      <section class="about-section" id="about" aria-labelledby="about-heading"><span id="home" class="anchor-alias" aria-hidden="true"></span><h2 id="about-heading">About me</h2><div class="about-text">$bio</div><div class="research-overview" aria-label="Research interests">$research_overview</div></section>
+      <section class="about-section" id="about" aria-labelledby="about-heading"><span id="home" class="anchor-alias" aria-hidden="true"></span><h2 id="about-heading">$t_about_heading</h2><div class="about-text">$bio</div><div class="research-overview" aria-label="$t_interests_label">$research_overview</div></section>
 
-      <section class="content-section news-section" id="news" aria-labelledby="news-heading"><span id="awards" class="anchor-alias" aria-hidden="true"></span><div class="section-heading"><h2 id="news-heading">Recent updates</h2></div><ul class="news-list">$news_recent</ul><details class="news-archive"><summary>Earlier updates <span>($news_archive_count)</span></summary><ul class="news-list">$news_archive</ul></details></section>
+      <section class="content-section news-section" id="news" aria-labelledby="news-heading"><span id="awards" class="anchor-alias" aria-hidden="true"></span><div class="section-heading"><h2 id="news-heading">$t_news_heading</h2></div><ul class="news-list">$news_recent</ul><details class="news-archive"><summary>$t_earlier_updates <span>($news_archive_count)</span></summary><ul class="news-list">$news_archive</ul></details></section>
 
       <section class="content-section publications-section" id="publications" aria-labelledby="publications-heading">
-        <div class="section-heading"><h2 id="publications-heading">Publications</h2><a href="contents/publications.bib" download>Download BibTeX</a></div><p class="section-description">Selected papers and preprints. <strong>$name</strong> is highlighted; expand Summary for a brief overview.</p>
-        <div class="publication-controls" aria-label="Publication filters"><div class="publication-toolbar"><div class="view-switch" role="group" aria-label="Publication selection"><button type="button" data-view="selected" aria-pressed="true">Selected <span>$selected_count</span></button><button type="button" data-view="all" aria-pressed="false">All work <span>$count</span></button></div><label class="search-field">$icon_search<span class="sr-only">Search publication titles, authors, and venues</span><input id="publication-search" type="search" placeholder="Search papers, authors, venues…" autocomplete="off"></label><label class="year-filter"><span class="sr-only">Publication year</span><select id="publication-year"><option value="all">All years</option>$year_options</select></label></div><div class="topic-filters" role="group" aria-label="Research topic"><button type="button" data-topic="all" aria-pressed="true">All topics</button><button type="button" data-topic="agents" aria-pressed="false">AI agents</button><button type="button" data-topic="security" aria-pressed="false">Security</button><button type="button" data-topic="denoising" aria-pressed="false">Denoising</button><button type="button" data-topic="other" aria-pressed="false">Other research</button></div></div>
-        <p id="publication-status" class="publication-status" role="status" aria-live="polite">$count publications and preprints</p><div id="publication-list">$publications</div><div class="empty-state" id="no-publications" hidden><h3>No matching publications</h3><p>Try a different keyword, topic, or year.</p><button type="button" class="button" id="reset-filters">Reset filters</button></div>
+        <div class="section-heading"><h2 id="publications-heading">$t_publications_heading</h2><a href="${prefix}contents/publications.bib" download>$t_download_bibtex</a></div><p class="section-description">$publication_intro</p>
+        <div class="publication-controls" aria-label="$t_filters_label"><div class="publication-toolbar"><div class="view-switch" role="group" aria-label="$t_selection_label"><button type="button" data-view="selected" aria-pressed="true">$t_selected <span>$selected_count</span></button><button type="button" data-view="all" aria-pressed="false">$t_all_work <span>$count</span></button></div><label class="search-field">$icon_search<span class="sr-only">$t_search_label</span><input id="publication-search" type="search" placeholder="$t_search_placeholder" autocomplete="off"></label><label class="year-filter"><span class="sr-only">$t_year_label</span><select id="publication-year"><option value="all">$t_all_years</option>$year_options</select></label></div><div class="topic-filters" role="group" aria-label="$t_topic_label"><button type="button" data-topic="all" aria-pressed="true">$t_all_topics</button><button type="button" data-topic="agents" aria-pressed="false">$t_agents</button><button type="button" data-topic="security" aria-pressed="false">$t_security</button><button type="button" data-topic="denoising" aria-pressed="false">$t_denoising</button><button type="button" data-topic="other" aria-pressed="false">$t_other</button></div></div>
+        <p id="publication-status" class="publication-status" role="status" aria-live="polite">$publication_count</p><div id="publication-list">$publications</div><div class="empty-state" id="no-publications" hidden><h3>$t_empty_heading</h3><p>$t_empty_hint</p><button type="button" class="button" id="reset-filters">$t_reset</button></div>
       </section>
 
-      <section class="content-section research-section" id="research" aria-labelledby="research-heading"><div class="section-heading"><h2 id="research-heading">Research directions</h2></div><div class="directions-list">$research</div></section>
-      <section class="content-section projects-section" id="projects" aria-labelledby="projects-heading"><div class="section-heading"><h2 id="projects-heading">Open source</h2><a href="https://github.com/CoderWZW" target="_blank" rel="noopener noreferrer">GitHub profile</a></div><div class="project-list">$projects</div></section>
-      <section class="content-section experience-section" id="experience" aria-labelledby="experience-heading"><div class="section-heading"><h2 id="experience-heading">Experience &amp; service</h2></div><div class="experience-grid"><div><h3 class="subsection-title">Education &amp; experience</h3><ul class="timeline">$education</ul></div><aside class="service"><h3 class="subsection-title">Academic service</h3><p>Conference reviewer</p><div class="service-venues">$service_conferences</div><p>Journal reviewer</p><ul>$service_journals</ul><p class="tutorial-note"><a href="https://secure-robust-recsys.github.io/" target="_blank" rel="noopener noreferrer">WSDM 2025 tutorial: Secure &amp; Robust Recommender Systems</a></p></aside></div></section>
+      <section class="content-section research-section" id="research" aria-labelledby="research-heading"><div class="section-heading"><h2 id="research-heading">$t_research_heading</h2></div><div class="directions-list">$research</div></section>
+      <section class="content-section projects-section" id="projects" aria-labelledby="projects-heading"><div class="section-heading"><h2 id="projects-heading">$t_projects_heading</h2><a href="https://github.com/CoderWZW" target="_blank" rel="noopener noreferrer">$t_github_profile</a></div><div class="project-list">$projects</div></section>
+      <section class="content-section experience-section" id="experience" aria-labelledby="experience-heading"><div class="section-heading"><h2 id="experience-heading">$t_experience_heading</h2></div><div class="experience-grid"><div><h3 class="subsection-title">$t_education_heading</h3><ul class="timeline">$education</ul></div><aside class="service"><h3 class="subsection-title">$t_service_heading</h3><p>$t_conference_reviewer</p><div class="service-venues">$service_conferences</div><p>$t_journal_reviewer</p><ul>$service_journals</ul><p class="tutorial-note"><a href="https://secure-robust-recsys.github.io/" target="_blank" rel="noopener noreferrer">$t_tutorial</a></p></aside></div></section>
     </div>
   </main>
 
-  <footer class="content-width site-footer"><p>© $year $name <span lang="zh-Hans">$chinese_name</span></p><p>Updated $updated <span aria-hidden="true">·</span> <a href="https://github.com/CoderWZW/CoderWZW.github.io" target="_blank" rel="noopener noreferrer">Website source</a></p><a href="#page-top">Back to top</a></footer><p id="copy-status" class="sr-only" role="status" aria-live="polite"></p>
+  <footer class="content-width site-footer"><p>© $year $display_name <span lang="$alternate_lang">$alternate_name</span></p><p>$updated <span aria-hidden="true">·</span> <a href="https://github.com/CoderWZW/CoderWZW.github.io" target="_blank" rel="noopener noreferrer">$t_website_source</a></p><a href="#page-top">$t_back_top</a></footer><p id="copy-status" class="sr-only" role="status" aria-live="polite"></p>
 </body>
 </html>

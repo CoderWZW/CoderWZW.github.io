@@ -3,11 +3,20 @@
   'use strict';
 
   const root = document.documentElement;
+  const labels = JSON.parse(document.getElementById('ui-copy').textContent);
+  // Explicit page links keep the root English by default, even after a Chinese visit.
+  for (const languageLink of document.querySelectorAll('[data-language]')) {
+    languageLink.addEventListener('click', () => {
+      const destination = new URL(languageLink.getAttribute('href'), window.location.href);
+      destination.hash = window.location.hash;
+      languageLink.href = destination.href;
+    });
+  }
   const themeButton = document.querySelector('.theme-toggle');
   const syncThemeButton = () => {
     const dark = root.dataset.theme === 'dark';
     themeButton.setAttribute('aria-pressed', String(dark));
-    themeButton.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
+    themeButton.setAttribute('aria-label', dark ? labels.switch_light : labels.switch_dark);
   };
   syncThemeButton();
   themeButton.addEventListener('click', () => {
@@ -28,7 +37,7 @@
   const viewButtons = [...document.querySelectorAll('[data-view]')];
   const topicButtons = [...document.querySelectorAll('[data-topic]')];
   const state = { view: 'selected', topic: 'all' };
-  const searchText = new Map(publicationCards.map(card => [card, card.querySelector('.publication-body').textContent.toLocaleLowerCase()]));
+  const searchText = new Map(publicationCards.map(card => [card, card.querySelector('.publication-body').textContent.toLocaleLowerCase() + ' ' + labels.author_alias]));
   const filterPapers = () => {
     const terms = search.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
     let visible = 0;
@@ -46,7 +55,9 @@
     for (const button of viewButtons) button.setAttribute('aria-pressed', String(button.dataset.view === state.view));
     for (const button of topicButtons) button.setAttribute('aria-pressed', String(button.dataset.topic === state.topic));
     empty.hidden = visible > 0;
-    status.textContent = `${visible} ${visible === 1 ? 'publication' : 'publications'}${state.view === 'selected' ? ' in selected work' : ' in all work'}`;
+    status.textContent = (state.view === 'selected' ? labels.status_selected : labels.status_all)
+      .replace('{count}', visible)
+      .replace('{publication}', visible === 1 ? labels.publication_singular : labels.publication_plural);
   };
   for (const button of viewButtons) button.addEventListener('click', () => { state.view = button.dataset.view; filterPapers(); });
   for (const button of topicButtons) button.addEventListener('click', () => { state.topic = button.dataset.topic; filterPapers(); });
@@ -83,13 +94,13 @@
           if (!copied) throw new Error('Clipboard unavailable');
         }
         const original = button.innerHTML;
-        button.textContent = 'Copied';
-        document.getElementById('copy-status').textContent = 'BibTeX citation copied to clipboard.';
+        button.textContent = labels.copied;
+        document.getElementById('copy-status').textContent = labels.copy_status;
         window.setTimeout(() => { button.innerHTML = original; }, 1800);
       } catch (error) {
         const selection = window.getSelection();
         const range = document.createRange(); range.selectNodeContents(code); selection.removeAllRanges(); selection.addRange(range);
-        document.getElementById('copy-status').textContent = 'Copy is unavailable. Citation text selected; use your browser’s copy command.';
+        document.getElementById('copy-status').textContent = labels.copy_fallback;
       }
     });
   }
