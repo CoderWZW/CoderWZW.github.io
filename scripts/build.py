@@ -149,9 +149,11 @@ def render_page(language):
     bio = []
     for paragraph in profile['bio']:
         text = e(paragraph)
-        names = [('高旻教授' if language == 'zh' else 'Prof. Min Gao', 'https://www.cse.cqu.edu.cn/info/2095/7111.htm'), ('尹宏志教授' if language == 'zh' else 'Prof. Hongzhi Yin', 'https://sites.google.com/view/hongzhi-yin/home')]
+        names = [('高旻教授' if language == 'zh' else 'Prof. Min Gao', 'https://www.cse.cqu.edu.cn/info/2095/7111.htm'), ('Prof. Hongzhi Yin', 'https://sites.google.com/view/hongzhi-yin/home')]
         for name, url in names:
             text = text.replace(e(name), link(url, e(name)))
+        highlight = e(ui['doctoral_highlight'])
+        text = text.replace(highlight, '<strong>' + highlight + '</strong>')
         bio.append(f'<p>{text}</p>')
 
     directions = []
@@ -186,17 +188,12 @@ def render_page(language):
         rows = ''.join(render_paper(p, ui, language) for p in papers if p['year'] == year)
         publications.append(f'<section class="publication-year" aria-labelledby="year-{year}" data-year="{year}"><h3 id="year-{year}" class="year-heading">{year}</h3><div>{rows}</div></section>')
 
-    projects = []
-    for item in site['projects']:
-        description = zh['projects'][item['name']] if language == 'zh' else item['description']
-        projects.append(f'<article class="project"><div class="project-heading"><h3>{link(item["url"], e(item["name"]))}</h3><div class="project-links">{link(item["url"], e(ui["code"]))}{link(paper_url(by_id[item["paper"]]), e(ui["paper"]))}</div></div><p>{e(description)}</p></article>')
-
     education = []
     for original in site['education']:
         item = {**original, **(zh['education'][original['title']] if language == 'zh' else {})}
         education.append(f'<li><time>{e(local_period(item["date"], language))}</time><div><h3>{e(item["title"])}</h3><p>{e(item["detail"])}</p></div></li>')
-    service_conferences = ''.join(f'<span>{e(name)}</span>' for name in site['service']['conferences'])
-    service_journals = ''.join(f'<li>{e(name)}</li>' for name in site['service']['journals'])
+    service_conferences = ''.join(f'<span>{e(name)}</span>' for name in site['service']['conferences']) + f'<span>{e(ui["service_more"])}</span>'
+    service_journals = ''.join(f'<li>{e(name)}</li>' for name in site['service']['journals']) + f'<li>{e(ui["service_more"])}</li>'
     update_date = date.fromisoformat(site['updated'])
     updated = f'{update_date.year}年{update_date.month}月' if language == 'zh' else update_date.strftime('%B %Y')
     profile_description = ui['description'].format(name=display_name, alternate_name=alternate_name, position=profile['position'], affiliation=profile['affiliation'])
@@ -221,8 +218,7 @@ def render_page(language):
         profile_description=e(profile_description), socials=socials, bio=''.join(bio), research=''.join(directions), research_overview=''.join(research_overview),
         news_recent=''.join(news[:3]), news_archive=''.join(news[3:]), news_archive_count=max(0, len(news) - 3), publications=''.join(publications),
         year_options=''.join(f'<option value="{y}">{y}</option>' for y in years), count=len(papers), selected_count=sum(p['selected'] for p in papers),
-        publication_intro=e(ui['publication_intro']).replace('{name}', '<strong>' + e(site['name']) + '</strong>'),
-        publication_count=e(ui['publication_count'].format(count=len(papers))), projects=''.join(projects), education=''.join(education),
+        publication_count=e(ui['publication_count'].format(count=len(papers))), education=''.join(education),
         service_conferences=service_conferences, service_journals=service_journals, icon_sun=icon('sun'), icon_mail=icon('mail'), icon_search=icon('search'),
         updated=e(ui['updated'].format(date=updated)), year=site['updated'][:4], asset_version=asset_version, jsonld=jsonld, client_strings=client_strings,
     )

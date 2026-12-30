@@ -1,8 +1,8 @@
 # Zongwei Wang | 王宗威
 
-I am an Assistant Professor at the School of Computing and Artificial Intelligence, Southwest Jiaotong University. I received my Ph.D. in Software Engineering from Chongqing University in 2026, advised by Prof. Min Gao. In 2024 and 2026, I visited The University of Queensland and worked with Prof. Hongzhi Yin.
+I received my Ph.D. from Chongqing University in 2026, completing the four-year doctoral program in 3.5 years under the supervision of Prof. Min Gao. In 2024 and 2026, I visited The University of Queensland and worked with Prof. Hongzhi Yin.
 
-I study how to make recommender systems and AI agents more trustworthy. My research connects adversarial security, data quality, and multi-agent learning, with a growing focus on agents that improve through interaction, feedback, and reusable skills.
+My research interests include, but are not limited to:
 
 ## Research
 
@@ -21,11 +21,10 @@ Combining complementary agent perspectives for reliable decisions, while studyin
 ## Education and experience
 
 - 2026 – present: Assistant Professor. School of Computing and Artificial Intelligence · Southwest Jiaotong University.
-- 2023 – 2026: Ph.D. · Software Engineering. Chongqing University · Advisor: Prof. Min Gao.
+- 2023 – 2026: Ph.D.. Chongqing University · Advisor: Prof. Min Gao.
 - 2024 & 2026: Visiting student. The University of Queensland · Host: Prof. Hongzhi Yin.
-- Jul 2022 – Sep 2023: Research assistant. Chongqing University.
-- Sep 2018 – Jun 2021: Master’s studies · Software Engineering & Vehicle Engineering. Chongqing University.
-- Sep 2014 – Jun 2018: Bachelor’s studies · Big Data & Software Engineering. Chongqing University.
+- Sep 2018 – Jun 2021: Master’s degree. Chongqing University.
+- Sep 2014 – Jun 2018: Bachelor’s degree. Chongqing University.
 
 ## Contact
 

@@ -8,7 +8,7 @@ The homepage is plain HTML, CSS, and JavaScript. It works on GitHub Pages withou
 
 ## Update the content
 
-1. Edit `contents/site.json`. It contains the biography, research directions, publications, projects, updates, and experience.
+1. Edit `contents/site.json`. It contains the biography, research directions, publications, updates, and experience. Project records are retained for future use; a separate project section is not displayed.
 2. Update the corresponding Chinese text in `contents/i18n.json`. News items use stable `id` values; paper summaries use publication IDs. Keep titles, author lists, acceptance status, and links in `site.json`.
 3. Run `python3 scripts/build.py` using Python 3.9 or later; only the standard library is required.
 4. Commit the updated JSON and generated files, including `index.html` and `zh/index.html`.
@@ -50,7 +50,7 @@ Both pages are generated as complete HTML and can be switched without JavaScript
 
 The desktop layout keeps the profile in a sticky sidebar and puts the biography, recent news, and publications at the start of the main column. The top navigation remains visible on phones, with horizontal scrolling when needed.
 
-The first three news items are shown initially; the remaining items are available under **Earlier updates**. Publication rows show the title, authors, venue, and links. Their **Summary** and **BibTeX** disclosures work without JavaScript. The complete publication list, research directions, projects, and academic experience remain in the HTML.
+The first three news items are shown initially; the remaining items are available under **Earlier updates**. Publication rows show the title, authors, venue, and links. Their **Summary** and **BibTeX** disclosures work without JavaScript. The complete publication list, research directions, and academic experience remain in the HTML. Code links are available on individual publication rows and through the GitHub profile.
 
 ## Publication records
 

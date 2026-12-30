@@ -63,6 +63,7 @@ ul { padding: 0; margin: 0; list-style: none; }
 .about-text { margin-top: 12px; }
 .about-text p { font-size: 1rem; line-height: 1.7; color: var(--muted); }
 .about-text p + p { margin-top: 10px; }
+.about-text strong { color: var(--ink); font-weight: 600; }
 .research-overview { display: flex; flex-wrap: wrap; gap: 4px 17px; margin-top: 12px; }
 .research-overview a { font-size: .875rem; font-weight: 550; }
 .content-section { position: relative; margin-top: 27px; padding-top: 25px; border-top: 1px solid var(--line); }
@@ -81,8 +82,6 @@ ul { padding: 0; margin: 0; list-style: none; }
 .news-archive .news-list { margin-top: 11px; padding-top: 11px; border-top: 1px dashed var(--line); }
 
 /* Compact bibliographic rows with native disclosure for summaries and BibTeX. */
-.section-description { color: var(--muted); font-size: .875rem; margin-top: -3px; margin-bottom: 12px; }
-.section-description strong { font-weight: 600; color: var(--ink); }
 .publication-controls { display: none; }
 .js .publication-controls { display: block; margin-top: 13px; }
 .publication-toolbar { display: flex; align-items: center; gap: 10px; }

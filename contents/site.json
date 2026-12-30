@@ -25,8 +25,8 @@
     }
   ],
   "bio": [
-    "I am an Assistant Professor at the School of Computing and Artificial Intelligence, Southwest Jiaotong University. I received my Ph.D. in Software Engineering from Chongqing University in 2026, advised by Prof. Min Gao. In 2024 and 2026, I visited The University of Queensland and worked with Prof. Hongzhi Yin.",
-    "I study how to make recommender systems and AI agents more trustworthy. My research connects adversarial security, data quality, and multi-agent learning, with a growing focus on agents that improve through interaction, feedback, and reusable skills."
+    "I received my Ph.D. from Chongqing University in 2026, completing the four-year doctoral program in 3.5 years under the supervision of Prof. Min Gao. In 2024 and 2026, I visited The University of Queensland and worked with Prof. Hongzhi Yin.",
+    "My research interests include, but are not limited to:"
   ],
   "research": [
     {
@@ -135,7 +135,7 @@
     },
     {
       "date": "2023 – 2026",
-      "title": "Ph.D. · Software Engineering",
+      "title": "Ph.D.",
       "detail": "Chongqing University · Advisor: Prof. Min Gao"
     },
     {
@@ -144,33 +144,34 @@
       "detail": "The University of Queensland · Host: Prof. Hongzhi Yin"
     },
     {
-      "date": "Jul 2022 – Sep 2023",
-      "title": "Research assistant",
-      "detail": "Chongqing University"
-    },
-    {
       "date": "Sep 2018 – Jun 2021",
-      "title": "Master’s studies · Software Engineering & Vehicle Engineering",
+      "title": "Master’s degree",
       "detail": "Chongqing University"
     },
     {
       "date": "Sep 2014 – Jun 2018",
-      "title": "Bachelor’s studies · Big Data & Software Engineering",
+      "title": "Bachelor’s degree",
       "detail": "Chongqing University"
     }
   ],
   "service": {
     "conferences": [
+      "ICML",
+      "ICLR",
+      "NeurIPS",
       "KDD",
       "SIGIR",
       "WWW",
       "WSDM",
-      "CIKM"
+      "CIKM",
+      "ACM MM"
     ],
     "journals": [
       "IEEE TPAMI",
       "IEEE TKDE",
       "ACM TOIS",
+      "IEEE TIFS",
+      "IEEE TDSC",
       "Information Sciences",
       "Neural Networks",
       "Knowledge-Based Systems"

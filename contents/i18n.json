@@ -11,7 +11,6 @@
       "nav_news": "News",
       "nav_publications": "Publications",
       "nav_research": "Research",
-      "nav_projects": "Code",
       "nav_experience": "Experience",
       "language_label": "Language",
       "english_label": "English version",
@@ -24,7 +23,6 @@
       "earlier_updates": "Earlier updates",
       "publications_heading": "Publications",
       "download_bibtex": "Download BibTeX",
-      "publication_intro": "Selected papers and preprints. {name} is highlighted; expand Summary for a brief overview.",
       "filters_label": "Publication filters",
       "selection_label": "Publication selection",
       "selected": "Selected",
@@ -48,8 +46,6 @@
       "empty_hint": "Try a different keyword, topic, or year.",
       "reset": "Reset filters",
       "research_heading": "Research directions",
-      "projects_heading": "Open source",
-      "github_profile": "GitHub profile",
       "experience_heading": "Experience & service",
       "education_heading": "Education & experience",
       "service_heading": "Academic service",
@@ -76,7 +72,9 @@
       "switch_light": "Switch to light theme",
       "copied": "Copied",
       "copy_status": "BibTeX citation copied to clipboard.",
-      "copy_fallback": "Copy is unavailable. Citation text selected; use your browser’s copy command."
+      "copy_fallback": "Copy is unavailable. Citation text selected; use your browser’s copy command.",
+      "doctoral_highlight": "completing the four-year doctoral program in 3.5 years",
+      "service_more": "etc."
     }
   },
   "zh": {
@@ -91,7 +89,6 @@
       "nav_news": "最新动态",
       "nav_publications": "论文成果",
       "nav_research": "研究方向",
-      "nav_projects": "开源项目",
       "nav_experience": "经历与服务",
       "language_label": "语言",
       "english_label": "English version",
@@ -104,7 +101,6 @@
       "earlier_updates": "更多动态",
       "publications_heading": "论文成果",
       "download_bibtex": "下载 BibTeX",
-      "publication_intro": "精选论文与预印本，作者 {name} 已加粗标注。点击“简介”可展开研究概述；论文标题保留英文，便于检索。",
       "filters_label": "论文筛选",
       "selection_label": "论文范围",
       "selected": "精选",
@@ -128,8 +124,6 @@
       "empty_hint": "请尝试其他关键词、研究主题或年份。",
       "reset": "重置筛选",
       "research_heading": "研究方向",
-      "projects_heading": "开源项目",
-      "github_profile": "GitHub 主页",
       "experience_heading": "经历与学术服务",
       "education_heading": "教育与任职经历",
       "service_heading": "学术服务",
@@ -156,22 +150,35 @@
       "switch_light": "切换为浅色模式",
       "copied": "已复制",
       "copy_status": "BibTeX 引用已复制到剪贴板。",
-      "copy_fallback": "暂时无法自动复制，已选中引用文本，请使用浏览器的复制功能。"
+      "copy_fallback": "暂时无法自动复制，已选中引用文本，请使用浏览器的复制功能。",
+      "doctoral_highlight": "以3.5年完成4年制博士培养",
+      "service_more": "等"
     },
     "profile": {
       "position": "助理教授",
       "affiliation": "西南交通大学",
       "school": "计算机与人工智能学院",
       "bio": [
-        "我现任西南交通大学计算机与人工智能学院助理教授。2026 年获得重庆大学软件工程博士学位，师从高旻教授。2024 年和 2026 年赴昆士兰大学访问，与尹宏志教授合作开展研究。",
-        "我的研究聚焦推荐系统与人工智能体的可信性，主要涉及对抗安全、数据质量和多智能体学习。目前重点关注智能体如何通过交互、反馈和可复用技能实现持续改进。"
+        "我于2026年提前毕业于重庆大学，在高旻教授指导下，以3.5年完成4年制博士培养。2024年和2026年赴昆士兰大学访问，与 Prof. Hongzhi Yin 合作开展研究。",
+        "我的研究兴趣包括但不限于："
       ]
     },
-    "link_labels": {"Google Scholar": "谷歌学术"},
+    "link_labels": {
+      "Google Scholar": "谷歌学术"
+    },
     "research": {
-      "research-security": {"title": "安全推荐", "description": "研究图推荐与大模型推荐系统中的数据投毒、文本操纵和谱脆弱性，探索实用的异常检测与安全防御方法。"},
-      "research-agents": {"title": "自我改进智能体", "description": "构建能够从交互中学习、发现可复用沟通技能，并持续调整决策方式的推荐智能体与用户智能体。"},
-      "research-trust": {"title": "可信多智能体", "description": "融合不同智能体的互补视角，提高协同决策的可靠性，并研究虚假信息、信念操纵以及面向人类交互的智能体偏差。"}
+      "research-security": {
+        "title": "安全推荐",
+        "description": "研究图推荐与大模型推荐系统中的数据投毒、文本操纵和谱脆弱性，探索实用的异常检测与安全防御方法。"
+      },
+      "research-agents": {
+        "title": "自我改进智能体",
+        "description": "构建能够从交互中学习、发现可复用沟通技能，并持续调整决策方式的推荐智能体与用户智能体。"
+      },
+      "research-trust": {
+        "title": "可信多智能体",
+        "description": "融合不同智能体的互补视角，提高协同决策的可靠性，并研究虚假信息、信念操纵以及面向人类交互的智能体偏差。"
+      }
     },
     "news": {
       "appointment-swjtu": "我已加入西南交通大学计算机与人工智能学院，担任助理教授。",
@@ -185,12 +192,26 @@
       "backfires-tois": "图对比学习推荐安全相关论文已被 ACM Transactions on Information Systems（TOIS）录用。"
     },
     "education": {
-      "Assistant Professor": {"title": "助理教授", "detail": "西南交通大学 · 计算机与人工智能学院"},
-      "Ph.D. · Software Engineering": {"title": "博士 · 软件工程", "detail": "重庆大学 · 导师：高旻教授"},
-      "Visiting student": {"title": "访问学生", "detail": "昆士兰大学 · 合作导师：尹宏志教授"},
-      "Research assistant": {"title": "研究助理", "detail": "重庆大学"},
-      "Master’s studies · Software Engineering & Vehicle Engineering": {"title": "硕士阶段学习 · 软件工程与车辆工程", "detail": "重庆大学"},
-      "Bachelor’s studies · Big Data & Software Engineering": {"title": "本科阶段学习 · 大数据与软件工程", "detail": "重庆大学"}
+      "Assistant Professor": {
+        "title": "助理教授",
+        "detail": "西南交通大学 · 计算机与人工智能学院"
+      },
+      "Visiting student": {
+        "title": "访问学生",
+        "detail": "昆士兰大学 · 合作导师：Prof. Hongzhi Yin"
+      },
+      "Ph.D.": {
+        "title": "博士",
+        "detail": "重庆大学 · 导师：高旻教授"
+      },
+      "Master’s degree": {
+        "title": "硕士",
+        "detail": "重庆大学"
+      },
+      "Bachelor’s degree": {
+        "title": "学士",
+        "detail": "重庆大学"
+      }
     },
     "projects": {
       "CoARS": "面向推荐智能体与用户智能体协同进化的研究代码，包含序列推荐工具及评估模块。",
@@ -212,7 +233,13 @@
       "clear": "通过双层投毒优化，揭示对比学习推荐模型中的安全脆弱性。",
       "bod": "通过自适应双层优化，减少推荐模型训练中隐式反馈噪声的影响。"
     },
-    "short_names": {"secure-survey": "安全推荐系统综述", "outgroup": "智能体与人类的群体偏差", "backfires": "图对比学习的安全风险"},
-    "roles": {"Co-corresponding author": "共同通信作者"}
+    "short_names": {
+      "secure-survey": "安全推荐系统综述",
+      "outgroup": "智能体与人类的群体偏差",
+      "backfires": "图对比学习的安全风险"
+    },
+    "roles": {
+      "Co-corresponding author": "共同通信作者"
+    }
   }
 }
