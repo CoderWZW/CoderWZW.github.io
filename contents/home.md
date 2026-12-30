@@ -4,9 +4,9 @@ Hello! I received my Ph.D. from Chongqing University in 2026 under the supervisi
 
 My research interests include, but are not limited to:
 
-- **Secure recommendation:** Understanding poisoning, text manipulation, and spectral vulnerabilities in graph and LLM-based recommenders; developing practical detection and defense methods.
-- **Self-improving agents:** Building recommender and user agents that learn from interaction, discover reusable communication skills, and adapt their decision-making over time.
-- **Trustworthy multi-agent AI:** Combining complementary agent perspectives for reliable decisions, while studying misinformation, belief manipulation, and bias in human-facing agents.
+- **Recommender Systems & Information Retrieval:** Personalized services and intelligent information access.
+- **Large Language Models & AI Agents:** Language intelligence, autonomous decision-making, and collaborative systems.
+- **Trustworthy AI & Human–AI Collaboration:** AI reliability, safety, and collaboration between people and intelligent systems.
 
 ## Education and experience
 

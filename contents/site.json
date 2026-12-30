@@ -30,9 +30,9 @@
   ],
   "research": [
     {
-      "title": "Secure recommendation",
-      "label": "Robustness & defense",
-      "description": "Understanding poisoning, text manipulation, and spectral vulnerabilities in graph and LLM-based recommenders; developing practical detection and defense methods.",
+      "title": "Recommender Systems & Information Retrieval",
+      "label": "Personalization & information access",
+      "description": "Personalized services and intelligent information access.",
       "works": [
         "backfires",
         "idfree",
@@ -40,9 +40,9 @@
       ]
     },
     {
-      "title": "Self-improving agents",
-      "label": "Learning & co-evolution",
-      "description": "Building recommender and user agents that learn from interaction, discover reusable communication skills, and adapt their decision-making over time.",
+      "title": "Large Language Models & AI Agents",
+      "label": "Language intelligence & autonomy",
+      "description": "Language intelligence, autonomous decision-making, and collaborative systems.",
       "works": [
         "coars",
         "agentcom",
@@ -50,9 +50,9 @@
       ]
     },
     {
-      "title": "Trustworthy multi-agent AI",
-      "label": "Collaboration & human alignment",
-      "description": "Combining complementary agent perspectives for reliable decisions, while studying misinformation, belief manipulation, and bias in human-facing agents.",
+      "title": "Trustworthy AI & Human–AI Collaboration",
+      "label": "Reliability & human–AI collaboration",
+      "description": "AI reliability, safety, and collaboration between people and intelligent systems.",
       "works": [
         "pamas",
         "outgroup"

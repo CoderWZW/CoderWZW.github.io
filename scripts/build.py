@@ -201,7 +201,7 @@ def render_page(language):
                         'affiliation': {'@type': 'CollegeOrUniversity', 'name': profile['affiliation']},
                         'worksFor': {'@type': 'CollegeOrUniversity', 'name': profile['affiliation']},
                         'sameAs': [item['url'] for item in site['links']],
-                        'knowsAbout': ['Recommender systems', 'AI agents', 'Adversarial machine learning', 'Recommendation denoising', 'Multi-agent systems']}, ensure_ascii=False).replace('<', '\\u003c')
+                        'knowsAbout': [item['title'] for item in site['research']]}, ensure_ascii=False).replace('<', '\\u003c')
     client_keys = ['switch_dark', 'switch_light', 'status_selected', 'status_all', 'publication_singular', 'publication_plural', 'copied', 'copy_status', 'copy_fallback']
     client_strings = json.dumps({**{key: ui[key] for key in client_keys}, 'author_alias': site['chinese_name']}, ensure_ascii=False).replace('<', '\\u003c')
     template = Template((ROOT / 'scripts/page.html').read_text())

@@ -3,7 +3,7 @@
     "ui": {
       "page_title": "Zongwei Wang | Trustworthy Recommender Systems & AI Agents",
       "og_title": "Zongwei Wang | Recommender Systems & AI Agents",
-      "description": "{name} ({alternate_name}), {position} at {affiliation}. Research on trustworthy recommender systems, AI agents, and recommendation security.",
+      "description": "{name} ({alternate_name}), {position} at {affiliation}. Research interests include recommender systems, information retrieval, large language models, AI agents, and trustworthy AI.",
       "skip": "Skip to content",
       "home_label": "Zongwei Wang, home",
       "nav_label": "Main navigation",
@@ -79,7 +79,7 @@
     "ui": {
       "page_title": "王宗威 | 可信推荐系统与人工智能体",
       "og_title": "王宗威 | 推荐系统与人工智能体",
-      "description": "{name}（{alternate_name}），{affiliation}{position}。研究方向包括可信推荐系统、人工智能体与推荐系统安全。",
+      "description": "{name}（{alternate_name}），{affiliation}{position}。研究兴趣包括推荐系统、信息检索、大语言模型、智能体与可信人工智能。",
       "skip": "跳转到正文",
       "home_label": "王宗威个人主页",
       "nav_label": "主导航",
@@ -164,16 +164,16 @@
     },
     "research": {
       "research-security": {
-        "title": "安全推荐",
-        "description": "研究图推荐与大模型推荐系统中的数据投毒、文本操纵和谱脆弱性，探索实用的异常检测与安全防御方法。"
+        "title": "推荐系统与信息检索",
+        "description": "个性化服务与智能信息获取。"
       },
       "research-agents": {
-        "title": "自我改进智能体",
-        "description": "构建能够从交互中学习、发现可复用沟通技能，并持续调整决策方式的推荐智能体与用户智能体。"
+        "title": "大语言模型与智能体",
+        "description": "语言智能、自主决策与协同系统。"
       },
       "research-trust": {
-        "title": "可信多智能体",
-        "description": "融合不同智能体的互补视角，提高协同决策的可靠性，并研究虚假信息、信念操纵以及面向人类交互的智能体偏差。"
+        "title": "可信人工智能与人机协作",
+        "description": "人工智能的可靠性、安全性，以及人与智能系统的协作。"
       }
     },
     "news": {
