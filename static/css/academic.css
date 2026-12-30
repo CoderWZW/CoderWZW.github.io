@@ -63,9 +63,10 @@ ul { padding: 0; margin: 0; list-style: none; }
 .about-text { margin-top: 12px; }
 .about-text p { font-size: 1rem; line-height: 1.7; color: var(--muted); }
 .about-text p + p { margin-top: 10px; }
-.about-text strong { color: var(--ink); font-weight: 600; }
-.research-overview { display: flex; flex-wrap: wrap; gap: 4px 17px; margin-top: 12px; }
-.research-overview a { font-size: .875rem; font-weight: 550; }
+.doctoral-note { font-size: .875rem; white-space: nowrap; }
+.research-interests { list-style: disc; padding-left: 1.2em; margin-top: 10px; color: var(--muted); font-size: 1rem; line-height: 1.65; }
+.research-interests li + li { margin-top: 6px; }
+.research-interests strong { color: var(--ink); font-weight: 600; }
 .content-section { position: relative; margin-top: 27px; padding-top: 25px; border-top: 1px solid var(--line); }
 .section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 18px; margin-bottom: 13px; }
 .section-heading > a { font-size: .875rem; white-space: nowrap; }
@@ -138,12 +139,6 @@ ul { padding: 0; margin: 0; list-style: none; }
 .button { border: 1px solid var(--line); border-radius: 4px; background: var(--surface); padding: 7px 13px; font-size: .875rem; }
 
 /* Compact research, code, and experience directories. */
-.direction { display: grid; grid-template-columns: 215px minmax(0,1fr); gap: 20px; padding-block: 12px; }
-.direction + .direction { border-top: 1px solid var(--line); }
-.direction h3 { font-size: 1rem; font-weight: 600; line-height: 1.55; }
-.direction p { color: var(--muted); font-size: 1rem; line-height: 1.65; }
-.direction-works { display: flex; flex-wrap: wrap; gap: 3px 14px; margin-top: 5px; }
-.direction-works a { font-size: .875rem; }
 .project-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 27px; }
 .project { border-top: 1px solid var(--line); padding-block: 14px; min-width: 0; }
 .project-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; }
@@ -172,7 +167,6 @@ ul { padding: 0; margin: 0; list-style: none; }
   #main-nav { gap: 17px; }
   .profile-photo { width: 175px; height: 175px; }
   .profile-identity h1 { font-size: 1.75rem; }
-  .direction { grid-template-columns: 175px minmax(0,1fr); gap: 15px; }
   .publication-year { grid-template-columns: 40px minmax(0,1fr); column-gap: 12px; }
   .publication-toolbar { flex-wrap: wrap; }
   .search-field { min-width: 190px; }
@@ -196,7 +190,6 @@ ul { padding: 0; margin: 0; list-style: none; }
   .content-section { margin-top: 24px; padding-top: 23px; }
   .publication-toolbar { flex-wrap: nowrap; }
   .search-field { min-width: 100px; }
-  .direction { grid-template-columns: 180px minmax(0,1fr); }
 }
 @media (max-width: 560px) {
   html { scroll-padding-top: 112px; }
@@ -222,8 +215,6 @@ ul { padding: 0; margin: 0; list-style: none; }
   .social-links { gap: 5px 17px; }
   .about-text { margin-top: 9px; }
   .about-text p { font-size: 1rem; line-height: 1.65; }
-  .research-overview { gap: 3px 14px; }
-  .research-overview a { font-size: .875rem; }
   .section-heading { margin-bottom: 12px; gap: 12px; }
   .about-section h2,.section-heading h2 { font-size: 1.55rem; }
   .section-heading > a { font-size: .875rem; }
@@ -251,8 +242,6 @@ ul { padding: 0; margin: 0; list-style: none; }
   .paper-links > a,.paper-links summary { font-size: .875rem; }
   .paper-links details[open] { flex-basis: 100%; }
   .paper-summary { padding: 9px 10px; }
-  .direction { grid-template-columns: minmax(0,1fr); gap: 5px; padding-block: 13px; }
-  .direction-works { margin-top: 5px; }
   .project-list { grid-template-columns: minmax(0,1fr); }
   .project { padding-block: 12px; }
   .experience-grid { grid-template-columns: minmax(0,1fr); gap: 20px; }

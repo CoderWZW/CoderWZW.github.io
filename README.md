@@ -48,7 +48,7 @@ Both pages are generated as complete HTML and can be switched without JavaScript
 
 ## Layout and browsing
 
-The desktop layout keeps the profile in a sticky sidebar and puts the biography, recent news, and publications at the start of the main column. The top navigation remains visible on phones, with horizontal scrolling when needed.
+The desktop layout keeps the profile in a sticky sidebar and puts the biography, recent news, and publications at the start of the main column. Research interests appear as a compact list within the biography, without a separate research section or navigation item. The top navigation remains visible on phones, with horizontal scrolling when needed.
 
 The first three news items are shown initially; the remaining items are available under **Earlier updates**. Publication rows show the title, authors, venue, and links. Their **Summary** and **BibTeX** disclosures work without JavaScript. The complete publication list, research directions, and academic experience remain in the HTML. Code links are available on individual publication rows and through the GitHub profile.
 

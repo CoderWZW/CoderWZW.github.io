@@ -152,19 +152,17 @@ def render_page(language):
         names = [('高旻教授' if language == 'zh' else 'Prof. Min Gao', 'https://www.cse.cqu.edu.cn/info/2095/7111.htm'), ('Prof. Hongzhi Yin', 'https://sites.google.com/view/hongzhi-yin/home')]
         for name, url in names:
             text = text.replace(e(name), link(url, e(name)))
-        highlight = e(ui['doctoral_highlight'])
-        text = text.replace(highlight, '<strong>' + highlight + '</strong>')
+        note = e(ui['doctoral_note'])
+        text = text.replace(note, '<span class="doctoral-note">' + note + '</span>')
         bio.append(f'<p>{text}</p>')
 
     directions = []
-    research_overview = []
     research_anchors = ['research-security', 'research-agents', 'research-trust']
     for index, original in enumerate(site['research']):
         anchor = research_anchors[index]
         direction = {**original, **(zh['research'][anchor] if language == 'zh' else {})}
-        works = ''.join(link(paper_url(by_id[key]), e(short_name(by_id[key], language))) for key in direction['works'])
-        research_overview.append(link('#' + anchor, e(direction['title'])))
-        directions.append(f'<article class="direction" id="{anchor}"><h3>{e(direction["title"])}</h3><div><p>{e(direction["description"])}</p><div class="direction-works">{works}</div></div></article>')
+        separator = '：' if language == 'zh' else ':'
+        directions.append(f'<li id="{anchor}"><strong>{e(direction["title"])}{separator}</strong> {e(direction["description"])}</li>')
 
     news = []
     for item in site['news']:
@@ -215,7 +213,7 @@ def render_page(language):
         english_href='../' if language == 'zh' else './', chinese_href='./' if language == 'zh' else 'zh/',
         english_current=' aria-current="page"' if language == 'en' else '', chinese_current=' aria-current="page"' if language == 'zh' else '',
         email=e(site['email']), affiliation=e(profile['affiliation']), school=e(profile['school']), position=e(profile['position']), photo=e(site['photo']),
-        profile_description=e(profile_description), socials=socials, bio=''.join(bio), research=''.join(directions), research_overview=''.join(research_overview),
+        profile_description=e(profile_description), socials=socials, bio=''.join(bio), research=''.join(directions),
         news_recent=''.join(news[:3]), news_archive=''.join(news[3:]), news_archive_count=max(0, len(news) - 3), publications=''.join(publications),
         year_options=''.join(f'<option value="{y}">{y}</option>' for y in years), count=len(papers), selected_count=sum(p['selected'] for p in papers),
         publication_count=e(ui['publication_count'].format(count=len(papers))), education=''.join(education),
@@ -228,7 +226,7 @@ html = render_page('en')
 chinese_html = render_page('zh')
 
 home_md = f'# {site["name"]} | {site["chinese_name"]}\n\n' + '\n\n'.join(site['bio'])
-home_md += '\n\n## Research\n\n' + '\n\n'.join('### ' + item['title'] + '\n\n' + item['description'] for item in site['research'])
+home_md += '\n\n' + '\n'.join('- **' + item['title'] + ':** ' + item['description'] for item in site['research'])
 home_md += '\n\n## Education and experience\n\n' + '\n'.join(f'- {item["date"]}: {item["title"]}. {item["detail"]}.' for item in site['education'])
 home_md += f'\n\n## Contact\n\n{site["email"]}\n\n' + ' · '.join(f'[{x["label"]}]({x["url"]})' for x in site['links']) + '\n'
 publications_md = '# Publications and preprints\n\nPreprints are explicitly marked.\n\n'

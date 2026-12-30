@@ -1,22 +1,12 @@
 # Zongwei Wang | 王宗威
 
-I received my Ph.D. from Chongqing University in 2026, completing the four-year doctoral program in 3.5 years under the supervision of Prof. Min Gao. In 2024 and 2026, I visited The University of Queensland and worked with Prof. Hongzhi Yin.
+Hello! I received my Ph.D. from Chongqing University in 2026 under the supervision of Prof. Min Gao. (early graduation, 3.5 / 4 years) In 2024 and 2026, I visited The University of Queensland and worked with Prof. Hongzhi Yin.
 
 My research interests include, but are not limited to:
 
-## Research
-
-### Secure recommendation
-
-Understanding poisoning, text manipulation, and spectral vulnerabilities in graph and LLM-based recommenders; developing practical detection and defense methods.
-
-### Self-improving agents
-
-Building recommender and user agents that learn from interaction, discover reusable communication skills, and adapt their decision-making over time.
-
-### Trustworthy multi-agent AI
-
-Combining complementary agent perspectives for reliable decisions, while studying misinformation, belief manipulation, and bias in human-facing agents.
+- **Secure recommendation:** Understanding poisoning, text manipulation, and spectral vulnerabilities in graph and LLM-based recommenders; developing practical detection and defense methods.
+- **Self-improving agents:** Building recommender and user agents that learn from interaction, discover reusable communication skills, and adapt their decision-making over time.
+- **Trustworthy multi-agent AI:** Combining complementary agent perspectives for reliable decisions, while studying misinformation, belief manipulation, and bias in human-facing agents.
 
 ## Education and experience
 
