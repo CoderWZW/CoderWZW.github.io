@@ -32,7 +32,7 @@
     {
       "title": "Recommender Systems & Information Retrieval",
       "label": "Personalization & information access",
-      "description": "Personalized services and intelligent information access.",
+      "description": "I study how search and recommendation systems understand user intent and adapt to changing interests, helping people find what they need and discover information they might otherwise miss.",
       "works": [
         "backfires",
         "idfree",
@@ -42,7 +42,7 @@
     {
       "title": "Large Language Models & AI Agents",
       "label": "Language intelligence & autonomy",
-      "description": "Language intelligence, autonomous decision-making, and collaborative systems.",
+      "description": "I explore how large language models reason and plan, and how agents use tools, learn from experience, and work together to solve complex problems.",
       "works": [
         "coars",
         "agentcom",
@@ -52,7 +52,7 @@
     {
       "title": "Trustworthy AI & Human–AI Collaboration",
       "label": "Reliability & human–AI collaboration",
-      "description": "AI reliability, safety, and collaboration between people and intelligent systems.",
+      "description": "I study how to make AI systems safer and more reliable. I also examine how people evaluate AI advice and decide when to rely on it or intervene.",
       "works": [
         "pamas",
         "outgroup"

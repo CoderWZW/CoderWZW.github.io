@@ -4,9 +4,9 @@ Hello! I received my Ph.D. from Chongqing University in 2026 under the supervisi
 
 My research interests include, but are not limited to:
 
-- **Recommender Systems & Information Retrieval:** Personalized services and intelligent information access.
-- **Large Language Models & AI Agents:** Language intelligence, autonomous decision-making, and collaborative systems.
-- **Trustworthy AI & Human–AI Collaboration:** AI reliability, safety, and collaboration between people and intelligent systems.
+- **Recommender Systems & Information Retrieval:** I study how search and recommendation systems understand user intent and adapt to changing interests, helping people find what they need and discover information they might otherwise miss.
+- **Large Language Models & AI Agents:** I explore how large language models reason and plan, and how agents use tools, learn from experience, and work together to solve complex problems.
+- **Trustworthy AI & Human–AI Collaboration:** I study how to make AI systems safer and more reliable. I also examine how people evaluate AI advice and decide when to rely on it or intervene.
 
 ## Education and experience
 
